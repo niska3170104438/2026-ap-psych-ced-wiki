@@ -1317,6 +1317,54 @@
 
     .barron-note li + li { margin-top: 7px; }
 
+    .round01-note {
+      margin-top: 17px;
+      padding: 15px 16px;
+      border: 1px solid #c7d3ee;
+      border-left: 4px solid #526daa;
+      border-radius: 4px 14px 14px 4px;
+      background: #f3f6fc;
+    }
+
+    .round01-head {
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .round01-head h4 {
+      margin: 0;
+      color: #294a8b;
+      font-size: 10.5px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .round01-head span { color: var(--muted); font-size: 9.5px; font-weight: 750; }
+
+    .round01-scope-note {
+      margin: 0 0 11px;
+      color: #586984;
+      font-size: 10.5px;
+      font-style: italic;
+    }
+
+    .round01-grid { display: grid; gap: 9px; }
+
+    .round01-entry {
+      padding: 12px 13px;
+      border: 1px solid #d8e0f0;
+      border-radius: 11px;
+      background: white;
+    }
+
+    .round01-entry h5 { margin: 0 0 8px; color: #294a8b; font-size: 13px; }
+    .round01-entry p { margin: 6px 0 0; color: #3d4859; font-size: 11.5px; line-height: 1.55; }
+    .round01-source { display: block; margin-top: 8px; color: #687895; font-size: 9.5px; font-weight: 750; }
+
     .concept-section {
       margin-top: 17px;
       overflow: hidden;
@@ -1576,6 +1624,80 @@
     }
     .quiz-check:hover, .quiz-check:focus-visible { background: var(--indigo-2); outline: 2px solid rgba(54,88,167,.2); outline-offset: 2px; }
     .quiz-feedback { flex: 1; margin: 0 !important; color: #37475f !important; font-size: 9.5px !important; }
+
+    .concept-comments {
+      margin-top: 12px;
+      overflow: hidden;
+      border: 1px solid #dfd8cb;
+      border-radius: 10px;
+      background: #fffcf6;
+    }
+
+    .concept-comments > summary {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      padding: 9px 11px;
+      color: #6e5730;
+      cursor: pointer;
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: .07em;
+      list-style: none;
+      text-transform: uppercase;
+    }
+
+    .concept-comments > summary::-webkit-details-marker { display: none; }
+    .concept-comments > summary::before { content: "💬"; font-size: 12px; }
+    .concept-comments > summary::after { content: "+"; font-size: 15px; }
+    .concept-comments[open] > summary::after { content: "−"; }
+    .concept-comment-count { margin-left: auto; color: #827765; font-size: 8.5px; letter-spacing: 0; text-transform: none; }
+
+    .concept-comments-body {
+      padding: 11px;
+      border-top: 1px solid #e9e1d4;
+    }
+
+    .concept-comment-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .concept-comment-empty { padding: 8px 9px; border: 1px dashed #ded4c3; border-radius: 8px; color: #837865; font-size: 9.5px; text-align: center; }
+
+    .concept-comment-item {
+      padding: 9px 10px;
+      border: 1px solid #e8dfd0;
+      border-radius: 9px;
+      background: white;
+    }
+
+    .concept-comment-meta { display: flex; gap: 8px; align-items: center; color: #807462; font-size: 8.5px; }
+    .concept-comment-author { color: #624c29; font-size: 9.5px; font-weight: 850; }
+    .concept-comment-time { margin-right: auto; }
+    .concept-comment-delete { padding: 3px 6px; border: 0; border-radius: 6px; background: transparent; color: #a34f42; cursor: pointer; font-size: 8.5px; font-weight: 750; }
+    .concept-comment-delete:hover, .concept-comment-delete:focus-visible { background: #fff0ed; outline: 2px solid rgba(163,79,66,.15); }
+    .concept-comment-text { margin: 6px 0 0 !important; color: #433d33 !important; font-size: 10.5px !important; line-height: 1.5 !important; overflow-wrap: anywhere; white-space: pre-wrap; }
+
+    .concept-comment-form { margin-top: 10px; padding-top: 10px; border-top: 1px solid #eee6da; }
+    .concept-comment-fields { display: grid; grid-template-columns: minmax(120px, .38fr) minmax(0, 1fr); gap: 8px; }
+    .concept-comment-field { display: grid; gap: 4px; color: #705c39; font-size: 8.5px; font-weight: 800; letter-spacing: .03em; }
+    .concept-comment-field input, .concept-comment-field textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px 8px;
+      border: 1px solid #dcd2c2;
+      border-radius: 8px;
+      background: white;
+      color: #332f29;
+      font: inherit;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+    .concept-comment-field textarea { min-height: 62px; resize: vertical; }
+    .concept-comment-field input:focus, .concept-comment-field textarea:focus { border-color: #a98c5c; outline: 2px solid rgba(169,140,92,.16); }
+    .concept-comment-actions { display: flex; gap: 9px; align-items: center; margin-top: 8px; }
+    .concept-comment-submit { padding: 7px 11px; border: 0; border-radius: 8px; background: #7a6035; color: white; cursor: pointer; font-size: 9.5px; font-weight: 850; }
+    .concept-comment-submit:hover, .concept-comment-submit:focus-visible { background: #5f4927; outline: 2px solid rgba(122,96,53,.2); outline-offset: 2px; }
+    .concept-comment-privacy { color: #847865; font-size: 8.5px; line-height: 1.35; }
+    .concept-comment-feedback { min-height: 14px; margin: 6px 0 0 !important; color: #5f513b !important; font-size: 8.5px !important; }
 
     .comparison-section {
       margin-top: 17px;
@@ -1972,6 +2094,8 @@
       .comparison-section > summary { align-items: flex-start; flex-direction: column; gap: 3px; }
       .comparison-section > summary span { margin-left: 0; }
       .quiz-actions { align-items: flex-start; flex-direction: column; }
+      .concept-comment-fields { grid-template-columns: 1fr; }
+      .concept-comment-actions { align-items: flex-start; flex-direction: column; }
       .subsection-head { align-items: flex-start; flex-direction: column; gap: 3px; }
       .floating-back-top { right: 14px; bottom: 14px; width: 46px; height: 46px; justify-content: center; padding: 0; }
       .floating-back-top span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
@@ -1979,7 +2103,7 @@
 
     @media print {
       body { background: white; }
-      .topbar, .unit-index, aside, .filters, .floating-back-top { display: none !important; }
+      .topbar, .unit-index, aside, .filters, .floating-back-top, .concept-comments { display: none !important; }
       .shell { display: block; }
       main { width: 100%; padding: 0; }
       .hero { color: black; background: white; border: 2px solid black; box-shadow: none; }
@@ -2087,8 +2211,11 @@
   <script src="./barron-concepts.js"></script>
   <script src="./myers-figures.js"></script>
   <script src="./web-figures.js"></script>
+  <script src="./workshop-figures.js"></script>
+  <script src="./round01-enrichment.js"></script>
   <script src="./real-life-examples.js"></script>
   <script src="./scenario-examples.js"></script>
+  <script src="./practice-questions.js"></script>
   <script src="./comparison-groups.js"></script>
   <script>
     const cedFramework = window.cedDetails;
@@ -2096,8 +2223,11 @@
     const barronExtraConcepts = window.barronExtraConcepts || {};
     const myersFigures = window.myersFigures || {};
     const webFigures = window.webFigures || {};
+    const workshopFigures = window.workshopFigures || {};
+    const round01Enrichment = window.round01Enrichment || {};
     const realLifeExamples = window.realLifeExamples || {};
     const scenarioExamples = window.scenarioExamples || {};
+    const practiceQuestions = window.practiceQuestions || {};
     const comparisonGroups = window.comparisonGroups || {};
     const isHostedBuild = /^https?:$/.test(window.location.protocol);
     const pdfBase = new URL("../../AP Psychology/Psychology 以上全部资料打包/ap-psychology-course-and-exam-description.pdf", window.location.href).href;
@@ -2433,6 +2563,7 @@
         "Hormone cues: <strong>adrenaline</strong> stress arousal, <strong>melatonin</strong> sleep timing, <strong>oxytocin</strong> bonding, <strong>ghrelin</strong> hunger, and <strong>leptin</strong> satiety/energy stores."
       ]},
       "1.4": { chapter:"Ch. 4", pages:[63,85], points:[
+        "The <strong>pons</strong>, located above the medulla, connects the hindbrain with the midbrain and forebrain; it also contributes to facial expression, sleep, and breathing regulation.",
         "Within the listed limbic structures, the <strong>thalamus</strong> relays most sensory input, the <strong>hypothalamus</strong> regulates drives/homeostasis and endocrine activity, the <strong>hippocampus</strong> supports new explicit memories, and the <strong>amygdala</strong> supports emotion processing.",
         "EEG records electrical activity with fine timing; fMRI relates blood-oxygen changes to activity. Lesion and case evidence infer function from what changes after damage.",
         "Lateralization is specialization, not a fixed ‘left-brained/right-brained’ personality type; most behavior depends on coordinated hemispheres."
@@ -2733,7 +2864,7 @@
         { src:"assets/barron/agonists-antagonists-figure-5-1.png", page:90, figure:"Figure 5.1", title:"Agonists and antagonists", concepts:["agonist","agonists","antagonist","antagonists","drugs"], alt:"Barron receptor diagram contrasting agonists that mimic neurotransmitter action with antagonists that block receptor activation", caption:"Compare an agonist that activates or mimics receptor action with an antagonist that blocks it.", scope:"The figure supports Topic 1.3 drug effects on neurotransmission." }
       ],
       "1.4": [
-        { src:"assets/barron/brain-figure-4-3.png", page:79, figure:"Figure 4.3", title:"The brain", concepts:["brainstem and medulla","brainstem","medulla","cerebellum","limbic","lobes"], alt:"Barron midsagittal brain diagram labeling the cerebral cortex, corpus callosum, thalamus, hypothalamus, cerebellum, medulla, and additional structures", caption:"Orient the CED-listed structures and connect each to its psychological function.", scope:"CED focus: medulla/brainstem, cerebellum, cortex and limbic structures, corpus callosum. Extra Barron labels are context only." },
+        { src:"assets/barron/brain-figure-4-3.png", page:79, figure:"Figure 4.3", title:"The brain", concepts:["brainstem and medulla","brainstem","medulla","pons","cerebellum","limbic","lobes"], alt:"Barron midsagittal brain diagram labeling the cerebral cortex, corpus callosum, thalamus, hypothalamus, pons, cerebellum, medulla, and additional structures", caption:"Orient the CED-listed structures and connect each to its psychological function.", scope:"CED focus: medulla/brainstem, cerebellum, cortex and limbic structures, corpus callosum. Pons and other Barron labels are supporting context." },
         { src:"assets/barron/cortex-lobes-figure-4-4.png", page:84, figure:"Figure 4.4", title:"Lobes of the cerebral cortex", concepts:["frontal lobe and prefrontal cortex","occipital","temporal","parietal","broca","wernicke","lobes"], alt:"Barron lateral brain diagram labeling frontal, parietal, temporal, and occipital lobes plus sensory and motor cortex", caption:"Use the spatial map to connect cortical lobes and adjacent motor/sensory areas with function.", scope:"Study functions and lesion implications, not a simplistic left-brain/right-brain personality story." }
       ],
       "1.5": [
@@ -2813,6 +2944,8 @@
     const conceptKey = (value) => String(value).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
     const conceptSlug = (value) => conceptKey(value).replace(/\s+/g, "-") || "concept";
     const conceptId = (topicCode, concept) => `concept-${String(topicCode).replace(/[^a-z0-9]+/gi, "-")}-${conceptSlug(concept)}`;
+    const conceptCommentKey = (topicCode, concept) => `${String(topicCode)}:${conceptKey(concept)}`;
+    const round01Id = (topicCode, concept) => `round01-${String(topicCode).replace(/[^a-z0-9]+/gi, "-")}-${conceptSlug(concept)}`;
     const topicId = (topicCode) => `topic-${String(topicCode).replace(/[^a-z0-9]+/gi, "-")}`;
     const exampleFor = (entry, topicCode) => scenarioExamples[topicCode]?.[entry.concept] || realLifeExamples[topicCode]?.[entry.concept] || entry.example;
 
@@ -2837,16 +2970,13 @@
       return [...(cedConcepts[topicCode] || []), ...(barronExtraConcepts[topicCode] || [])];
     }
 
-    function quizCueFor(entry, topicCode) {
-      const example = exampleFor(entry, topicCode) || "";
-      const targetPattern = new RegExp(escapeRegex(entry.concept).replace(/\s+/g, "\\s+"), "i");
-      if (!targetPattern.test(example)) return { label:"Scenario", text:example };
+    function quizCueFor(entry) {
       let description = String(entry.definition)
         .replace(new RegExp(`^${escapeRegex(entry.concept)}\\s+(?:is|are|means|refers to|describes)\\s+`, "i"), "")
         .replace(new RegExp(escapeRegex(entry.concept), "gi"), "This concept")
         .trim();
       if (description) description = description[0].toUpperCase() + description.slice(1);
-      return { label:"Description", text:description || example.replace(targetPattern, "this concept") };
+      return { label:"Definition clue", text:description || "Use the definition above to identify the concept." };
     }
 
     function mcqOptionsFor(entry, topicCode) {
@@ -2876,21 +3006,52 @@
     }
 
     function conceptQuiz(entry, topicCode) {
+      const sourced = practiceQuestions[topicCode]?.[entry.concept];
+      if (sourced) {
+        const quizId = `quiz-${String(topicCode).replace(/[^a-z0-9]+/gi, "-")}-${conceptSlug(entry.concept)}`;
+        const correctOption = sourced.options.find(option => option.key === sourced.answer)?.text || sourced.answer;
+        const pageNote = sourced.pdfPages?.length ? ` · source PDF p. ${sourced.pdfPages.join(", ")}` : "";
+        return `<details class="concept-quiz sourced-quiz">
+          <summary><span>Quick check</span><span>${esc(sourced.source)} practice MCQ · 4 choices</span></summary>
+          <form class="concept-quiz-form" data-answer="${esc(sourced.answer)}" data-answer-display="${esc(correctOption)}" data-definition="${esc(sourced.explanation || entry.definition)}" data-question-id="${esc(sourced.id)}">
+            <p class="quiz-source-note">AP Psych Practice wiki · ${esc(sourced.id)}${esc(pageNote)} · example and question use different scenarios</p>
+            <p class="quiz-stem"><b>Source practice item</b><br>${esc(sourced.stem)}</p>
+            <fieldset class="quiz-options"><legend>${esc(sourced.stem)}</legend>${sourced.options.map(option => `<label class="quiz-option"><input type="radio" name="${esc(quizId)}" value="${esc(option.key)}"><span><b>${esc(option.key)}</b> · ${esc(option.text)}</span></label>`).join("")}</fieldset>
+            <div class="quiz-actions"><button class="quiz-check" type="submit">Check answer</button><p class="quiz-feedback" aria-live="polite"></p></div>
+          </form>
+        </details>`;
+      }
       const options = mcqOptionsFor(entry, topicCode);
       if (options.length !== 4) return "";
       const quizId = `quiz-${String(topicCode).replace(/[^a-z0-9]+/gi, "-")}-${conceptSlug(entry.concept)}`;
-      const cue = quizCueFor(entry, topicCode);
+      const cue = quizCueFor(entry);
       const stems = ["Which concept is best illustrated?", "Which term best matches this situation?", "A psychologist would identify this as which concept?"];
       const stem = stems[stableHash(`${topicCode}|${entry.concept}|stem`) % stems.length];
       return `<details class="concept-quiz">
         <summary><span>Quick check</span><span>1 beginner MCQ · 4 choices</span></summary>
         <form class="concept-quiz-form" data-answer="${esc(entry.concept)}" data-definition="${esc(entry.definition)}">
-          <p class="quiz-source-note">Original CED-aligned item · scenario style informed by the assigned workbook and review books</p>
+          <p class="quiz-source-note">Original CED-aligned fallback · definition clue is intentionally different from the example</p>
           <p class="quiz-stem"><b>${esc(cue.label)}</b><br>${esc(cue.text)}<br><strong>${esc(stem)}</strong></p>
           <fieldset class="quiz-options"><legend>${esc(stem)}</legend>${options.map((option, index) => `<label class="quiz-option"><input type="radio" name="${esc(quizId)}" value="${esc(option.concept)}"><span><b>${String.fromCharCode(65 + index)}</b> · ${esc(option.concept)}</span></label>`).join("")}</fieldset>
           <div class="quiz-actions"><button class="quiz-check" type="submit">Check answer</button><p class="quiz-feedback" aria-live="polite"></p></div>
         </form>
       </details>`;
+    }
+
+    function round01Block(topicCode) {
+      const entries = round01Enrichment[topicCode] || [];
+      if (!entries.length) return "";
+      const standalone = topicCode === "unit0";
+      return `<section class="round01-note${standalone ? " searchable" : ""}"${standalone ? ` data-group="unit0" data-search="${esc(entries.flatMap(entry => [entry.concept, entry.definition, entry.example, entry.deck]).join(" "))}"` : ""}>
+        <div class="round01-head"><h4>Round01 aligned enrichment</h4><span>${entries.length} non-duplicative classroom extension${entries.length === 1 ? "" : "s"}</span></div>
+        <p class="round01-scope-note">These points fill gaps in the existing CED/Barron concept set. They are labeled separately so classroom context is not mistaken for coded Essential Knowledge.</p>
+        <div class="round01-grid">${entries.map(entry => `<article class="round01-entry" id="${esc(round01Id(topicCode, entry.concept))}" data-search-target data-search="${esc([entry.concept, entry.definition, entry.example].join(" "))}">
+          <h5>${esc(entry.concept)}</h5>
+          <p><b>Definition</b><br>${esc(entry.definition)}</p>
+          <p><b>Example</b><br>${esc(entry.example)}</p>
+          <span class="round01-source">Round01 · ${esc(entry.deck)} · slide ${esc(entry.slide)} · ${esc(entry.scope)}</span>
+        </article>`).join("")}</div>
+      </section>`;
     }
 
     function comparisonSection(topicCode) {
@@ -2933,6 +3094,24 @@
       </figure>`;
     }
 
+    function conceptComments(entry, topicCode) {
+      const storageKey = conceptCommentKey(topicCode, entry.concept);
+      return `<details class="concept-comments" data-comment-key="${esc(storageKey)}">
+        <summary><span>Comments</span><span class="concept-comment-count" aria-live="polite">0 comments</span></summary>
+        <div class="concept-comments-body">
+          <ol class="concept-comment-list" aria-label="Comments for ${esc(entry.concept)}"><li class="concept-comment-empty">No comments yet. Add a study note or question.</li></ol>
+          <form class="concept-comment-form">
+            <div class="concept-comment-fields">
+              <label class="concept-comment-field"><span>Name <small>(optional)</small></span><input name="author" type="text" maxlength="40" autocomplete="name" placeholder="Anonymous"></label>
+              <label class="concept-comment-field"><span>Comment</span><textarea name="comment" maxlength="800" required placeholder="Add a study note or question…"></textarea></label>
+            </div>
+            <div class="concept-comment-actions"><button class="concept-comment-submit" type="submit">Post comment</button><span class="concept-comment-privacy">Saved only in this browser · not shared publicly</span></div>
+            <p class="concept-comment-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </details>`;
+    }
+
     function conceptSection(entries, figures = [], options = {}) {
       if (!entries.length) return "";
       const heading = options.heading || "Key concepts from Essential Knowledge";
@@ -2950,6 +3129,7 @@
             <p><b>Example</b><br>${esc(example)}</p>
             ${conceptVideoFor(entry, topicCode)}
             ${conceptQuiz(entry, topicCode)}
+            ${conceptComments(entry, topicCode)}
             <div class="concept-source-row">
               ${entry.cedCode ? `<a class="concept-source ced-concept-source" href="${cedPage(entry.cedPage)}" target="_blank" rel="noopener">CED ${esc(entry.cedCode)} ↗</a>` : ""}
               <a class="concept-source" href="${barronPage(entry.page)}" target="_blank" rel="noopener">Barron ${entry.definitionSource === "barron" ? "definition" : "context"} · PDF p. ${entry.page} ↗</a>
@@ -2975,7 +3155,8 @@
 
     function topicCard(topic, group, color) {
       const enrichment = barronEnrichment[topic.code];
-      const figures = [...(barronFigures[topic.code] || []), ...(myersFigures[topic.code] || []), ...(webFigures[topic.code] || [])];
+      const round01Entries = round01Enrichment[topic.code] || [];
+      const figures = [...(barronFigures[topic.code] || []), ...(myersFigures[topic.code] || []), ...(webFigures[topic.code] || []), ...(workshopFigures[topic.code] || [])];
       const concepts = cedConcepts[topic.code] || [];
       const barronOnlyConcepts = barronExtraConcepts[topic.code] || [];
       const details = cedFramework.topics[topic.code];
@@ -2991,6 +3172,7 @@
         ...cleanedEssentials.flat(),
         ...(glance?.skills || []).flatMap(code => [code, scienceSkillLookup[code]?.title || ""]),
         ...(enrichment?.points || []).map(strip), enrichment ? "Barron aligned enrichment" : "",
+        ...round01Entries.flatMap(entry => [entry.concept, entry.definition, entry.example, entry.deck, entry.scope]),
         ...(comparisonGroups[topic.code] || []).flatMap(group => [group.title, ...group.concepts]),
         ...figures.flatMap(figure => [figure.figure, figure.title, figure.alt, figure.caption, figure.scope]),
         ...concepts.flatMap(entry => [entry.concept, entry.definition, exampleFor(entry, topic.code)]),
@@ -3026,6 +3208,7 @@
           <div class="study-synthesis"><h4>Study synthesis</h4><ul>${topic.bullets.map(b => `<li>${b}</li>`).join("")}</ul></div>
           ${essentialBlock}
           ${conceptBlock}
+          ${round01Block(topic.code)}
           ${barronBlock}
           ${comparisonSection(topic.code)}
           <div class="card-footer"><span class="scope">Required framework</span><a class="source-link" href="${cedPage(topic.pages[0])}" target="_blank" rel="noopener" title="Open source PDF at page ${topic.pages[0]} in a new tab">${pageLabel(topic)} ↗</a></div>
@@ -3077,6 +3260,7 @@
         <div class="subsection-head"><h3>Barron research-method toolkit</h3><span>CED-aligned explanations from PDF pp. 36–61</span></div>
         <div class="research-grid">${researchMethodToolkit.map(researchMethodCard).join("")}</div>
         <div class="searchable" data-group="unit0" data-search="${esc(unit0Search)}">${conceptSection(unit0Entries, [...(barronFigures.unit0 || []), ...(myersFigures.unit0 || [])], { heading:"Research concepts from the Science Practices", note:`${unit0Entries.length} CED-aligned research concepts`, className:"unit0-concepts", topicCode:"unit0" })}</div>
+        ${round01Block("unit0")}
         ${comparisonSection("unit0")}
         <div class="subsection-head"><h3>Official Science Practice ledger</h3><span>All CED codes 1.A–4.B</span></div>
         <div class="cards">${cedFramework.sciencePractices.map(practiceCard).join("")}</div>
@@ -3230,7 +3414,109 @@
     document.getElementById("wiki").innerHTML = renderPage(currentPageView());
     adaptHostedSourceLinks(document.getElementById("wiki"));
 
+    const conceptCommentsStorageKey = "2026-ap-psych-ced-wiki.comments.v1";
+    let conceptCommentStore = readConceptCommentStore();
+
+    function readConceptCommentStore() {
+      try {
+        const parsed = JSON.parse(window.localStorage.getItem(conceptCommentsStorageKey) || "{}");
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      } catch (error) {
+        return {};
+      }
+    }
+
+    function saveConceptCommentStore() {
+      try {
+        window.localStorage.setItem(conceptCommentsStorageKey, JSON.stringify(conceptCommentStore));
+        return true;
+      } catch (error) {
+        return false;
+      }
+    }
+
+    function formatCommentTime(value) {
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return "Saved locally";
+      return new Intl.DateTimeFormat(undefined, { dateStyle:"medium", timeStyle:"short" }).format(date);
+    }
+
+    function renderConceptComments(section) {
+      if (!section) return;
+      const comments = Array.isArray(conceptCommentStore[section.dataset.commentKey]) ? conceptCommentStore[section.dataset.commentKey] : [];
+      const count = section.querySelector(".concept-comment-count");
+      const list = section.querySelector(".concept-comment-list");
+      count.textContent = `${comments.length} ${comments.length === 1 ? "comment" : "comments"}`;
+      list.replaceChildren();
+      if (!comments.length) {
+        const empty = document.createElement("li");
+        empty.className = "concept-comment-empty";
+        empty.textContent = "No comments yet. Add a study note or question.";
+        list.append(empty);
+        return;
+      }
+      comments.forEach(comment => {
+        const item = document.createElement("li");
+        item.className = "concept-comment-item";
+        const meta = document.createElement("div");
+        meta.className = "concept-comment-meta";
+        const author = document.createElement("span");
+        author.className = "concept-comment-author";
+        author.textContent = comment.author || "Anonymous";
+        const time = document.createElement("time");
+        time.className = "concept-comment-time";
+        time.dateTime = comment.createdAt || "";
+        time.textContent = formatCommentTime(comment.createdAt);
+        const remove = document.createElement("button");
+        remove.className = "concept-comment-delete";
+        remove.type = "button";
+        remove.dataset.commentId = comment.id;
+        remove.setAttribute("aria-label", `Delete comment by ${comment.author || "Anonymous"}`);
+        remove.textContent = "Delete";
+        const body = document.createElement("p");
+        body.className = "concept-comment-text";
+        body.textContent = comment.text || "";
+        meta.append(author, time, remove);
+        item.append(meta, body);
+        list.append(item);
+      });
+    }
+
+    function renderAllConceptComments() {
+      document.querySelectorAll(".concept-comments").forEach(renderConceptComments);
+    }
+
+    renderAllConceptComments();
+
     document.getElementById("wiki").addEventListener("submit", event => {
+      const commentForm = event.target.closest(".concept-comment-form");
+      if (commentForm) {
+        event.preventDefault();
+        const section = commentForm.closest(".concept-comments");
+        const authorInput = commentForm.elements.author;
+        const commentInput = commentForm.elements.comment;
+        const feedback = commentForm.querySelector(".concept-comment-feedback");
+        const text = String(commentInput.value || "").trim().slice(0, 800);
+        if (!text) {
+          feedback.textContent = "Write a comment before posting.";
+          commentInput.focus();
+          return;
+        }
+        const comment = {
+          id: window.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+          author: String(authorInput.value || "").trim().slice(0, 40) || "Anonymous",
+          text,
+          createdAt: new Date().toISOString()
+        };
+        const storageKey = section.dataset.commentKey;
+        const existing = Array.isArray(conceptCommentStore[storageKey]) ? conceptCommentStore[storageKey] : [];
+        conceptCommentStore[storageKey] = [...existing, comment];
+        const persisted = saveConceptCommentStore();
+        commentInput.value = "";
+        feedback.textContent = persisted ? "Comment added to this browser." : "Comment added for this session; browser storage is unavailable.";
+        renderConceptComments(section);
+        return;
+      }
       const form = event.target.closest(".concept-quiz-form");
       if (!form) return;
       event.preventDefault();
@@ -3246,9 +3532,10 @@
       if (!isCorrect) {
         [...form.querySelectorAll("input[type='radio']")].find(input => conceptKey(input.value) === conceptKey(form.dataset.answer))?.closest(".quiz-option")?.classList.add("is-correct");
       }
+      const answerDisplay = form.dataset.answerDisplay || form.dataset.answer;
       feedback.textContent = isCorrect
         ? `Correct. ${form.dataset.definition}`
-        : `Not quite. The answer is ${form.dataset.answer}. ${form.dataset.definition}`;
+        : `Not quite. The answer is ${answerDisplay}. ${form.dataset.definition}`;
     });
 
     document.getElementById("wiki").addEventListener("change", event => {
@@ -3256,6 +3543,25 @@
       if (!form) return;
       form.querySelectorAll(".quiz-option").forEach(option => option.classList.remove("is-correct", "is-wrong"));
       form.querySelector(".quiz-feedback").textContent = "";
+    });
+
+    document.getElementById("wiki").addEventListener("click", event => {
+      const remove = event.target.closest(".concept-comment-delete");
+      if (!remove) return;
+      const section = remove.closest(".concept-comments");
+      const storageKey = section.dataset.commentKey;
+      const comments = Array.isArray(conceptCommentStore[storageKey]) ? conceptCommentStore[storageKey] : [];
+      conceptCommentStore[storageKey] = comments.filter(comment => comment.id !== remove.dataset.commentId);
+      if (!conceptCommentStore[storageKey].length) delete conceptCommentStore[storageKey];
+      const persisted = saveConceptCommentStore();
+      renderConceptComments(section);
+      section.querySelector(".concept-comment-feedback").textContent = persisted ? "Comment deleted." : "Comment removed for this session; browser storage is unavailable.";
+    });
+
+    window.addEventListener("storage", event => {
+      if (event.key !== conceptCommentsStorageKey) return;
+      conceptCommentStore = readConceptCommentStore();
+      renderAllConceptComments();
     });
 
     const searchInput = document.getElementById("search");
@@ -3305,6 +3611,10 @@
       ...Object.entries(barronExtraConcepts).flatMap(([topicCode, entries]) => entries.map(entry => ({
         type:"enrichment", title:entry.concept, topicCode, page:pageForTopic(topicCode), id:conceptId(topicCode, entry.concept), pageLabel:pageLabelForTopic(topicCode),
         text:[entry.concept, entry.definition, exampleFor(entry, topicCode)].join(" ")
+      }))),
+      ...Object.entries(round01Enrichment).flatMap(([topicCode, entries]) => entries.map(entry => ({
+        type:"class note", title:entry.concept, topicCode, page:pageForTopic(topicCode), id:round01Id(topicCode, entry.concept), pageLabel:pageLabelForTopic(topicCode),
+        text:[entry.concept, entry.definition, entry.example, entry.deck, entry.scope].join(" ")
       })))
     ];
 

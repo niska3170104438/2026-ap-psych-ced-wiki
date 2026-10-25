@@ -12365,7 +12365,16 @@ window.barronExtraConcepts = {
   "1.1": [],
   "1.2": [],
   "1.3": [],
-  "1.4": [],
+  "1.4": [
+    {
+      "concept": "Pons",
+      "definition": "The pons is a brainstem structure just above the medulla that connects the hindbrain with the midbrain and forebrain. It helps coordinate communication across these regions and contributes to facial expression, sleep, and breathing regulation.",
+      "example": "After an injury just above the medulla, Lena has disrupted sleep and difficulty coordinating facial expressions even though her higher reasoning remains intact.",
+      "page": 79,
+      "exact": false,
+      "definitionSource": "ced-aligned"
+    }
+  ],
   "1.5": [],
   "1.6": [],
   "2.1": [],

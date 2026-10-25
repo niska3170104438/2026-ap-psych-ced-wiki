@@ -42,7 +42,7 @@ window.comparisonGroups = {
     { title:"Neuromuscular disorders", concepts:["Multiple sclerosis","Myasthenia gravis"] }
   ],
   "1.4": [
-    { title:"Hindbrain and arousal structures", concepts:["Brain stem","Medulla","Reticular activating system","Cerebellum"] },
+    { title:"Hindbrain and arousal structures", concepts:["Brain stem","Medulla","Pons","Reticular activating system","Cerebellum"] },
     { title:"Limbic and endocrine control structures", concepts:["Limbic system","Thalamus","Hypothalamus","Pituitary gland","Hippocampus","Amygdala","Reward center"] },
     { title:"Cortex and hemispheric organization", concepts:["Cerebral cortex","Cerebral hemispheres","Corpus callosum","Hemispheric specialization","Split-brain research","Contralateral hemispheric organization"] },
     { title:"Cortical lobes", concepts:["Occipital lobes","Temporal lobes","Parietal lobes","Frontal lobes"] },

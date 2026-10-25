@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Twenty-three engaging, source-backed cases for AP Psychology Unit 4: Social Psychology and Personality.">
+  <title>Unit 4 Psychology Casebook — Review Draft</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4efe4;
+      --panel: #fffdf8;
+      --ink: #18202b;
+      --muted: #65707c;
+      --line: #d9d0c0;
+      --indigo: #213a7a;
+      --blue: #3658a7;
+      --coral: #df6049;
+      --sage: #28756c;
+      --gold: #b8761f;
+      --violet: #7253a5;
+      --sky: #eaf1fb;
+      --shadow: 0 16px 44px rgba(35, 39, 47, .09);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      overflow-x: clip;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 91% 2%, rgba(223, 96, 73, .12), transparent 24rem),
+        linear-gradient(90deg, rgba(33, 58, 122, .026) 1px, transparent 1px),
+        var(--paper);
+      background-size: auto, 28px 28px, auto;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.58;
+    }
+
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    button { font: inherit; }
+
+    .skip-link {
+      position: fixed;
+      top: -56px;
+      left: 16px;
+      z-index: 100;
+      padding: 9px 13px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: white;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-height: 64px;
+      padding: 10px clamp(16px, 4vw, 52px);
+      border-bottom: 1px solid rgba(33, 58, 122, .14);
+      background: rgba(244, 239, 228, .92);
+      backdrop-filter: blur(18px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 0 0 auto;
+      font-weight: 850;
+      letter-spacing: -.02em;
+      text-decoration: none;
+    }
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 50%;
+      color: white;
+      background: var(--indigo);
+      font: 700 16px/1 Georgia, serif;
+      box-shadow: inset 0 0 0 4px rgba(255, 255, 255, .12);
+    }
+
+    .topic-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      margin-left: auto;
+      scrollbar-width: thin;
+    }
+    .topic-nav a {
+      flex: 0 0 auto;
+      padding: 6px 10px;
+      border-radius: 999px;
+      color: #3f4853;
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .topic-nav a:hover,
+    .topic-nav a:focus-visible { background: white; color: var(--indigo); outline: none; }
+
+    main { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(320px, .98fr);
+      gap: clamp(28px, 5vw, 72px);
+      align-items: center;
+      padding: clamp(54px, 8vw, 98px) 0 46px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      margin: 0 0 14px;
+      color: var(--coral);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 30px; height: 3px; background: currentColor; }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+    h1 {
+      max-width: 780px;
+      margin: 0;
+      color: var(--indigo);
+      font-size: clamp(48px, 7vw, 86px);
+      line-height: .98;
+      letter-spacing: -.055em;
+    }
+    .hero-deck {
+      max-width: 700px;
+      margin: 24px 0 0;
+      color: #46515e;
+      font-size: clamp(17px, 2vw, 21px);
+    }
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 30px;
+    }
+    .hero-stat {
+      padding: 14px 12px;
+      border-top: 3px solid var(--coral);
+      background: rgba(255, 253, 248, .72);
+    }
+    .hero-stat strong { display: block; color: var(--indigo); font-size: 22px; }
+    .hero-stat span { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+
+    .hero-art {
+      position: relative;
+      margin: 0;
+      transform: rotate(1.2deg);
+    }
+    .hero-art::before {
+      content: "";
+      position: absolute;
+      inset: 13px -12px -14px 18px;
+      z-index: -1;
+      border-radius: 24px;
+      background: var(--indigo);
+      transform: rotate(1.5deg);
+    }
+    .hero-art img {
+      width: 100%;
+      border: 1px solid #c7bba8;
+      border-radius: 22px;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .hero-art figcaption {
+      margin: 15px 2px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .reading-key {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 8px 0 62px;
+    }
+    .key-card {
+      position: relative;
+      padding: 18px 18px 18px 54px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255, 253, 248, .82);
+    }
+    .key-card::before {
+      position: absolute;
+      left: 17px;
+      top: 17px;
+      display: grid;
+      width: 26px;
+      height: 26px;
+      place-items: center;
+      border-radius: 50%;
+      color: white;
+      font-size: 13px;
+      font-weight: 900;
+    }
+    .key-card:nth-child(1)::before { content: "✓"; background: var(--sage); }
+    .key-card:nth-child(2)::before { content: "↻"; background: var(--gold); }
+    .key-card:nth-child(3)::before { content: "◎"; background: var(--violet); }
+    .key-card strong { display: block; color: var(--indigo); font-size: 13px; }
+    .key-card span { color: var(--muted); font-size: 12px; }
+
+    .filterbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding: 14px 0 24px;
+      border-top: 1px solid var(--line);
+    }
+    .filterbar-label { margin-right: 4px; color: var(--muted); font-size: 11px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+    .filter-button {
+      padding: 7px 12px;
+      border: 1px solid #cfc4b4;
+      border-radius: 999px;
+      background: rgba(255, 253, 248, .72);
+      color: #495361;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .filter-button:hover,
+    .filter-button:focus-visible { border-color: var(--blue); color: var(--indigo); outline: none; }
+    .filter-button[aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo); color: white; }
+
+    .topic-section { padding: 54px 0 44px; border-top: 1px solid var(--line); }
+    .section-head {
+      display: grid;
+      grid-template-columns: 118px minmax(0, 1fr) minmax(250px, 420px);
+      gap: 22px;
+      align-items: start;
+      margin-bottom: 28px;
+    }
+    .topic-number {
+      display: grid;
+      min-height: 78px;
+      place-items: center;
+      border: 1px solid var(--indigo);
+      border-radius: 18px;
+      color: var(--indigo);
+      background: rgba(255, 253, 248, .76);
+      font: 700 31px/1 Georgia, serif;
+    }
+    .section-title h2 {
+      margin: -4px 0 5px;
+      color: var(--indigo);
+      font-size: clamp(29px, 4vw, 45px);
+      line-height: 1.04;
+      letter-spacing: -.035em;
+    }
+    .section-title p { margin: 0; color: var(--coral); font-size: 12px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+    .section-intro { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+
+    .case-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
+    .case-card {
+      grid-column: span 12;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: 0 7px 24px rgba(38, 42, 49, .055);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .case-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .case-card[hidden] { display: none; }
+    .case-card.featured { grid-column: span 12; }
+    .card-top { padding: 22px 23px 14px; }
+    .card-kicker { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-bottom: 12px; }
+    .case-id { color: var(--coral); font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+    .type-badge, .evidence-badge {
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    .type-research { color: #185d57; background: #dff2ed; }
+    .type-case { color: #7a4b0c; background: #f8e9c9; }
+    .type-film { color: #5e438b; background: #eee6fa; }
+    .evidence-badge { margin-left: auto; color: #6a4b14; background: #f5ebd6; }
+    .evidence-badge.solid { color: #165b50; background: #e0f2ec; }
+    .evidence-badge.lens { color: #5b4182; background: #eee8f7; }
+    .case-card h3 { margin: 0 0 8px; color: var(--indigo); font-size: 25px; line-height: 1.13; letter-spacing: -.018em; }
+    .hook { margin: 0; color: #3f4a57; font-size: 15px; }
+    .hook strong { color: var(--coral); }
+
+    .card-body { display: grid; gap: 13px; padding: 0 23px 19px; }
+    .case-comic {
+      margin: 0 23px 20px;
+      overflow: hidden;
+      border: 1px solid #c9beac;
+      border-radius: 15px;
+      background: #f5ead6;
+      box-shadow: 0 8px 22px rgba(38, 42, 49, .08);
+    }
+    .case-comic img { width: 100%; height: auto; }
+    .case-comic figcaption {
+      padding: 9px 12px 10px;
+      border-top: 1px solid #d8cdbb;
+      color: var(--muted);
+      background: #fffaf0;
+      font-size: 11px;
+    }
+    .what-happened, .discuss {
+      margin: 0;
+      padding: 13px 14px;
+      border-radius: 13px;
+      background: #f3efe7;
+      color: #3f4852;
+      font-size: 13px;
+    }
+    .what-happened strong, .discuss strong { color: var(--indigo); }
+    .discuss { border-left: 3px solid var(--coral); background: #fff4ef; }
+    .concepts { display: flex; flex-wrap: wrap; gap: 6px; }
+    .concepts span { padding: 5px 9px; border: 1px solid #d8d1c4; border-radius: 999px; color: #53606c; background: white; font-size: 11px; font-weight: 750; }
+
+    .card-foot {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-top: auto;
+      padding: 14px 23px 17px;
+      border-top: 1px solid #ebe5da;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .card-foot::before { content: "SOURCE"; color: var(--sage); font-size: 9px; font-weight: 950; letter-spacing: .1em; }
+    .card-foot p { margin: 0; }
+    .card-foot a { color: var(--indigo); font-weight: 800; text-underline-offset: 2px; }
+    .card-foot a:hover { color: var(--coral); }
+
+    .context-figure {
+      grid-column: span 12;
+      display: grid;
+      grid-template-columns: minmax(260px, .8fr) minmax(0, 1.2fr);
+      gap: 24px;
+      align-items: center;
+      margin: 2px 0;
+      padding: 22px;
+      border-radius: var(--radius);
+      color: white;
+      background: var(--indigo);
+      box-shadow: var(--shadow);
+    }
+    .context-figure img { width: 100%; max-height: 330px; object-fit: contain; border-radius: 13px; background: #fff; }
+    .context-figure figcaption { font-size: 14px; }
+    .context-figure strong { display: block; margin-bottom: 7px; color: #ffd7ca; font: 700 22px/1.2 Georgia, serif; }
+    .context-figure small { display: block; margin-top: 12px; color: #cbd6ef; }
+
+    .empty-note { display: none; margin: 0 0 30px; padding: 14px; border: 1px dashed var(--line); border-radius: 14px; color: var(--muted); text-align: center; }
+    .topic-section.is-empty .empty-note { display: block; }
+    .topic-section.is-empty .section-head { opacity: .38; }
+
+    .source-method {
+      margin: 54px 0 0;
+      padding: clamp(24px, 4vw, 42px);
+      border-radius: 24px 24px 0 0;
+      color: #eef2fb;
+      background: #18264c;
+    }
+    .source-method h2 { margin: 0 0 9px; color: white; font-size: 31px; }
+    .source-method p { max-width: 850px; margin: 0; color: #cbd4e8; font-size: 14px; }
+    .method-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+    .method-grid div { padding: 16px; border: 1px solid rgba(255, 255, 255, .14); border-radius: 15px; background: rgba(255, 255, 255, .05); }
+    .method-grid strong { display: block; margin-bottom: 5px; color: #ffd7ca; }
+    .method-grid span { color: #cbd4e8; font-size: 12px; }
+
+    footer { padding: 24px 0 42px; color: var(--muted); font-size: 12px; text-align: center; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-art { max-width: 720px; }
+      .section-head { grid-template-columns: 88px minmax(0, 1fr); }
+      .section-intro { grid-column: 2; }
+      .case-card { grid-column: span 12; }
+      .reading-key, .method-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 68px; }
+      main { width: min(100% - 22px, 1180px); }
+      .topbar { padding-inline: 11px; }
+      .brand span:last-child { display: none; }
+      .hero { padding-top: 42px; }
+      .hero-art { transform: none; }
+      .hero-art::before { inset: 9px 0 -10px 10px; transform: none; }
+      h1 { font-size: 48px; }
+      .hero-meta { grid-template-columns: 1fr; }
+      .section-head { grid-template-columns: 1fr; gap: 13px; }
+      .topic-number { width: 84px; min-height: 56px; }
+      .section-intro { grid-column: 1; }
+      .context-figure { grid-template-columns: 1fr; }
+      .evidence-badge { margin-left: 0; }
+    }
+
+    @media print {
+      .topbar, .filterbar { display: none; }
+      body { background: white; }
+      main { width: 100%; }
+      .hero { min-height: auto; padding-top: 24px; }
+      .case-card { break-inside: avoid; box-shadow: none; }
+      .topic-section { break-before: page; }
+      .topic-section:first-of-type { break-before: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#casebook">Skip to the casebook</a>
+  <header class="topbar">
+    <a class="brand" href="unit-4.html" aria-label="Back to the Unit 4 wiki">
+      <span class="brand-mark">Ψ</span>
+      <span>AP Psychology · Unit 4</span>
+    </a>
+    <nav class="topic-nav" aria-label="Casebook topics">
+      <a href="#topic-41">4.1</a><a href="#topic-42">4.2</a><a href="#topic-43">4.3</a>
+      <a href="#topic-44">4.4</a><a href="#topic-45">4.5</a><a href="#topic-46">4.6</a><a href="#topic-47">4.7</a>
+    </nav>
+  </header>
+
+  <main id="casebook">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Review draft · all-English edition</p>
+        <h1 id="page-title">The Psychology Casebook</h1>
+        <p class="hero-deck">Twenty-three stories that turn Unit 4 vocabulary into something students can picture, question, and debate—from a cup of coffee to a reality-TV world.</p>
+        <div class="hero-meta" aria-label="Casebook summary">
+          <div class="hero-stat"><strong>7</strong><span>CED topics</span></div>
+          <div class="hero-stat"><strong>23</strong><span>class hooks</span></div>
+          <div class="hero-stat"><strong>3–4</strong><span>per topic</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/unit4-casebook/yale-coffee-experiment-comic-en.png" alt="Six-panel comic showing the procedure and result of the Yale hot-versus-iced coffee study" width="1536" height="1024">
+        <figcaption><strong>Case 01 comic.</strong> The famous Yale coffee result opens the door—and its replication history keeps the door open to better questions.</figcaption>
+      </figure>
+    </section>
+
+    <aside class="reading-key" aria-label="How to read the evidence labels">
+      <div class="key-card"><strong>Research</strong><span>A real study; the card links to the paper or an authoritative archive.</span></div>
+      <div class="key-card"><strong>Replication caution</strong><span>A memorable result whose size, reliability, or interpretation has been challenged.</span></div>
+      <div class="key-card"><strong>Fiction lens</strong><span>A story used to apply a concept—not evidence that the concept is true.</span></div>
+    </aside>
+
+    <div class="filterbar" aria-label="Filter cases by format">
+      <span class="filterbar-label">Show</span>
+      <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All 23</button>
+      <button class="filter-button" type="button" data-filter="research" aria-pressed="false">Research</button>
+      <button class="filter-button" type="button" data-filter="case" aria-pressed="false">Cases</button>
+      <button class="filter-button" type="button" data-filter="film" aria-pressed="false">Film &amp; fiction</button>
+    </div>
+
+    <section class="topic-section" id="topic-41">
+      <header class="section-head">
+        <div class="topic-number">4.1</div>
+        <div class="section-title"><p>Person perception</p><h2>Attribution Theory</h2></div>
+        <p class="section-intro">How quickly can context, roles, and expectations change the person we think we see?</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card featured" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 01</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Replication caution</span></div>
+            <h3>Can a warm cup make a stranger seem warmer?</h3>
+            <p class="hook"><strong>The hook:</strong> In a Yale elevator, a participant briefly held either hot or iced coffee for an experimenter. Minutes later, the participant judged a fictional person. The hot-cup group gave slightly “warmer” ratings.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/yale-coffee-experiment-comic-en.png" alt="Six-panel comic showing the Yale hot-versus-iced coffee study and its replication caution" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 01 comic · Physical warmth appeared to shift person perception in the original study, but later direct replications found effects near zero.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> The 2008 result became a vivid example of embodied cognition. Larger direct replications later found effects near zero, so the best lesson is not “coffee controls judgment,” but “striking first results need replication.”</p>
+            <div class="concepts"><span>person perception</span><span>priming</span><span>replication</span><span>operational definition</span></div>
+            <p class="discuss"><strong>Discuss:</strong> If you knew the original result before rating the target, how might demand characteristics change your response?</p>
+          </div>
+          <div class="card-foot"><p>Williams &amp; Bargh (2008), <a href="https://doi.org/10.1126/science.1162548">Science</a>; Chabris et al. (2019), <a href="https://doi.org/10.1027/1864-9335/a000361">Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card featured" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 02</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Classic study</span></div>
+            <h3>The quizmaster always looks smarter</h3>
+            <p class="hook"><strong>The hook:</strong> Imagine being assigned to write your own hardest trivia questions while someone else must answer them. Who will an observer think is more knowledgeable?</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-02-quizmaster-comic.png" alt="Six-panel comic showing the quiz-show experiment: random role assignment gives the quizmaster an informational advantage, yet observers judge the quizmaster as more knowledgeable" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 02 comic · The quizmaster’s role creates the advantage that observers overlook.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> In Ross and colleagues’ quiz-show experiment, questioners benefited from a powerful social role. Even when roles were assigned by chance, contestants and observers underestimated that situational advantage and rated questioners as more knowledgeable.</p>
+            <div class="concepts"><span>fundamental attribution error</span><span>situational attribution</span><span>social roles</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Where at school might a role make someone look more capable than they actually are?</p>
+          </div>
+          <div class="card-foot"><p>Ross, Amabile, &amp; Steinmetz (1977), <a href="https://doi.org/10.1037/0022-3514.35.7.485">Journal of Personality and Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card featured" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 03</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Debated classic</span></div>
+            <h3>The “intellectual bloomers” who were chosen at random</h3>
+            <p class="hook"><strong>The hook:</strong> Teachers were told that a test had identified children ready for an intellectual growth spurt. The test was fictional; the names were randomly selected.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-03-pygmalion-comic.png" alt="Six-panel comic showing the Pygmalion classroom study: researchers randomly select bloomers, teachers receive the names, expectations may alter classroom interactions, and effects are presented cautiously" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 03 comic · The mechanism is a self-fulfilling prophecy; later evidence suggests smaller, context-dependent effects.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Rosenthal and Jacobson reported gains consistent with a self-fulfilling prophecy: expectations may alter attention, feedback, and opportunities. The original IQ claims remain controversial; later work suggests expectancy effects are usually smaller and context-dependent.</p>
+            <div class="concepts"><span>self-fulfilling prophecy</span><span>expectancy effect</span><span>teacher behavior</span></div>
+            <p class="discuss"><strong>Discuss:</strong> How could a researcher measure whether teacher behavior—not just student ability—changed?</p>
+          </div>
+          <div class="card-foot"><p>Rosenthal &amp; Jacobson (1968), <a href="https://doi.org/10.1007/BF02322211">The Urban Review</a>; Jussim &amp; Harber (2005), <a href="https://doi.org/10.1207/s15327957pspr0902_3">review</a>.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section" id="topic-42">
+      <header class="section-head">
+        <div class="topic-number">4.2</div>
+        <div class="section-title"><p>Beliefs and behavior</p><h2>Attitudes &amp; Attitude Change</h2></div>
+        <p class="section-intro">Attitudes can guide behavior—but behavior, identity, and social context can also reshape attitudes.</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 04</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Classic study</span></div>
+            <h3>Would $1 persuade you better than $20?</h3>
+            <p class="hook"><strong>The hook:</strong> After completing painfully dull tasks, participants were paid either $1 or $20 to tell the next person the study was enjoyable. Later, the $1 group described the task more positively.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-04-cognitive-dissonance-comic.png" alt="Six-panel comic explaining Festinger and Carlsmith's one-dollar versus twenty-dollar cognitive-dissonance experiment" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 04 comic · A small reward offered too little external justification, increasing pressure to revise the attitude.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Twenty dollars offered an easy external justification for lying. One dollar did not, so participants had more dissonance to reduce—perhaps by deciding the task was not so bad after all.</p>
+            <div class="concepts"><span>cognitive dissonance</span><span>insufficient justification</span><span>attitude change</span></div>
+            <p class="discuss"><strong>Discuss:</strong> When have you changed your opinion to make sense of a choice you already made?</p>
+          </div>
+          <div class="card-foot"><p>Festinger &amp; Carlsmith (1959), <a href="https://doi.org/10.1037/h0041593">Journal of Abnormal and Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="case">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 05</span><span class="type-badge type-case">Field case</span><span class="evidence-badge">Historical limits</span></div>
+            <h3>A road trip exposed the attitude–behavior gap</h3>
+            <p class="hook"><strong>The hook:</strong> In the early 1930s, sociologist Richard LaPiere traveled across the United States with a Chinese couple. They were served at nearly every hotel and restaurant. Later, mailed questionnaires expressed far more exclusionary policies.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-05-lapiere-comic.png" alt="Six-panel comic showing LaPiere's road-trip observations, later mailed questionnaires, and the gap between stated attitudes and behavior" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 05 comic · Face-to-face service and later survey answers did not neatly match; the field case was not a controlled experiment.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Public behavior in a face-to-face situation did not neatly match stated prejudice on a later survey. The case is famous, but it was not a controlled experiment and the same employees may not have answered the letters.</p>
+            <div class="concepts"><span>attitude–behavior gap</span><span>prejudice</span><span>discrimination</span><span>field observation</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Which predicts behavior better: a general attitude question or a specific intention in a specific situation?</p>
+          </div>
+          <div class="card-foot"><p>LaPiere (1934), <a href="https://doi.org/10.2307/2570339">“Attitudes vs. Actions,” Social Forces</a>.</p></div>
+        </article>
+
+        <figure class="context-figure">
+          <img src="assets/barron/stereotype-cycle-figure-13-1.png" alt="Diagram showing a cycle among stereotypes, prejudice, and discrimination" width="970" height="520" loading="lazy">
+          <figcaption><strong>Three words, three levels</strong>A stereotype is a belief, prejudice is an attitude or feeling, and discrimination is behavior. They can reinforce one another, but they are not interchangeable.<small>Context image: Barron enrichment asset already included in the wiki.</small></figcaption>
+        </figure>
+
+        <article class="case-card featured" data-case-type="film">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 06</span><span class="type-badge type-film">Fiction lens</span><span class="evidence-badge lens">Not evidence</span></div>
+            <h3><em>Zootopia</em>: when a label writes the script</h3>
+            <p class="hook"><strong>The hook:</strong> Judy Hopps and Nick Wilde live in a city where species categories come with instant assumptions: harmless bunny, untrustworthy fox, dangerous predator. Those expectations affect fear, opportunity, and behavior.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-06-zootopia-fiction-lens-comic.png" alt="Six-panel fiction-lens comic using an animal city to distinguish stereotypes, prejudice, discrimination, and self-fulfilling prophecy" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 06 comic · A fiction lens for separating beliefs, feelings, actions, and feedback loops—not empirical evidence.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Use it as a lens:</strong> Pause a scene and sort what you observe into stereotype (belief), prejudice (feeling), and discrimination (action). Then ask how Nick’s response to others’ expectations resembles a self-fulfilling prophecy.</p>
+            <div class="concepts"><span>stereotype</span><span>prejudice</span><span>discrimination</span><span>self-fulfilling prophecy</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Where does the film simplify real-world prejudice, and why does that simplification matter?</p>
+          </div>
+          <div class="card-foot"><p>Walt Disney Animation Studios (2016), <a href="https://movies.disney.com/zootopia">official film page</a>.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section" id="topic-43">
+      <header class="section-head">
+        <div class="topic-number">4.3</div>
+        <div class="section-title"><p>Pressure, groups, helping</p><h2>Psychology of Social Situations</h2></div>
+        <p class="section-intro">The room, the authority figure, and the other people present can all redirect behavior.</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 07</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Classic study</span></div>
+            <h3>Which line matches? The room says the wrong one.</h3>
+            <p class="hook"><strong>The hook:</strong> The answer looked obvious—until every other person in the room confidently chose the same wrong line. They were confederates; the real participant answered near the end.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-07-asch-conformity-comic.png" alt="Six-panel comic showing Asch's line-judgment conformity procedure and the effect of unanimity and dissent" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 07 comic · A unanimous majority increased conformity; one dissenter made independence easier.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> In Asch’s line-judgment studies, many participants conformed on at least one critical trial, yet many responses remained independent. A unanimous majority mattered; even one dissenter sharply reduced conformity.</p>
+            <div class="concepts"><span>conformity</span><span>normative influence</span><span>unanimity</span><span>confederate</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Is agreeing publicly while disagreeing privately genuine attitude change?</p>
+          </div>
+          <div class="card-foot"><p>Asch (1956), <a href="https://doi.org/10.1037/h0093718">Psychological Monographs</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 08</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Major ethics warning</span></div>
+            <h3>“The experiment requires that you continue.”</h3>
+            <p class="hook"><strong>The hook:</strong> An authority figure in a lab coat instructed participants to increase a learner’s electric shock after each error. The learner’s cries were recorded and no real shocks were delivered—but participants believed the setup.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-08-milgram-obedience-comic.png" alt="Six-panel comic showing Milgram's obedience procedure, participant distress, the recorded learner, and the ethics lesson" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 08 comic · Authority and the laboratory situation supported obedience, while deception and distress created major ethical concerns.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> In Milgram’s first published condition, 65% continued to the 450-volt endpoint. The result became a landmark in obedience—and a lasting lesson in deception, stress, informed consent, and research ethics.</p>
+            <div class="concepts"><span>obedience</span><span>authority</span><span>deception</span><span>ethics</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Which features of the situation transferred responsibility away from the participant?</p>
+          </div>
+          <div class="card-foot"><p>Milgram (1963), <a href="https://doi.org/10.1037/h0040525">Journal of Abnormal and Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 09</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Classic study</span></div>
+            <h3>The room fills with smoke. Everyone keeps working.</h3>
+            <p class="hook"><strong>The hook:</strong> While filling out a questionnaire, students saw smoke seep into the room. Alone, 75% reported it. With two passive confederates, only 10% did.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-09-smoke-room-comic.png" alt="Six-panel comic showing the smoke-filled-room experiment and how passive bystanders can suppress reporting" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 09 comic · Other people’s calm behavior supplied misleading information about an ambiguous emergency.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Other people supplied misleading information: if they looked unconcerned, perhaps the smoke was harmless. The study shows pluralistic ignorance alongside diffusion of responsibility—not simply “people are uncaring.”</p>
+            <div class="concepts"><span>bystander effect</span><span>pluralistic ignorance</span><span>informational influence</span></div>
+            <p class="discuss"><strong>Discuss:</strong> What single sentence could make intervention more likely in a real emergency?</p>
+          </div>
+          <div class="card-foot"><p>Latané &amp; Darley (1968), <a href="https://doi.org/10.1037/h0026570">Journal of Personality and Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="case">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 10</span><span class="type-badge type-case">Field experiment</span><span class="evidence-badge">Ethics &amp; scope limits</span></div>
+            <h3>Rattlers vs. Eagles at Robbers Cave</h3>
+            <p class="hook"><strong>The hook:</strong> At a summer camp, two groups of boys formed identities, then competed for prizes. Hostility escalated. Pleasant contact alone did little; shared problems that required both groups to cooperate helped reduce conflict.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-10-robbers-cave-comic.png" alt="Six-panel comic showing group formation, competition, hostility, and superordinate goals in the Robbers Cave field experiment" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 10 comic · Competition intensified intergroup conflict; shared goals requiring cooperation helped reduce it.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Sherif’s team used competition and later superordinate goals to study group conflict. The homogeneous all-boy sample, hidden manipulation, and distress sharply limit how the project should be generalized or repeated today.</p>
+            <div class="concepts"><span>in-group bias</span><span>out-group hostility</span><span>superordinate goals</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Why might “just spend time together” fail when two groups still compete for scarce rewards?</p>
+          </div>
+          <div class="card-foot"><p>Sherif et al. (1954/1961), <a href="https://www.yorku.ca/pclassic/Sherif/">full Robbers Cave report</a>, York University Classics in Psychology.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section" id="topic-44">
+      <header class="section-head">
+        <div class="topic-number">4.4</div>
+        <div class="section-title"><p>Hidden conflict and human growth</p><h2>Psychodynamic &amp; Humanistic Theories</h2></div>
+        <p class="section-intro">Three historical windows show how differently psychologists have tried to understand a person.</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card" data-case-type="case">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 11</span><span class="type-badge type-case">Historical case</span><span class="evidence-badge">Not controlled evidence</span></div>
+            <h3>Freud’s “Rat Man” notes tell two stories</h3>
+            <p class="hook"><strong>The hook:</strong> In 1907, Freud treated a young lawyer troubled by obsessive fears. Freud’s surviving session notes let historians compare the messy clinical record with the polished case he later published.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-11-rat-man-comic.png" alt="Six-panel comic presenting Freud's Rat Man as a historical case study and contrasting clinical notes with later interpretation" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 11 comic · A rich case can generate interpretations, but one therapist’s record cannot establish causation.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Why it matters:</strong> The case demonstrates psychodynamic attention to unconscious conflict, symbolism, and childhood experience. It also shows why a therapist’s interpretation and a single remembered life story cannot establish cause.</p>
+            <div class="concepts"><span>unconscious conflict</span><span>case study</span><span>interpretation</span><span>psychodynamic theory</span></div>
+            <p class="discuss"><strong>Discuss:</strong> What can a detailed case reveal that an experiment cannot—and what can it never prove?</p>
+          </div>
+          <div class="card-foot"><p>Freud’s “Rat Man” manuscript, <a href="https://www.loc.gov/exhibits/freud/ex/41.html">Library of Congress</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="case">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 12</span><span class="type-badge type-case">Assessment case</span><span class="evidence-badge">Validity disputed</span></div>
+            <h3>What do you see in an inkblot?</h3>
+            <p class="hook"><strong>The hook:</strong> Ten ambiguous inkblots invite wildly different answers: a bat, two dancers, a crab, nothing at all. Projective theories propose that people reveal hidden concerns as they impose meaning.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-12-rorschach-comic.png" alt="Six-panel comic showing Rorschach inkblot responses, standardized scoring, and limits on validity claims" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 12 comic · Standardization can improve consistency, but support is limited to some indices rather than every interpretation.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Evidence check:</strong> Standardized scoring can make some Rorschach indices useful, but broad claims about uncovering personality or diagnosis are not equally supported. Reviews find evidence for a limited subset, not the whole interpretive tradition.</p>
+            <div class="concepts"><span>projective test</span><span>reliability</span><span>validity</span><span>standardization</span></div>
+            <p class="discuss"><strong>Discuss:</strong> How could two clinicians test whether they score the same response consistently?</p>
+          </div>
+          <div class="card-foot"><p>Lilienfeld, Wood, &amp; Garb (2000), <a href="https://pubmed.ncbi.nlm.nih.gov/26151980/">Psychological Science in the Public Interest</a>.</p></div>
+        </article>
+
+        <article class="case-card featured" data-case-type="case">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 13</span><span class="type-badge type-case">Filmed session</span><span class="evidence-badge">Demonstration</span></div>
+            <h3>One client, three therapists: the Gloria films</h3>
+            <p class="hook"><strong>The hook:</strong> In a 1965 training film, the same client—Gloria—met separately with Carl Rogers, Fritz Perls, and Albert Ellis. Their contrasting styles make abstract theories immediately visible.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-13-gloria-films-comic.png" alt="Six-panel comic contrasting the three therapy approaches in the Gloria training films and emphasizing Rogers's person-centered style" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 13 comic · The filmed sessions demonstrate contrasting therapeutic styles; they are not a treatment-outcome experiment.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Watch Rogers:</strong> He follows Gloria’s experience, reflects meaning, and tries to communicate empathy, genuineness, and unconditional positive regard. The film is a demonstration, not a treatment-outcome experiment.</p>
+            <div class="concepts"><span>person-centered therapy</span><span>unconditional positive regard</span><span>self-concept</span><span>congruence</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Which exact therapist behaviors communicate acceptance without automatically approving every choice?</p>
+          </div>
+          <div class="card-foot"><p>Shostrom (producer/director, c. 1965), <a href="https://discover.library.unt.edu/catalog/b1188837">Three Approaches to Psychotherapy</a>, University of North Texas catalog.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section" id="topic-45">
+      <header class="section-head">
+        <div class="topic-number">4.5</div>
+        <div class="section-title"><p>Traits meet situations</p><h2>Social-Cognitive &amp; Trait Theories</h2></div>
+        <p class="section-intro">Personality leaves patterns, but environments and beliefs help decide which pattern appears.</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 14</span><span class="type-badge type-research">Digital research</span><span class="evidence-badge solid">Large dataset</span></div>
+            <h3>Your “Likes” can become a personality test</h3>
+            <p class="hook"><strong>The hook:</strong> Could a computer infer traits from liking curly fries, a band, or a TV show? Researchers analyzed Facebook Likes and questionnaire data from more than 58,000 volunteers.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-14-digital-personality-comic-v2.png" alt="Six-panel comic showing how consented digital activity patterns can be compared with personality self-reports while emphasizing privacy and prediction limits" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 14 comic · Digital traces may predict group-level patterns, but correlation does not define a person or establish cause.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Statistical models predicted several personal attributes and traits above chance from digital behavior. Prediction is not mind-reading or destiny: group-level patterns can be imperfect for individuals, and the privacy stakes are substantial.</p>
+            <div class="concepts"><span>Big Five</span><span>personality inventory</span><span>predictive validity</span><span>privacy</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Should an accurate prediction be considered fair to use in hiring, insurance, or advertising?</p>
+          </div>
+          <div class="card-foot"><p>Kosinski, Stillwell, &amp; Graepel (2013), <a href="https://doi.org/10.1073/pnas.1218772110">Proceedings of the National Academy of Sciences</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="film">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 15</span><span class="type-badge type-film">Fiction lens</span><span class="evidence-badge lens">Not evidence</span></div>
+            <h3><em>The Truman Show</em>: a personality inside a set</h3>
+            <p class="hook"><strong>The hook:</strong> Truman’s town, weather, job, friends, and fears are engineered for television. Yet he interprets clues, changes his choices, and eventually changes the environment pushing back on him.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-15-truman-show-fiction-lens-comic.png" alt="Six-panel fiction-lens comic showing reciprocal influence among a person's beliefs, behavior, and engineered environment" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 15 comic · The story makes reciprocal determinism visible as person, behavior, and environment repeatedly change one another.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Use it as a lens:</strong> Map the story as reciprocal determinism: person factors (beliefs and traits), behavior (searching or avoiding), and environment (the set and its producers) continuously influence one another.</p>
+            <div class="concepts"><span>reciprocal determinism</span><span>person × situation</span><span>self-efficacy</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Which part of Truman’s behavior looks stable across situations, and which part changes when his beliefs change?</p>
+          </div>
+          <div class="card-foot"><p>Paramount Pictures (1998), <a href="https://www.paramountpictures.com/movies/the-truman-show">official film page</a>.</p></div>
+        </article>
+
+        <figure class="context-figure">
+          <img src="assets/myers/reciprocal-determinism.jpg" alt="Diagram showing reciprocal links among personal factors, behavior, and environment" width="510" height="420" loading="lazy">
+          <figcaption><strong>A loop, not a one-way cause</strong>Bandura’s social-cognitive view asks how the person, behavior, and environment keep modifying one another. Use the triangle to annotate any choice Truman makes.<small>Context image: Myers figure asset already included in the wiki.</small></figcaption>
+        </figure>
+
+        <article class="case-card featured" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 16</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Small experiment</span></div>
+            <h3>The marshmallow test changes when adults break promises</h3>
+            <p class="hook"><strong>The hook:</strong> Before the waiting task, an experimenter either kept or broke promises about bringing better art supplies and stickers. Children who met the unreliable adult waited about 3 minutes; those in the reliable condition waited about 12.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-16-marshmallow-reliability-comic.png" alt="Six-panel comic showing how a reliable or unreliable adult changed children's waiting in a marshmallow task" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 16 comic · Waiting reflected beliefs about whether promises and future rewards were trustworthy, not only a fixed trait.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Waiting was not simply a fixed “willpower trait.” A child’s rational belief about whether adults and future rewards were trustworthy changed behavior. The sample was small, so treat the size cautiously.</p>
+            <div class="concepts"><span>person–situation interaction</span><span>self-regulation</span><span>expectancies</span></div>
+            <p class="discuss"><strong>Discuss:</strong> How does this result change the story we tell about a child who eats the first marshmallow?</p>
+          </div>
+          <div class="card-foot"><p>Kidd, Palmeri, &amp; Aslin (2013), <a href="https://doi.org/10.1016/j.cognition.2012.08.004">Cognition</a>.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section" id="topic-46">
+      <header class="section-head">
+        <div class="topic-number">4.6</div>
+        <div class="section-title"><p>Needs, rewards, and arousal</p><h2>Motivation</h2></div>
+        <p class="section-intro">From dancing mice to hungry volunteers, motivation looks different when needs and incentives change.</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 17</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Myth-busting classic</span></div>
+            <h3>Yerkes–Dodson began with dancing mice—not exams</h3>
+            <p class="hook"><strong>The hook:</strong> In 1908, mice learned which of two boxes was safe while different electric-shock intensities motivated escape. For a difficult discrimination, medium shock produced the fastest learning.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-17-yerkes-dodson-comic.png" alt="Six-panel comic showing the original dancing-mice task behind the Yerkes-Dodson law and limits of the universal inverted-U interpretation" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 17 comic · The original mouse-learning result became a useful model, not a precise universal law for every human performance.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> The familiar inverted-U is a useful classroom model, but the original study did not prove one universal curve for every human task. Optimal arousal depends on difficulty, skill, and what “performance” means.</p>
+            <div class="concepts"><span>arousal theory</span><span>Yerkes–Dodson law</span><span>task difficulty</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Why might a practiced free throw and a new calculus proof need different arousal levels?</p>
+          </div>
+          <div class="card-foot"><p>Yerkes &amp; Dodson (1908), <a href="https://psychclassics.yorku.ca/Yerkes/Law/">full original article</a>, York University Classics in Psychology.</p></div>
+        </article>
+
+        <figure class="context-figure">
+          <img src="assets/barron/yerkes-dodson-figure-15-1.png" alt="Illustration of the inverted-U relationship between arousal and performance" width="820" height="640" loading="lazy">
+          <figcaption><strong>Useful model, careful claim</strong>The curve prompts a question: “Optimal for which task and which person?” It should not be treated as a precise biological law that predicts every performance.<small>Context image: Barron enrichment asset already included in the wiki.</small></figcaption>
+        </figure>
+
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 18</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Classic study</span></div>
+            <h3>The “Good Player Award” that made drawing less fun</h3>
+            <p class="hook"><strong>The hook:</strong> Preschoolers who already loved drawing with markers were assigned to conditions. Some expected a fancy certificate for drawing; later, those children spent less free-choice time with the markers.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-18-overjustification-comic.png" alt="Six-panel comic showing how an expected controlling reward can reduce later free-choice drawing" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 18 comic · Expected rewards can shift the perceived reason for an enjoyable activity, though reward effects depend on context.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> An expected, controlling reward can shift the perceived reason for an activity from “I enjoy this” to “I do this for the prize.” Rewards do not always reduce motivation; timing, meaning, and whether they signal competence matter.</p>
+            <div class="concepts"><span>intrinsic motivation</span><span>extrinsic motivation</span><span>overjustification</span></div>
+            <p class="discuss"><strong>Discuss:</strong> How could a teacher reward progress without turning learning into point collection?</p>
+          </div>
+          <div class="card-foot"><p>Lepper, Greene, &amp; Nisbett (1973), <a href="https://doi.org/10.1037/h0035519">Journal of Personality and Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="case">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 19</span><span class="type-badge type-case">Historical research</span><span class="evidence-badge">Content note: food restriction</span></div>
+            <h3>When hunger takes over the mind</h3>
+            <p class="hook"><strong>The hook:</strong> During World War II, 36 conscientious-objector volunteers entered the Minnesota Starvation Experiment. Months of semi-starvation changed far more than body weight: food thoughts, recipes, irritability, and social withdrawal crowded daily life.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-19-minnesota-starvation-comic.png" alt="Six-panel comic showing the Minnesota Starvation Experiment, the psychological effects of prolonged hunger, and its ethical and generalizability limits" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 19 comic · Prolonged hunger reorganized attention, thought, emotion, and social behavior—not only body weight.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> The project aimed to guide famine rehabilitation and reveals how a biological need can organize attention and motivation. Its all-male volunteer sample and extreme conditions limit generalization—and such a protocol would face major ethical scrutiny today.</p>
+            <div class="concepts"><span>drive reduction</span><span>homeostasis</span><span>hunger</span><span>biological motives</span></div>
+            <p class="discuss"><strong>Discuss:</strong> How does hunger change what people notice, remember, and choose—not only how much they eat?</p>
+          </div>
+          <div class="card-foot"><p>University of Minnesota Medical School, <a href="https://med.umn.edu/news/umn-follow-study-looks-back-40s-starvation-study">history of the Minnesota Starvation Experiment</a>.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic-section" id="topic-47">
+      <header class="section-head">
+        <div class="topic-number">4.7</div>
+        <div class="section-title"><p>Body, appraisal, expression</p><h2>Emotion</h2></div>
+        <p class="section-intro">Emotion is not one thing: bodily arousal, interpretation, expression, and culture each enter the story.</p>
+      </header>
+      <p class="empty-note">No cases in this topic match the current filter.</p>
+      <div class="case-grid">
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 20</span><span class="type-badge type-research">Research</span><span class="evidence-badge">Debated classic</span></div>
+            <h3>A racing heart: anger or euphoria?</h3>
+            <p class="hook"><strong>The hook:</strong> Men received epinephrine or a placebo, then waited with a confederate who acted either euphoric or angry. Information about the injection’s effects was also manipulated.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-20-two-factor-emotion-comic-v2.png" alt="Six-panel comic showing how physiological arousal and a context-based cognitive label combine in the two-factor theory of emotion" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 20 comic · Ambiguous bodily arousal can be interpreted through social context, illustrating the two-factor theory.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Schachter and Singer argued that ambiguous arousal can be labeled using social context—the two-factor theory. The study’s complex pattern, small cells, and later replication problems make it a theory-generating classic, not a clean final proof.</p>
+            <div class="concepts"><span>two-factor theory</span><span>physiological arousal</span><span>cognitive label</span></div>
+            <p class="discuss"><strong>Discuss:</strong> What would the theory predict if the source of your racing heart were completely obvious?</p>
+          </div>
+          <div class="card-foot"><p>Schachter &amp; Singer (1962), <a href="https://doi.org/10.1037/h0046234">Psychological Review</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 21</span><span class="type-badge type-research">Replication story</span><span class="evidence-badge">Evidence mixed</span></div>
+            <h3>A pen in your teeth: can a pose create a feeling?</h3>
+            <p class="hook"><strong>The hook:</strong> A famous experiment asked people to hold a pen in ways that activated smile-like or pout-like muscles, then rate cartoons. The “smile” group reportedly found them funnier.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-21-facial-feedback-replication-comic-v2.png" alt="Six-panel comic showing the original pen-holding facial-feedback task and a later multi-lab failure to reproduce the effect" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 21 comic · A memorable original effect faced a failed direct replication, illustrating why reliability must be tested.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Replication check:</strong> In 2016, 17 laboratories closely repeated the study and found no reliable effect. Broader research leaves room for small, context-sensitive facial-feedback effects, but the dramatic classroom version is too certain.</p>
+            <div class="concepts"><span>facial-feedback hypothesis</span><span>direct replication</span><span>effect size</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Which conclusion is justified: “facial feedback is false,” “this procedure failed,” or something in between?</p>
+          </div>
+          <div class="card-foot"><p>Strack, Martin, &amp; Stepper (1988), <a href="https://doi.org/10.1037/0022-3514.54.5.768">original study</a>; Wagenmakers et al. (2016), <a href="https://doi.org/10.1177/1745691616674458">17-lab replication</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="research">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 22</span><span class="type-badge type-research">Field research</span><span class="evidence-badge">Cross-cultural evidence</span></div>
+            <h3>Blind athletes and the face of victory</h3>
+            <p class="hook"><strong>The hook:</strong> Researchers compared facial expressions of sighted Olympic athletes and blind Paralympic athletes—including athletes blind from birth—after wins and losses.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-22-blind-athletes-comic.png" alt="Six-panel comic comparing emotional expressions of sighted and congenitally blind athletes and explaining universal expressions and display rules" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 22 comic · Similar spontaneous expressions support biological contributions, while social display rules shape expression management.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>What happened:</strong> Similar spontaneous expressions across sighted and congenitally blind athletes support a biological contribution to emotional expression. At the same time, athletes managed expressions in socially patterned ways, highlighting cultural display rules.</p>
+            <div class="concepts"><span>universal emotions</span><span>facial expression</span><span>display rules</span><span>nature and nurture</span></div>
+            <p class="discuss"><strong>Discuss:</strong> How can an expression have biological roots and still be shaped by culture?</p>
+          </div>
+          <div class="card-foot"><p>Matsumoto &amp; Willingham (2009), <a href="https://doi.org/10.1037/a0014037">Journal of Personality and Social Psychology</a>.</p></div>
+        </article>
+
+        <article class="case-card" data-case-type="film">
+          <div class="card-top">
+            <div class="card-kicker"><span class="case-id">CASE 23</span><span class="type-badge type-film">Fiction lens</span><span class="evidence-badge lens">Metaphor, not anatomy</span></div>
+            <h3><em>Inside Out</em>: what if sadness has a job?</h3>
+            <p class="hook"><strong>The hook:</strong> Riley’s emotions become characters at a control console. Joy tries to keep Sadness away—until the story reveals that sadness can signal need, invite support, and give an experience meaning.</p>
+          </div>
+          <figure class="case-comic">
+            <img src="assets/unit4-casebook/case-23-inside-out-fiction-lens-comic.png" alt="Six-panel fiction-lens comic showing how sadness can guide appraisal, attention, memory, and social support without treating emotions as literal brain agents" width="1536" height="1024" loading="lazy">
+            <figcaption>Case 23 comic · The control room is a metaphor for emotion’s functions, not a literal diagram of the brain.</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="what-happened"><strong>Use it as a lens:</strong> The control room is not a map of the brain, and emotions are not tiny agents. It is a useful metaphor for how emotion guides attention, memory, appraisal, and social communication.</p>
+            <div class="concepts"><span>emotion functions</span><span>appraisal</span><span>memory</span><span>social signaling</span></div>
+            <p class="discuss"><strong>Discuss:</strong> Which scenes show an emotion changing Riley’s interpretation rather than simply causing an action?</p>
+          </div>
+          <div class="card-foot"><p>Pixar Animation Studios (2015), <a href="https://www.pixar.com/inside-out">official film page</a>.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="source-method">
+      <h2>Editorial note for review</h2>
+      <p>The cases were selected for memorability and direct fit with the 2026 AP Psychology Unit 4 concepts. Research cards link to original papers or authoritative archives; caution labels flag replication, validity, ethics, or generalizability issues. Film cards are prompts for application, never substitutes for empirical evidence.</p>
+      <div class="method-grid">
+        <div><strong>Use as a hook</strong><span>Reveal the title and opening question before teaching the term.</span></div>
+        <div><strong>Ask for the boundary</strong><span>Have students name what the evidence does—and does not—support.</span></div>
+        <div><strong>Transfer the idea</strong><span>End by applying the concept to a new school, media, or everyday situation.</span></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer>AP Psychology Unit 4 · Casebook review draft · September 2026</footer>
+
+  <script>
+    const buttons = [...document.querySelectorAll('.filter-button')];
+    const cards = [...document.querySelectorAll('.case-card')];
+    const sections = [...document.querySelectorAll('.topic-section')];
+
+    function applyFilter(filter) {
+      cards.forEach((card) => {
+        card.hidden = filter !== 'all' && card.dataset.caseType !== filter;
+      });
+      sections.forEach((section) => {
+        const visibleCards = [...section.querySelectorAll('.case-card')].filter((card) => !card.hidden);
+        section.classList.toggle('is-empty', visibleCards.length === 0);
+      });
+      buttons.forEach((button) => {
+        button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
+      });
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => applyFilter(button.dataset.filter));
+    });
+  </script>
+</body>
+</html>
