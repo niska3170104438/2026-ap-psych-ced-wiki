@@ -269,20 +269,7 @@
     }
 
     .shell {
-      display: grid;
-      grid-template-columns: 264px minmax(0, 1fr);
       min-height: calc(100vh - var(--topbar-height) - var(--unit-index-height));
-    }
-
-    aside {
-      position: sticky;
-      top: calc(var(--topbar-height) + var(--unit-index-height));
-      align-self: start;
-      height: calc(100vh - var(--topbar-height) - var(--unit-index-height));
-      padding: 28px 20px 30px 24px;
-      overflow-y: auto;
-      border-right: 1px solid rgba(33, 58, 122, .12);
-      background: rgba(255, 253, 248, .62);
     }
 
     .eyebrow {
@@ -294,70 +281,10 @@
       text-transform: uppercase;
     }
 
-    .side-title {
-      margin: 0 0 18px;
-      font-family: ui-serif, Georgia, serif;
-      font-size: 22px;
-      line-height: 1.15;
-    }
-
-    .nav-label {
-      margin: 22px 8px 7px;
-      color: #7b7469;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-    }
-
-    .toc {
-      display: grid;
-      gap: 3px;
-    }
-
-    .toc a {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 9px;
-      border-radius: 10px;
-      color: #38414b;
-      font-size: 13px;
-      text-decoration: none;
-    }
-
-    .toc a:hover,
-    .toc a:focus-visible {
-      background: #ebe6da;
-      color: var(--indigo);
-      outline: none;
-    }
-
-    .toc-num {
-      display: grid;
-      flex: 0 0 24px;
-      height: 24px;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel);
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    .source-note {
-      margin-top: 24px;
-      padding: 14px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: rgba(255,255,255,.52);
-      color: var(--muted);
-      font-size: 11px;
-    }
-
     main {
-      width: min(1180px, 100%);
+      width: min(1080px, 100%);
       min-width: 0;
+      margin: 0 auto;
       padding: 46px clamp(24px, 5vw, 72px) 100px;
     }
 
@@ -531,7 +458,7 @@
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 14px;
       min-width: 0;
     }
@@ -1145,7 +1072,7 @@
 
     .research-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 12px;
     }
 
@@ -1406,7 +1333,6 @@
     }
 
     .unit0-concepts { margin-top: 18px; }
-    .unit0-concepts .concept-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
     .barron-extra-concepts {
       margin-top: 14px;
@@ -1532,8 +1458,8 @@
     .concept-entry p {
       margin: 7px 0 0;
       color: #37473f;
-      font-size: 11.5px;
-      line-height: 1.5;
+      font-size: 0.9375rem;
+      line-height: 1.6;
     }
 
     .concept-entry p b {
@@ -1542,6 +1468,76 @@
       letter-spacing: .06em;
       text-transform: uppercase;
     }
+
+    .concept-definition-notes {
+      margin: 12px 0;
+      padding: 10px 14px 12px;
+      border-left: 3px solid var(--sage);
+      background: #f4f9f6;
+    }
+
+    .concept-definition-notes ul {
+      margin: 6px 0;
+      color: #37473f;
+      font-size: 0.9375rem;
+      line-height: 1.55;
+    }
+
+    .algorithm-flow {
+      margin: 14px 0;
+      padding: 16px;
+      border: 1px solid #cfdcd8;
+      border-radius: 12px;
+      background: #f4f9f6;
+      text-align: center;
+    }
+
+    .algorithm-flow figcaption { color: #184f48; font-weight: 800; }
+
+    .algorithm-node {
+      padding: 8px 12px;
+      border: 1px solid #c7d9d1;
+      border-radius: 8px;
+      background: #fff;
+      color: #27463c;
+      font-size: 0.9375rem;
+    }
+
+    .algorithm-main {
+      width: min(100%, 26rem);
+      margin: 12px auto 0;
+    }
+
+    .algorithm-decision { border-color: #93b7a7; background: #e7f2eb; font-weight: 700; }
+    .algorithm-arrow { display: block; color: #41715f; line-height: 1.5; }
+    .algorithm-branches {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 21px;
+    }
+    .algorithm-branches::before {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      height: 9px;
+      border-left: 1px solid #73998a;
+      content: "";
+    }
+    .algorithm-branches::after {
+      position: absolute;
+      top: 9px;
+      left: calc(25% - 2.5px);
+      right: calc(25% - 2.5px);
+      height: 8px;
+      border: 1px solid #73998a;
+      border-bottom: 0;
+      content: "";
+    }
+    .algorithm-branch-label { display: block; margin-bottom: 4px; color: #355c4c; font-size: 0.875rem; font-weight: 800; }
+    .algorithm-branch .algorithm-node + .algorithm-node { margin-top: 6px; }
+    .algorithm-branch .algorithm-node { overflow-wrap: anywhere; }
 
     .concept-quiz {
       margin-top: 12px;
@@ -1764,7 +1760,7 @@
 
     .concept-inline-figures {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 9px;
       margin-top: 12px;
     }
@@ -1860,7 +1856,7 @@
 
     .exam-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 14px;
       min-width: 0;
     }
@@ -1873,8 +1869,6 @@
       background: var(--panel);
       box-shadow: 0 4px 16px rgba(39, 42, 48, .045);
     }
-
-    .exam-card.wide { grid-column: span 2; }
 
     .exam-card h3 {
       margin: 0 0 12px;
@@ -1917,7 +1911,7 @@
 
     .verb-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 9px;
       margin-top: 12px;
     }
@@ -1934,7 +1928,7 @@
 
     .boundary-list {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 10px;
       margin: 0;
       padding: 0;
@@ -1952,7 +1946,7 @@
 
     .page-directory {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 14px;
       margin-top: 28px;
     }
@@ -2046,14 +2040,7 @@
     }
 
     @media (max-width: 950px) {
-      .shell { grid-template-columns: 1fr; }
-      aside { display: none; }
-      main { margin: 0 auto; }
-      .cards, .research-grid { grid-template-columns: 1fr; }
-      .unit0-concepts .concept-grid { grid-template-columns: 1fr; }
       .stats { grid-template-columns: repeat(2, 1fr); }
-      .exam-grid { grid-template-columns: 1fr 1fr; }
-      .exam-card.wide { grid-column: span 2; }
     }
 
     @media (max-width: 640px) {
@@ -2064,7 +2051,6 @@
       .search-step { display: none; }
       #search { padding-right: 14px; }
       main { padding: 28px 14px 70px; }
-      .page-directory { grid-template-columns: 1fr; }
       .mindmap-layout { grid-template-columns: 1fr; gap: 10px; }
       .mindmap-root { min-height: auto; }
       .mindmap-root::after, .mindmap-nodes::before { display: none; }
@@ -2084,12 +2070,8 @@
       details.card > summary { grid-template-columns: auto 1fr; }
       .unit-glance-head { align-items: flex-start; flex-direction: column; gap: 3px; }
       .lo-item, .card .ek-item { grid-template-columns: 1fr; }
-      .exam-grid { grid-template-columns: 1fr; }
-      .exam-card.wide { grid-column: auto; }
-      .boundary-list, .verb-grid { grid-template-columns: 1fr; }
       .barron-head { align-items: flex-start; flex-direction: column; }
       .barron-link { white-space: normal; }
-      .concept-inline-figures { grid-template-columns: 1fr; }
       .block-heading, .concept-section-head { align-items: flex-start; flex-direction: column; gap: 3px; }
       .comparison-section > summary { align-items: flex-start; flex-direction: column; gap: 3px; }
       .comparison-section > summary span { margin-left: 0; }
@@ -2103,7 +2085,7 @@
 
     @media print {
       body { background: white; }
-      .topbar, .unit-index, aside, .filters, .floating-back-top, .concept-comments { display: none !important; }
+      .topbar, .unit-index, .filters, .floating-back-top, .concept-comments { display: none !important; }
       .shell { display: block; }
       main { width: 100%; padding: 0; }
       .hero { color: black; background: white; border: 2px solid black; box-shadow: none; }
@@ -2137,6 +2119,7 @@
   <nav class="unit-index" aria-label="Frozen unit index">
     <span class="unit-index-label">Pages</span>
     <a href="index.html" data-page-link="home">Overview</a>
+    <a href="recall.html" id="recall-link" lang="zh-CN">随机抽背</a>
     <a href="unit-0.html" data-page-link="unit0">Unit 0</a>
     <a href="unit-1.html" data-page-link="unit1">Unit 1</a>
     <a href="unit-2.html" data-page-link="unit2">Unit 2</a>
@@ -2148,27 +2131,6 @@
   </nav>
 
   <div class="shell">
-    <aside aria-label="Wiki navigation">
-      <p class="eyebrow">Local study wiki</p>
-      <h2 class="side-title">Course map</h2>
-      <nav class="toc">
-        <a href="index.html" data-page-link="home"><span class="toc-num">00</span>Overview</a>
-        <a href="unit-0.html" data-page-link="unit0"><span class="toc-num">U0</span>Unit 0 · Science Practices</a>
-        <p class="nav-label">Course units</p>
-        <a href="unit-1.html" data-page-link="unit1"><span class="toc-num">01</span>Biological Bases</a>
-        <a href="unit-2.html" data-page-link="unit2"><span class="toc-num">02</span>Cognition</a>
-        <a href="unit-3.html" data-page-link="unit3"><span class="toc-num">03</span>Development + Learning</a>
-        <a href="unit-4.html" data-page-link="unit4"><span class="toc-num">04</span>Social + Personality</a>
-        <a href="unit-5.html" data-page-link="unit5"><span class="toc-num">05</span>Mental + Physical Health</a>
-        <p class="nav-label">Assessment</p>
-        <a href="exam.html" data-page-link="exam"><span class="toc-num">EX</span>Exam Playbook</a>
-        <a href="boundaries.html" data-page-link="boundaries"><span class="toc-num">↗</span>CED Boundaries</a>
-      </nav>
-      <div class="source-note">
-        Built from the CED Science Practices, all five Unit-at-a-Glance tables, 83 learning objectives, and 282 coded Essential Knowledge statements. The course topics contain 763 CED-derived concepts with definitions and scenario examples, plus 65 Unit 0 research concepts, 4 separately labeled Barron-only concepts, 21 Barron figures, 29 Myers figures, and 9 open-license web figures mapped to related concepts.
-      </div>
-    </aside>
-
     <main id="content">
       <section class="hero" id="overview">
         <p class="eyebrow">Concept-first · source-linked · offline</p>
@@ -2233,6 +2195,7 @@
     const pdfBase = new URL("../../AP Psychology/Psychology 以上全部资料打包/ap-psychology-course-and-exam-description.pdf", window.location.href).href;
     const barronBase = new URL("../../AP Psychology/Psychology 以上全部资料打包/Psychology Barron(2026)/AP Psychology Premium, 2026 - Barron's Educational Series.pdf", window.location.href).href;
     const myersBase = new URL("./Myers/.synto/working/MYERS Psychology for the AP Course OCR-final.pdf", window.location.href).href;
+    const myersFourthEditionBase = new URL("../../AP Psychology/Psychology 以上全部资料打包/Psychology 教材及教辅/Myers' Psychology for the AP® Course 4th Edition.pdf", window.location.href).href;
     const sourcePageUrl = (base, page) => {
       const url = new URL(base);
       url.hash = `page=${page}&zoom=page-width`;
@@ -2248,7 +2211,7 @@
 
     function adaptHostedSourceLinks(root) {
       if (!isHostedBuild) return;
-      const unpublishedPdfBases = [pdfBase, barronBase, myersBase].map(url => url.split("#")[0]);
+      const unpublishedPdfBases = [pdfBase, barronBase, myersBase, myersFourthEditionBase].map(url => url.split("#")[0]);
       root.querySelectorAll("a[href]").forEach(anchor => {
         const href = anchor.href.split("#")[0];
         if (!unpublishedPdfBases.includes(href)) return;
@@ -2325,14 +2288,14 @@
           ]},
           { code:"1.4", title:"The Brain", purpose:"Map major structures, lateralization, plasticity, and research methods to function.", pages:[46,47], ced:"39-40", terms:["brainstem","medulla","RAS","cerebellum","limbic","lobes","Broca","Wernicke","plasticity","EEG","fMRI"], bullets:[
             "<strong>Brainstem/medulla</strong>: breathing and heart rate. <strong>Reticular activating system and reward center</strong>: alertness, some movement, learning, cognition, and emotion. <strong>Cerebellum</strong>: balance, coordination, procedural learning.",
-            "The cortex includes two hemispheres, the corpus callosum, limbic structures (thalamus, hypothalamus, pituitary, hippocampus, amygdala), and four lobes.",
+            "The <strong>cerebral cortex</strong> covers the two cerebral hemispheres, each with four lobes. The <strong>corpus callosum</strong> connects the hemispheres. Deeper structures such as the amygdala, hippocampus, and hypothalamus have different functions.",
             "<strong>Occipital</strong>: vision. <strong>Temporal</strong>: auditory/language. <strong>Parietal</strong>: association and somatosensory processing. <strong>Frontal/prefrontal</strong>: language, higher-order thinking, executive function; motor cortex controls skeletal movement.",
             "Split-brain work reveals lateralization and contralateral organization. Language is typically left-lateralized: <strong>Broca</strong> production, <strong>Wernicke</strong> comprehension; damage can cause aphasia.",
             "<strong>Plasticity</strong> allows rewiring. Brain research uses EEG, fMRI, case studies, lesioning, and other surgical evidence."
           ]},
           { code:"1.5", title:"Sleep", purpose:"Explain consciousness, sleep architecture, dreams, functions, and disorders.", pages:[48,49], ced:"41-42", terms:["circadian","NREM","REM","REM rebound","dreams","insomnia","narcolepsy","sleep apnea"], bullets:[
             "Sleep and wakefulness are states of consciousness. The roughly 24-hour <strong>circadian rhythm</strong> can be disrupted by jet lag and shift work.",
-            "EEG patterns define stages: <strong>NREM 1-3</strong> decreases across the night; hypnagogic sensations occur entering NREM 1. <strong>REM</strong> is paradoxical, dream-rich, and more frequent later; deprivation can produce REM rebound.",
+            "EEG patterns help distinguish the sleep stages. <strong>Deep NREM-3</strong> is concentrated earlier in the night. <strong>REM</strong> periods generally lengthen later, with wake-like brain activity and temporary inhibition of most voluntary muscles. Hypnagogic sensations can occur as people enter NREM-1.",
             "Dream accounts in scope are <strong>activation-synthesis</strong> and <strong>consolidation</strong>. Sleep itself may consolidate memory and restore depleted resources.",
             "Know insomnia, narcolepsy, REM sleep behavior disorder, sleep apnea, and somnambulism, and connect disrupted sleep to waking performance and health."
           ]},
@@ -2563,7 +2526,7 @@
         "Hormone cues: <strong>adrenaline</strong> stress arousal, <strong>melatonin</strong> sleep timing, <strong>oxytocin</strong> bonding, <strong>ghrelin</strong> hunger, and <strong>leptin</strong> satiety/energy stores."
       ]},
       "1.4": { chapter:"Ch. 4", pages:[63,85], points:[
-        "The <strong>pons</strong>, located above the medulla, connects the hindbrain with the midbrain and forebrain; it also contributes to facial expression, sleep, and breathing regulation.",
+        "The <strong>pons</strong> lies just above the medulla and helps coordinate movement and regulate sleep.",
         "Within the listed limbic structures, the <strong>thalamus</strong> relays most sensory input, the <strong>hypothalamus</strong> regulates drives/homeostasis and endocrine activity, the <strong>hippocampus</strong> supports new explicit memories, and the <strong>amygdala</strong> supports emotion processing.",
         "EEG records electrical activity with fine timing; fMRI relates blood-oxygen changes to activity. Lesion and case evidence infer function from what changes after damage.",
         "Lateralization is specialization, not a fixed ‘left-brained/right-brained’ personality type; most behavior depends on coordinated hemispheres."
@@ -3112,6 +3075,47 @@
       </details>`;
     }
 
+    function conceptSearchTerms(entry, topicCode) {
+      const notes = entry.definitionNotes;
+      return [
+        entry.concept, entry.definition, exampleFor(entry, topicCode),
+        ...(entry.cedTerms || []), entry.cedCode || "",
+        ...(notes ? [notes.intro, notes.leadIn, ...notes.points, notes.conclusion] : [])
+      ];
+    }
+
+    function definitionNotesBlock(notes) {
+      if (!notes) return "";
+      return `<div class="concept-definition-notes">
+        <p>${esc(notes.intro)}</p>
+        <p>${esc(notes.leadIn)}</p>
+        <ul>${notes.points.map(point => `<li>${esc(point)}</li>`).join("")}</ul>
+        <p>${esc(notes.conclusion)}</p>
+      </div>`;
+    }
+
+    function algorithmFlowchart() {
+      return `<figure class="algorithm-flow">
+        <figcaption>Algorithm flowchart · Find Maya on a sign-up list</figcaption>
+        <div class="algorithm-main">
+          <div class="algorithm-node">Start at the top of the list.</div>
+          <span class="algorithm-arrow" aria-hidden="true">↓</span>
+          <div class="algorithm-node algorithm-decision">Does the current row say Maya?</div>
+        </div>
+        <div class="algorithm-branches">
+          <div class="algorithm-branch">
+            <span class="algorithm-branch-label">Yes</span>
+            <div class="algorithm-node">Stop. Maya is on the list.</div>
+          </div>
+          <div class="algorithm-branch">
+            <span class="algorithm-branch-label">No</span>
+            <div class="algorithm-node">If another row remains, move to it and repeat the check.</div>
+            <div class="algorithm-node">If no rows remain, stop. Maya is not on the list.</div>
+          </div>
+        </div>
+      </figure>`;
+    }
+
     function conceptSection(entries, figures = [], options = {}) {
       if (!entries.length) return "";
       const heading = options.heading || "Key concepts from Essential Knowledge";
@@ -3123,15 +3127,18 @@
         <div class="concept-grid">${entries.map(entry => {
           const related = relatedFiguresFor(entry.concept, figures);
           const example = exampleFor(entry, topicCode);
-          return `<article class="concept-entry" id="${esc(conceptId(topicCode, entry.concept))}" data-concept-key="${esc(conceptKey(entry.concept))}" data-search-target data-search="${esc([entry.concept, entry.definition, example, ...(entry.cedTerms || [])].join(" "))}">
+          return `<article class="concept-entry" id="${esc(conceptId(topicCode, entry.concept))}" data-concept-key="${esc(conceptKey(entry.concept))}" data-search-target data-search="${esc(conceptSearchTerms(entry, topicCode).join(" "))}">
             <h5>${esc(entry.concept)}</h5>
             <p><b>Definition</b><br>${esc(entry.definition)}</p>
+            ${definitionNotesBlock(entry.definitionNotes)}
             <p><b>Example</b><br>${esc(example)}</p>
+            ${topicCode === "2.2" && entry.concept === "Algorithms" ? algorithmFlowchart() : ""}
             ${conceptVideoFor(entry, topicCode)}
             ${conceptQuiz(entry, topicCode)}
             ${conceptComments(entry, topicCode)}
             <div class="concept-source-row">
               ${entry.cedCode ? `<a class="concept-source ced-concept-source" href="${cedPage(entry.cedPage)}" target="_blank" rel="noopener">CED ${esc(entry.cedCode)} ↗</a>` : ""}
+              ${entry.myersPage ? `<a class="concept-source" href="${sourcePageUrl(myersFourthEditionBase, entry.myersPage)}" target="_blank" rel="noopener">Myers 4e · PDF p. ${entry.myersPage} ↗</a>` : ""}
               <a class="concept-source" href="${barronPage(entry.page)}" target="_blank" rel="noopener">Barron ${entry.definitionSource === "barron" ? "definition" : "context"} · PDF p. ${entry.page} ↗</a>
               ${entry.definitionSource === "ced" ? `<span class="context-badge">definition condensed from CED</span>` : entry.definitionSource === "ced-aligned" ? `<span class="context-badge">CED-aligned synthesis · Barron context</span>` : ""}
             </div>
@@ -3175,8 +3182,8 @@
         ...round01Entries.flatMap(entry => [entry.concept, entry.definition, entry.example, entry.deck, entry.scope]),
         ...(comparisonGroups[topic.code] || []).flatMap(group => [group.title, ...group.concepts]),
         ...figures.flatMap(figure => [figure.figure, figure.title, figure.alt, figure.caption, figure.scope]),
-        ...concepts.flatMap(entry => [entry.concept, entry.definition, exampleFor(entry, topic.code)]),
-        ...barronOnlyConcepts.flatMap(entry => [entry.concept, entry.definition, exampleFor(entry, topic.code)])
+        ...concepts.flatMap(entry => conceptSearchTerms(entry, topic.code)),
+        ...barronOnlyConcepts.flatMap(entry => conceptSearchTerms(entry, topic.code))
       ].join(" ");
       const essentialBlock = details ? `<details class="ced-ledger ek-ledger inner-disclosure">
         <summary class="block-heading"><h4>Essential knowledge</h4><span>${details.essentials.length} coded statement${details.essentials.length === 1 ? "" : "s"}</span></summary>
@@ -3391,6 +3398,7 @@
 
     function homeDirectory() {
       const pages = [
+        { href:"recall.html", number:"R", title:"随机抽背 · Recall practice", meta:"Choose a scope and card count, recall definitions, and review the results", color:"#28756c" },
         { href:"unit-0.html", number:"0", title:"Science Practices & Research Methods", meta:"Research design, statistics, ethics, evidence, and all 11 coded skills", color:"#213a7a" },
         ...units.map(unit => ({ href:`unit-${unit.number}.html`, number:String(unit.number), title:unit.title, meta:`${unit.topics.length} required topics · 15–25% of multiple-choice questions`, color:unit.color })),
         { href:"exam.html", number:"EX", title:"Exam Playbook", meta:"Exam format, task verbs, AAQ, EBQ, and scoring priorities", color:"#5f4b8b" },
@@ -3606,11 +3614,11 @@
       }))),
       ...Object.entries(cedConcepts).flatMap(([topicCode, entries]) => entries.map(entry => ({
         type:"concept", title:entry.concept, topicCode, page:pageForTopic(topicCode), id:conceptId(topicCode, entry.concept), pageLabel:pageLabelForTopic(topicCode),
-        text:[entry.concept, entry.definition, exampleFor(entry, topicCode), ...(entry.cedTerms || []), entry.cedCode || ""].join(" ")
+        text:conceptSearchTerms(entry, topicCode).join(" ")
       }))),
       ...Object.entries(barronExtraConcepts).flatMap(([topicCode, entries]) => entries.map(entry => ({
         type:"enrichment", title:entry.concept, topicCode, page:pageForTopic(topicCode), id:conceptId(topicCode, entry.concept), pageLabel:pageLabelForTopic(topicCode),
-        text:[entry.concept, entry.definition, exampleFor(entry, topicCode)].join(" ")
+        text:conceptSearchTerms(entry, topicCode).join(" ")
       }))),
       ...Object.entries(round01Enrichment).flatMap(([topicCode, entries]) => entries.map(entry => ({
         type:"class note", title:entry.concept, topicCode, page:pageForTopic(topicCode), id:round01Id(topicCode, entry.concept), pageLabel:pageLabelForTopic(topicCode),
@@ -3780,6 +3788,9 @@
         if (link.dataset.pageLink === pageView) link.setAttribute("aria-current", "location");
         else link.removeAttribute("aria-current");
       });
+      if (/^unit[0-5]$/.test(pageView)) {
+        document.getElementById("recall-link").href = `recall.html?scope=${pageView}`;
+      }
     }
 
     document.getElementById("backToTop").addEventListener("click", () => {

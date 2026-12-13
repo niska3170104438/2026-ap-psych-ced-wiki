@@ -29,6 +29,33 @@
       })
     ],
 
+    "2.2": [
+      originalFigure({
+        file: "schema-kitchen-sorting-activity-cn.png",
+        title: "图式分类挑战：厨房里会出现什么？",
+        concepts: ["Schemas"],
+        alt: "中文课堂活动图，包含十五张尚未分类的物品卡，学生需判断哪些物品会在厨房出现。",
+        caption: "学生依据已有的“厨房图式”将物品分类，并讨论经验形成的心理框架如何帮助我们快速组织信息。",
+        scope: "课堂活动不预设争议物品的唯一答案；重点是说明图式如何影响分类与判断。"
+      }),
+      originalFigure({
+        file: "schema-bedroom-ambiguous-sorting-activity-cn.png",
+        title: "图式分类挑战：容易混淆的卧室版本",
+        concepts: ["Schemas"],
+        alt: "中文课堂活动图，学生将十五张尚未分类的物品卡分为会在卧室出现和不会在卧室出现两类。",
+        caption: "卧室版本保留电视、自行车、打印机、钢琴等边界物品，鼓励学生比较个人经验如何形成不同的卧室图式。",
+        scope: "本活动没有唯一答案；学生需要说明分类理由，并区分个人经验、文化习惯和典型图式。"
+      }),
+      originalFigure({
+        file: "what-is-schema-stick-figure-cn.png",
+        title: "什么是图式？餐厅图式示例",
+        concepts: ["Schemas"],
+        alt: "中文简笔画通过餐厅情境展示过去经验如何形成图式，并帮助人们理解和预测新情境。",
+        caption: "学生已有的餐厅经验形成心理框架；走进陌生餐厅时，这一图式帮助其预测看菜单、点餐、用餐和付款的流程。",
+        scope: "图式能加快理解与组织信息，但也可能忽略例外或造成错误预期，并会随着新经验不断修正。"
+      })
+    ],
+
     "3.1": [
       originalFigure({
         file: "twin-studies-nature-nurture-stick-figure.png",

@@ -7,6 +7,7 @@
 *.pdf
 *.epub
 
-# Local authoring and QA notes are not required by GitHub Pages.
+# Keep authoring and QA tools local. The recall runner is part of the project source.
 WORKBOOK-SCENARIO-NOTES.md
-tools/
+tools/*
+!tools/serve_recall.py

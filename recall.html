@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>随机抽背 · 2026 AP Psych CED</title>
+  <link rel="stylesheet" href="recall.css">
+  <link rel="icon" href="data:,">
+  <script src="ced-details.js" defer></script>
+  <script src="barron-concepts.js" defer></script>
+  <script src="recall.js" defer></script>
+</head>
+<body>
+  <header class="recall-header">
+    <a class="recall-brand" href="index.html"><span aria-hidden="true">Ψ</span> 2026 AP Psych CED</a>
+    <a class="wiki-link" href="index.html">返回 Wiki</a>
+  </header>
+  <main class="recall-main">
+    <div class="recall-heading">
+      <h1>随机抽背</h1>
+      <p>选定范围和题量，回忆每个概念的定义，再查看掌握情况。</p>
+    </div>
+    <form id="recall-setup" class="recall-panel">
+      <fieldset class="scope-fields">
+        <legend>抽问范围</legend>
+        <div class="scope-toolbar">
+          <div class="scope-actions">
+            <button type="button" class="text-button" id="select-all">全选</button>
+            <button type="button" class="text-button" id="select-none">清空</button>
+          </div>
+          <p class="muted" id="pool-count" role="status"></p>
+        </div>
+        <div id="scope-list"></div>
+      </fieldset>
+      <div class="setup-options">
+        <label class="count-field" for="card-count">概念数量
+          <input id="card-count" name="count" type="number" value="10" min="1" step="1" required>
+        </label>
+        <fieldset class="mode-fields">
+          <legend>作答方式</legend>
+          <label><input type="radio" name="mode" value="mental" checked> 心中默写</label>
+          <label><input type="radio" name="mode" value="typed"> 打字默写</label>
+        </fieldset>
+      </div>
+      <div class="engine-message" id="engine-message" hidden>
+        <p id="engine-status" role="status"></p>
+        <a id="engine-link" href="http://127.0.0.1:8766/recall.html" hidden>打开本机 AI 版</a>
+        <button class="text-button" type="button" id="retry-status" hidden>重新检测</button>
+      </div>
+      <button class="primary" type="submit" id="start-recall">开始抽背</button>
+    </form>
+    <section id="recall-card" class="recall-panel" aria-labelledby="term-heading" hidden>
+      <div class="card-progress">
+        <span id="card-position"></span>
+        <progress id="recall-progress" aria-label="已完成题数"></progress>
+        <button class="text-button" type="button" id="finish-early">结束并查看分析</button>
+      </div>
+      <p class="topic-label" id="term-topic"></p>
+      <h2 id="term-heading" tabindex="-1"></h2>
+      <p id="recall-instruction"></p>
+      <form id="answer-form" hidden>
+        <label for="recall-answer">你的定义</label>
+        <textarea id="recall-answer" maxlength="1800" rows="4" placeholder="输入你记住的定义，中文或英文均可。"></textarea>
+        <div class="card-actions">
+          <button class="primary" id="grade-answer" type="submit">提交 AI 批改</button>
+        </div>
+      </form>
+      <p class="status-message" id="grade-status" role="status"></p>
+      <div class="card-actions" id="recall-actions">
+        <button class="primary" type="button" id="reveal-answer">查看 Wiki 定义</button>
+        <button class="text-button" type="button" id="skip-answer">跳过此题</button>
+      </div>
+      <div id="definition-panel" class="feedback-panel" hidden>
+        <h3 tabindex="-1" id="reference-heading">Wiki 定义</h3>
+        <p id="wiki-definition" lang="en"></p>
+        <a class="wiki-link" id="term-wiki-link" target="_blank" rel="noopener">查看概念卡</a>
+      </div>
+      <div id="grade-feedback" class="feedback-panel" aria-live="polite" hidden></div>
+      <fieldset class="rating-fields" id="self-rating" hidden>
+        <legend>给自己评分</legend>
+        <div class="card-actions">
+          <button type="button" class="secondary" data-rate="mastered">掌握</button>
+          <button type="button" class="secondary" data-rate="partial">部分记住</button>
+          <button type="button" class="secondary" data-rate="review">需要复习</button>
+        </div>
+      </fieldset>
+      <button id="next-card" type="button" class="primary" hidden>下一题</button>
+    </section>
+    <section id="recall-report" class="recall-panel" aria-labelledby="report-heading" hidden>
+      <h2 id="report-heading" tabindex="-1">抽背分析</h2>
+      <p class="muted" id="report-overview"></p>
+      <dl class="report-counts" id="report-counts"></dl>
+      <p class="muted" id="report-method"></p>
+      <h3>按主题回顾</h3>
+      <ul class="report-topics" id="report-topics"></ul>
+      <h3>逐题回顾</h3>
+      <div id="report-items"></div>
+      <div class="card-actions report-actions">
+        <button type="button" class="primary" id="retry-missed">重练未掌握概念</button>
+        <button type="button" class="secondary" id="reset-recall">重新设置</button>
+      </div>
+    </section>
+    <noscript>开启 JavaScript 后即可使用随机抽背。</noscript>
+  </main>
+</body>
+</html>

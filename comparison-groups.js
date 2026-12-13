@@ -52,7 +52,7 @@ window.comparisonGroups = {
     { title:"Damage and recovery", concepts:["Lesioning","Brain plasticity"] }
   ],
   "1.5": [
-    { title:"States and daily rhythms", concepts:["Consciousness","Sleep","Wakefulness","Sleep/wake cycle","Circadian rhythm"] },
+    { title:"States and daily rhythms", concepts:["Consciousness","Sleep","Sleep/wake cycle","Circadian rhythm"] },
     { title:"Circadian disruption", concepts:["Jet lag","Shift work"] },
     { title:"Sleep stages and brain activity", concepts:["Sleep stages","EEG patterns","NREM sleep","Hypnagogic sensations","REM sleep","Paradoxical sleep"] },
     { title:"REM and dreaming", concepts:["Dreaming","REM sleep","REM rebound"] },

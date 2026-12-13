@@ -3614,35 +3614,6 @@ window.practiceQuestions = {
       ],
       "answer": "D",
       "explanation": "D is correct because sleep apnea interrupts breathing and repeatedly fragments sleep, explaining both brief awakenings and daytime sleepiness."
-    },
-    "Wakefulness": {
-      "id": "S02-P0493-Q006",
-      "source": "S02",
-      "sourceTitle": "Myers' Psychology for the AP® Course 4th Edition.pdf",
-      "pdfPages": [
-        493
-      ],
-      "stem": "Dr. Hedge replicated past EEG research by showing that alpha waves were present",
-      "options": [
-        {
-          "key": "A",
-          "text": "when people are in REM sleep."
-        },
-        {
-          "key": "B",
-          "text": "when people are in Stage 2 sleep."
-        },
-        {
-          "key": "C",
-          "text": "when people are in Stage 3 sleep."
-        },
-        {
-          "key": "D",
-          "text": "when people are awake."
-        }
-      ],
-      "answer": "D",
-      "explanation": "D is correct because relaxed awake individuals commonly show alpha waves; the answer should not imply every awake state is alpha-dominant."
     }
   },
   "1.6": {

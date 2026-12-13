@@ -1,4 +1,5 @@
 // Generated from the AP Psychology CED concept map and Barron's AP Psychology Premium, 2026.
+// Definition revisions use Myers 4e and the CED. myersPage is the one-based PDF page.
 // CED-required concepts and Barron-only enrichment are deliberately separated.
 window.cedConcepts = {
   "unit0": [
@@ -12,19 +13,21 @@ window.cedConcepts = {
     },
     {
       "concept": "Confirmation bias",
-      "definition": "Confirmation bias is the tendency to pay more attention to information that supports our preexisting ideas, and overconfidence is the tendency to be, well, overconfident about the things we believe.",
+      "definition": "Looking for, interpreting, or remembering evidence in ways that favor an existing belief while overlooking evidence against it.",
       "page": 37,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "A student who believes phones ruin attention saves articles that support the belief but dismisses equally strong studies that do not."
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "A student who believes phones ruin attention saves articles that support the belief but dismisses equally strong studies that do not.",
+      "myersPage": 2818
     },
     {
       "concept": "Overconfidence",
-      "definition": "Confirmation bias is the tendency to pay more attention to information that supports our preexisting ideas, and overconfidence is the tendency to be, well, overconfident about the things we believe.",
+      "definition": "Being more certain that a judgment, prediction, or answer is correct than its actual accuracy warrants.",
       "page": 37,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "A student predicts a near-perfect exam score after little study and is much more certain than the available evidence warrants."
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "A student predicts a near-perfect exam score after little study and is much more certain than the available evidence warrants.",
+      "myersPage": 2850
     },
     {
       "concept": "Quantitative research",
@@ -124,19 +127,21 @@ window.cedConcepts = {
     },
     {
       "concept": "Random sampling",
-      "definition": "Random sampling is a selection procedure in which every member of the target population has an equal—or otherwise known—chance of being chosen for the sample.",
+      "definition": "Selecting a sample using chance so each member of the population has an equal chance of selection. This helps a sample represent the population.",
       "page": 40,
       "exact": false,
-      "definitionSource": "ced-aligned",
-      "example": "A school uses a random-number generator to select 80 names from the full student roster so every student has an equal selection chance."
+      "definitionSource": "myers-aligned",
+      "example": "A school uses a random-number generator to select 80 names from the full student roster so every student has an equal selection chance.",
+      "myersPage": 108
     },
     {
       "concept": "Convenience sampling",
-      "definition": "Using my own students for the research is an example of convenience sampling, collecting data from a group of people who are easily accessible to you.",
+      "definition": "Recruiting available people who are easy to reach. It can save time but can leave important parts of the population underrepresented.",
       "page": 40,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, look for an example of convenience sampling, collecting data from a group of people who are easily accessible to you."
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, look for an example of convenience sampling, collecting data from a group of people who are easily accessible to you.",
+      "myersPage": 108
     },
     {
       "concept": "Sampling bias",
@@ -196,11 +201,12 @@ window.cedConcepts = {
     },
     {
       "concept": "Placebo effect",
-      "definition": "The placebo effect is a change in experience or behavior produced by expectations associated with receiving a treatment rather than by the treatment's active ingredient alone.",
+      "definition": "A change in a participant’s response that can arise from the expectation of treatment, even when the participant receives an inactive treatment.",
       "page": 45,
       "exact": false,
-      "definitionSource": "ced-aligned",
-      "example": "A participant reports less pain after taking an inactive pill because the participant expects the pill to help."
+      "definitionSource": "myers-aligned",
+      "example": "A participant reports less pain after taking an inactive pill because the participant expects the pill to help.",
+      "myersPage": 131
     },
     {
       "concept": "Single-blind study",
@@ -268,11 +274,12 @@ window.cedConcepts = {
     },
     {
       "concept": "Directionality problem",
-      "definition": "The inability to tell which of the variables came first (also known as temporal precedence) is called the directionality problem.",
+      "definition": "A correlation between A and B cannot tell us whether changes in A influence B or changes in B influence A.",
       "page": 47,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, look for called the directionality problem."
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, look for called the directionality problem.",
+      "myersPage": 131
     },
     {
       "concept": "Third-variable problem",
@@ -364,11 +371,12 @@ window.cedConcepts = {
     },
     {
       "concept": "Skewed distribution",
-      "definition": "A positively skewed distribution contains more low scores than high scores; the skew is produced by some aberrantly high score(s).",
+      "definition": "An asymmetrical distribution with one tail extending farther than the other. A right-skewed distribution has its longer tail on the high-value side.",
       "page": 52,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, look for produced by some aberrantly high score(s)."
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, look for produced by some aberrantly high score(s).",
+      "myersPage": 2865
     },
     {
       "concept": "Range",
@@ -428,11 +436,12 @@ window.cedConcepts = {
     },
     {
       "concept": "Statistical significance",
-      "definition": "Statistical significance means that an observed result would be sufficiently unlikely under a specified null model to meet a preselected probability threshold, commonly p ≤ .05 in the examples Barron discusses.",
+      "definition": "A result is statistically significant when an outcome at least as extreme would be sufficiently unlikely under the specified null model. This does not tell us how large or important the effect is.",
       "page": 58,
       "exact": false,
-      "definitionSource": "ced-aligned",
-      "example": "In a sleep-and-quiz study, look for that an observed result would be sufficiently unlikely under a specified null model to meet a preselected probability threshold,…"
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, look for that an observed result would be sufficiently unlikely under a specified null model to meet a preselected probability threshold,…",
+      "myersPage": 2868
     },
     {
       "concept": "Effect size",
@@ -468,51 +477,55 @@ window.cedConcepts = {
     },
     {
       "concept": "Informed consent",
-      "definition": "Informed consent—Participants must know that they are involved in research and give their consent.",
+      "definition": "A person voluntarily agrees to take part after receiving understandable information about the study, its foreseeable risks, and their right to decline or withdraw.",
       "page": 60,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, look for involved in research and give their consent."
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, look for involved in research and give their consent.",
+      "myersPage": 2837
     },
     {
       "concept": "Informed assent",
-      "definition": "Only adults can consent to be in research; minors should be asked to assent (informed assent) and may also be asked to obtain the consent of their parent or guardian.",
+      "definition": "A minor’s affirmative agreement to take part after receiving an age-appropriate explanation of the study. Parent or guardian permission is generally obtained separately when required.",
       "page": 60,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, identify Informed assent: Only adults can consent to be in research; minors should be asked to assent (informed assent) and may also be asked to obtain…"
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, identify Informed assent: Only adults can consent to be in research; minors should be asked to assent (informed assent) and may also be asked to obtain…",
+      "myersPage": 159
     },
     {
       "concept": "Anonymity",
-      "definition": "In some cases, such as interview studies, a researcher cannot promise anonymity but instead guarantees confidentiality, which means the researcher will not identify the source of any of the data.",
+      "definition": "Participant identities are not collected or cannot be linked to their responses, even by the researcher.",
       "page": 60,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "example": "In a sleep-and-quiz study, look for the researcher will not identify the source of any of the data."
     },
     {
       "concept": "Confidentiality",
-      "definition": "In some cases, such as interview studies, a researcher cannot promise anonymity but instead guarantees confidentiality, which means the researcher will not identify the source of any of the data.",
+      "definition": "Researchers may know which data belong to which participant, but they protect identifying information from unauthorized disclosure.",
       "page": 60,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "example": "In a sleep-and-quiz study, look for the researcher will not identify the source of any of the data."
     },
     {
       "concept": "Deception",
-      "definition": "If the participants are deceived in any way about the nature of the study, the deception must not be so extreme as to invalidate the informed consent, and it is ethically preferable to keep deception to a minimum.",
+      "definition": "Deliberately withholding or misrepresenting aspects of a study. It requires ethical justification and appropriate debriefing.",
       "page": 60,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, look for deceived in any way about the nature of the study, the deception must not be so extreme as to invalidate the informed consent,…"
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, look for deceived in any way about the nature of the study, the deception must not be so extreme as to invalidate the informed consent,…",
+      "myersPage": 159
     },
     {
       "concept": "Debriefing",
-      "definition": "Debriefing—After the study, participants should be told the purpose of the study and provided with ways to contact the researchers about the results.",
+      "definition": "After participation, researchers explain the study’s purpose, clarify any deception, and address questions or concerns.",
       "page": 61,
-      "exact": true,
-      "definitionSource": "barron",
-      "example": "In a sleep-and-quiz study, identify Debriefing: Debriefing—After the study, participants should be told the purpose of the study and provided with ways to contact the researchers…"
+      "exact": false,
+      "definitionSource": "myers-aligned",
+      "example": "In a sleep-and-quiz study, identify Debriefing: Debriefing—After the study, participants should be told the purpose of the study and provided with ways to contact the researchers…",
+      "myersPage": 2820
     },
     {
       "concept": "Protection from harm",
@@ -526,26 +539,27 @@ window.cedConcepts = {
   "1.1": [
     {
       "concept": "Heredity (nature)",
-      "definition": "Keep in mind that nature refers to the influence of genetics, while nurture stresses the importance of the environment and learning.",
+      "definition": "The biological inheritance passed from parents to offspring through genes. Heredity can contribute to variation in behavior without fixing a person’s outcome.",
       "example": "In a nature-nurture study, look for the influence of genetics, while nurture stresses the importance of the environment and learning.",
       "page": 164,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.1.A.1.i",
       "cedTerms": [
         "heredity",
         "nature"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 41
+      "cedPage": 41,
+      "myersPage": 220
     },
     {
       "concept": "Environmental factors (nurture)",
-      "definition": "One of the more hotly contested aspects of the nature-nurture debate is intelligence.",
+      "definition": "Non-genetic influences, such as prenatal conditions, family experiences, education, culture, and learning, that help shape development and behavior.",
       "example": "In a nature-nurture study, look for intelligence.",
       "page": 164,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.1.A.1.ii",
       "cedTerms": [
         "environmental factors",
@@ -554,22 +568,24 @@ window.cedConcepts = {
         "factors"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 41
+      "cedPage": 41,
+      "myersPage": 220
     },
     {
       "concept": "Gene-environment interaction",
-      "definition": "Heredity and environmental factors interact to shape behavior and mental processes.",
+      "definition": "The effect of genetic differences can depend on the environment, and people with different genotypes can respond differently to similar environments.",
       "example": "In a nature-nurture study, identify Gene-environment interaction: Heredity and environmental factors interact to shape behavior and mental processes.",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.1.A.1",
       "cedTerms": [
         "environmental",
         "interact"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 41
+      "cedPage": 41,
+      "myersPage": 220
     },
     {
       "concept": "Evolutionary perspective",
@@ -635,11 +651,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Family studies",
-      "definition": "Research on the effects of genes on individual behavior and mental processes is often conducted using twin studies, family studies, and adoption studies.",
+      "definition": "Comparing traits among relatives to see whether a trait runs in families. Shared genes and shared environments can both contribute to family resemblance.",
       "example": "In a nature-nurture study, look for often conducted using twin studies, family studies, and adoption studies.",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.1.A.3",
       "cedTerms": [
         "family studies",
@@ -647,15 +663,16 @@ window.cedConcepts = {
         "family"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 41
+      "cedPage": 41,
+      "myersPage": 220
     },
     {
       "concept": "Adoption studies",
-      "definition": "Research on the effects of genes on individual behavior and mental processes is often conducted using twin studies, family studies, and adoption studies.",
+      "definition": "Comparing adoptees with biological and adoptive relatives to help distinguish genetic resemblance from the influence of being reared together.",
       "example": "In a nature-nurture study, look for often conducted using twin studies, family studies, and adoption studies.",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.1.A.3",
       "cedTerms": [
         "adoption studies",
@@ -663,7 +680,8 @@ window.cedConcepts = {
         "studies"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 41
+      "cedPage": 41,
+      "myersPage": 220
     }
   ],
   "1.2": [
@@ -765,17 +783,18 @@ window.cedConcepts = {
   "1.3": [
     {
       "concept": "Neuron",
-      "definition": "Two common types of neural cells in the brain are neurons (neural cells that transmit information) and glial cells (cells that provide structure, insulation, communication, and waste transport).",
+      "definition": "A nerve cell that receives, processes, and transmits information through electrical and chemical signals.",
       "example": "In communication between neurons, look for neurons (neural cells that transmit information) and glial cells (cells that provide structure, insulation, communication,…",
       "page": 67,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.A.1",
       "cedTerms": [
         "neurons"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2847
     },
     {
       "concept": "Glial cells",
@@ -811,11 +830,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensory neurons",
-      "definition": "Three types of neurons work together in the spinal cord to create a reflex arc: sensory neurons, motor neurons, and interneurons.",
+      "definition": "Afferent neurons carry incoming signals from sensory receptors toward the brain and spinal cord.",
       "example": "Touching a hot pan activates sensory neurons that carry the input toward the spinal cord.",
       "page": 72,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "1.3.A.2",
       "cedTerms": [
         "sensory neurons",
@@ -827,11 +846,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Motor neurons",
-      "definition": "Three types of neurons work together in the spinal cord to create a reflex arc: sensory neurons, motor neurons, and interneurons.",
+      "definition": "Efferent neurons carry outgoing commands from the central nervous system to muscles or glands.",
       "example": "Motor neurons carry a command from the spinal cord to muscles that pull a hand away.",
       "page": 71,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.A.2",
       "cedTerms": [
         "motor neurons",
@@ -839,29 +858,31 @@ window.cedConcepts = {
         "motor"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 289
     },
     {
       "concept": "Interneurons",
-      "definition": "Three types of neurons work together in the spinal cord to create a reflex arc: sensory neurons, motor neurons, and interneurons.",
+      "definition": "Neurons within the brain and spinal cord that process signals and connect other neurons, such as linking sensory input to motor output in a reflex.",
       "example": "Interneurons in the spinal cord connect sensory input to the motor response in a reflex arc.",
       "page": 71,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.A.2",
       "cedTerms": [
         "interneurons"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2839
     },
     {
       "concept": "Neural transmission",
-      "definition": "Multiple sclerosis occurs when the myelin sheath deteriorates around neurons, interfering with neural transmission.",
+      "definition": "Communication within a neuron through electrical changes and across most synapses through chemical messengers that bind to receptors.",
       "example": "In communication between neurons, look for the myelin sheath deteriorates around neurons, interfering with neural transmission.",
       "page": 68,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "neural transmission",
@@ -873,11 +894,11 @@ window.cedConcepts = {
     },
     {
       "concept": "All-or-none principle",
-      "definition": "It’s important to note that a neuron either fires completely or does not fire; this is called the all-or-none principle.",
+      "definition": "An action potential fires at its full size once threshold is reached. Stronger stimulation can increase firing rate without making each impulse larger.",
       "example": "In communication between neurons, look for called the all-or-none principle.",
       "page": 69,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "all or none principle",
@@ -890,25 +911,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Depolarization",
-      "definition": "This process of neural firing is also called depolarization because the cell fires due to the resting potential of the cell—its negative charge—becoming “depolarized” when positive ions rush into the cell, changing the overall charge from negative to positive.",
+      "definition": "A shift that makes the inside of a neuron less negative relative to the outside. During an action potential, sodium entering the neuron drives the rapid rising phase.",
       "example": "In communication between neurons, look for also called depolarization because the cell fires due to the resting potential of the cell—its negative charge—becoming “depolarized”…",
       "page": 69,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "depolarization"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 289
     },
     {
       "concept": "Refractory period",
-      "definition": "The process of neural transmission most commonly occurs in an orderly, systematic way and involves the all-or-none principle, depolarization, refractory period, resting potential, reuptake, and threshold.",
+      "definition": "The brief interval during and after an action potential when another impulse cannot occur or requires stronger stimulation while the membrane recovers.",
       "example": "In communication between neurons, look for in an orderly, systematic way and involves the all-or-none principle, depolarization, refractory period, resting potential, reuptake,…",
       "page": 274,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "refractory period",
@@ -916,15 +938,16 @@ window.cedConcepts = {
         "period"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2858
     },
     {
       "concept": "Resting potential",
-      "definition": "In its resting state (also referred to as resting potential), a neuron has an overall slightly negative charge (−70 mV) because mostly negative ions are within the cell and mostly positive ions are surrounding it.",
+      "definition": "The voltage difference across a neuron’s membrane at rest. The inside is negative relative to the outside, commonly around −70 mV.",
       "example": "In communication between neurons, identify Resting potential: In its resting state (also referred to as resting potential),…",
       "page": 68,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "resting potential",
@@ -932,21 +955,23 @@ window.cedConcepts = {
         "resting"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 289
     },
     {
       "concept": "Reuptake",
-      "definition": "The process of neural transmission most commonly occurs in an orderly, systematic way and involves the all-or-none principle, depolarization, refractory period, resting potential, reuptake, and threshold.",
+      "definition": "The removal of released neurotransmitter from the synaptic gap by transporting it back into the neuron that released it.",
       "example": "In communication between neurons, look for in an orderly, systematic way and involves the all-or-none principle, depolarization, refractory period, resting potential, reuptake,…",
       "page": 90,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "reuptake"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2860
     },
     {
       "concept": "Sensory thresholds",
@@ -964,11 +989,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Multiple sclerosis",
-      "definition": "Multiple sclerosis occurs when the myelin sheath deteriorates around neurons, interfering with neural transmission.",
+      "definition": "A disorder in which immune activity damages myelin in the central nervous system, impairing neural communication and potentially affecting movement, vision, or sensation.",
       "example": "In communication between neurons, look for the myelin sheath deteriorates around neurons, interfering with neural transmission.",
       "page": 68,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "multiple sclerosis",
@@ -976,15 +1001,16 @@ window.cedConcepts = {
         "multiple"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 289
     },
     {
       "concept": "Myasthenia gravis",
-      "definition": "Acetylcholine is also involved in the disease Myasthenia gravis, a condition that causes muscle weakness.",
+      "definition": "An autoimmune disorder that disrupts signaling at the junction between a motor neuron and a skeletal muscle, causing muscle weakness that often worsens with use.",
       "example": "In communication between neurons, look for also involved in the disease Myasthenia gravis, a condition that causes muscle weakness.",
       "page": 70,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.1",
       "cedTerms": [
         "myasthenia gravis",
@@ -992,7 +1018,8 @@ window.cedConcepts = {
         "gravis"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 289
     },
     {
       "concept": "Neurotransmitter",
@@ -1011,11 +1038,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Excitatory messages",
-      "definition": "Neurotransmitters generally communicate either excitatory (making an action potential more likely) or inhibitory (making an action potential less likely) messages.",
+      "definition": "Inputs that make the receiving neuron more likely to reach threshold and fire.",
       "example": "In communication between neurons, identify Excitatory messages: Neurotransmitters generally communicate either excitatory (making an action potential more likely) or inhibitory…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.3.B.2",
       "cedTerms": [
         "excitatory",
@@ -1026,11 +1053,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Inhibitory messages",
-      "definition": "Neurotransmitters generally communicate either excitatory (making an action potential more likely) or inhibitory (making an action potential less likely) messages.",
+      "definition": "Inputs that make the receiving neuron less likely to reach threshold and fire.",
       "example": "In communication between neurons, identify Inhibitory messages: Neurotransmitters generally communicate either excitatory (making an action potential more likely) or inhibitory…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.3.B.2",
       "cedTerms": [
         "inhibitory",
@@ -1170,17 +1197,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Hormones",
-      "definition": "This is a system of glands that secrete hormones that affect many different biological processes in our bodies.",
+      "definition": "Chemical messengers that travel through the bloodstream and affect tissues with receptors for them.",
       "example": "In communication between neurons, look for a system of glands that secrete hormones that affect many different biological processes in our bodies.",
       "page": 74,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.B.3",
       "cedTerms": [
         "hormones"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2835
     },
     {
       "concept": "Adrenaline",
@@ -1254,11 +1282,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Psychoactive drugs",
-      "definition": "Drugs Psychoactive drugs are chemicals that change the chemistry of the brain (and the rest of the body) and induce an altered state of consciousness.",
+      "definition": "Substances that act on the nervous system and alter processes such as mood, perception, alertness, or behavior.",
       "example": "In communication between neurons, look for chemicals that change the chemistry of the brain (and the rest of the body) and induce an altered state of consciousness.",
       "page": 89,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.3",
       "cedTerms": [
         "psychoactive drugs",
@@ -1267,7 +1295,8 @@ window.cedConcepts = {
         "drugs"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2855
     },
     {
       "concept": "Agonist",
@@ -1315,87 +1344,93 @@ window.cedConcepts = {
     },
     {
       "concept": "Stimulants",
-      "definition": "Similarly, nicotine is a stimulant because it speeds up our nervous system, but some people smoke to relax.",
+      "definition": "Psychoactive drugs that increase neural activity and typically increase alertness and speed up some bodily functions.",
       "example": "In communication between neurons, look for a stimulant because it speeds up our nervous system, but some people smoke to relax.",
       "page": 91,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.2.i",
       "cedTerms": [
         "stimulants"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2869
     },
     {
       "concept": "Depressants",
-      "definition": "Effects of hallucinogens are less predictable than those of stimulants or depressants.",
+      "definition": "Psychoactive drugs that reduce central nervous system activity, often slowing reaction time and reducing alertness.",
       "example": "In communication between neurons, look for less predictable than those of stimulants or depressants.",
       "page": 92,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.2.ii",
       "cedTerms": [
         "depressants"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2821
     },
     {
       "concept": "Hallucinogens",
-      "definition": "If an individual ingests the hallucinogen again during this time period, the new dose of the chemical is added to the lingering amount, creating more profound and potentially dangerous effects.",
+      "definition": "Psychoactive drugs that alter perception and can produce sensory experiences without matching external stimuli.",
       "example": "In communication between neurons, look for added to the lingering amount, creating more profound and potentially dangerous effects.",
       "page": 92,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.2.iii",
       "cedTerms": [
         "hallucinogens"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2834
     },
     {
       "concept": "Opioids",
-      "definition": "Opioids, such as heroin, typically act as pain relievers.",
+      "definition": "Drugs that act on opioid receptors. They can relieve pain, can produce euphoria, and can slow breathing.",
       "example": "In communication between neurons, identify Opioids: Opioids, such as heroin, typically act as pain relievers.",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.2.iv",
       "cedTerms": [
         "opioids"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2849
     },
     {
       "concept": "Tolerance",
-      "definition": "This effect is sometimes called reverse tolerance because the second dose may be less than the first but cause the same or greater effects.",
+      "definition": "A reduced response to the same dose after repeated use, so a higher dose may be needed to produce a similar effect.",
       "example": "In communication between neurons, look for sometimes called reverse tolerance because the second dose may be less than the first but cause the same or greater effects.",
       "page": 92,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.3",
       "cedTerms": [
         "tolerance"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2872
     },
     {
       "concept": "Addiction",
-      "definition": "Psychoactive drug use can lead to tolerance and/or addiction.",
+      "definition": "Compulsive substance use or behavior that continues despite harmful consequences.",
       "example": "In communication between neurons, identify Addiction: Psychoactive drug use can lead to tolerance and/or addiction.",
       "page": 70,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.3.C.3",
       "cedTerms": [
         "addiction"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 43
+      "cedPage": 43,
+      "myersPage": 2807
     },
     {
       "concept": "Withdrawal",
@@ -1415,11 +1450,11 @@ window.cedConcepts = {
   "1.4": [
     {
       "concept": "Brain stem",
-      "definition": "(The amygdala and hippocampus are not illustrated in Figure 4.3.) Thalamus The thalamus is located on top of the brain stem.",
+      "definition": "The lower core of the brain that connects with the spinal cord. It includes the midbrain, pons, and medulla and helps regulate automatic functions essential for survival.",
       "example": "In a brain-function case, look for not illustrated in Figure 4.3.) Thalamus The thalamus is located on top of the brain stem.",
       "page": 81,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.1",
       "cedTerms": [
         "brain stem",
@@ -1427,29 +1462,31 @@ window.cedConcepts = {
         "stem"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 387
     },
     {
       "concept": "Medulla",
-      "definition": "Medulla The medulla is involved in the control of our blood pressure, heart rate, and breathing.",
+      "definition": "The lowest part of the brainstem, above the spinal cord. It helps regulate heartbeat and breathing.",
       "example": "In a brain-function case, look for involved in the control of our blood pressure, heart rate, and breathing.",
       "page": 79,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.1",
       "cedTerms": [
         "medulla"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 387
     },
     {
       "concept": "Reticular activating system",
-      "definition": "The reticular activating system and the brain’s reward center generally control alertness, some voluntary movement, eye movement, and some types of learning, cognition, and emotion.",
+      "definition": "A set of pathways associated with the brainstem’s reticular formation that helps maintain wakefulness and alertness. The formation also helps filter incoming stimulation.",
       "example": "In a brain-function case, identify Reticular activating system: The reticular activating system and the brain’s reward center generally control alertness, some voluntary movement,…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.2",
       "cedTerms": [
         "reticular activating system",
@@ -1457,15 +1494,16 @@ window.cedConcepts = {
         "reticular"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 390
     },
     {
       "concept": "Reward center",
-      "definition": "The reticular activating system and the brain’s reward center generally control alertness, some voluntary movement, eye movement, and some types of learning, cognition, and emotion.",
+      "definition": "A shorthand for interacting brain circuits that respond to rewarding experiences and help reinforce behavior. Dopamine signaling is important in these circuits.",
       "example": "In a brain-function case, identify Reward center: The reticular activating system and the brain’s reward center generally control alertness, some voluntary movement, eye movement,…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.2",
       "cedTerms": [
         "reward center",
@@ -1473,29 +1511,31 @@ window.cedConcepts = {
         "center"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 399
     },
     {
       "concept": "Cerebellum",
-      "definition": "Cerebellum means “little brain.” The cerebellum coordinates some habitual muscle movements, such as tracking a target with our eyes or moving our fingers when playing the saxophone.",
+      "definition": "A hindbrain structure behind the brainstem that helps coordinate movement and balance and supports nonverbal skill learning.",
       "example": "In a brain-function case, look for “little brain.” The cerebellum coordinates some habitual muscle movements, such as tracking a target with our eyes or moving our fingers when…",
       "page": 80,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.3",
       "cedTerms": [
         "cerebellum"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 391
     },
     {
       "concept": "Cerebral cortex",
-      "definition": "When we are born, our cerebral cortex is full of neurons (more than we have now, actually), but the neurons are not yet well connected.",
+      "definition": "The folded outer layer of the cerebral hemispheres. It processes sensory information and supports voluntary movement, thinking, language, and other complex functions.",
       "example": "In a brain-function case, look for born, our cerebral cortex is full of neurons (more than we have now, actually), but the neurons are not yet well connected.",
       "page": 82,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "cerebral cortex",
@@ -1503,73 +1543,78 @@ window.cedConcepts = {
         "cortex"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 405
     },
     {
       "concept": "Cerebral hemispheres",
-      "definition": "The cerebral cortex is divided into two hemispheres and includes the limbic system (thalamus, hypothalamus, pituitary gland, hippocampus, amygdala), corpus callosum, and the lobes of the cortex.",
+      "definition": "The left and right halves of the cerebrum. They each contain cortical and deeper structures and communicate through pathways including the corpus callosum.",
       "example": "In a brain-function case, look for divided into two hemispheres and includes the limbic system (thalamus, hypothalamus, pituitary gland, hippocampus, amygdala), corpus callosum,…",
       "page": 82,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "hemispheres",
         "cerebral"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 429
     },
     {
       "concept": "Limbic system",
-      "definition": "The limbic system is a functional network of interconnected brain structures involved especially in emotion, motivation, memory, and regulation of internal states.",
+      "definition": "An interacting group of structures involved in emotion, motivation, and memory. Myers discusses the amygdala, hypothalamus, and hippocampus in this system.",
       "example": "In a brain-function case, look for a functional network of interconnected brain structures involved especially in emotion, motivation, memory, and regulation of internal states.",
       "page": 81,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "limbic system",
         "limbic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 394
     },
     {
       "concept": "Thalamus",
-      "definition": "(The amygdala and hippocampus are not illustrated in Figure 4.3.) Thalamus The thalamus is located on top of the brain stem.",
+      "definition": "A forebrain relay atop the brainstem that routes most incoming sensory information to the cortex. Smell is the main exception to this initial relay.",
       "example": "In a brain-function case, look for not illustrated in Figure 4.3.) Thalamus The thalamus is located on top of the brain stem.",
       "page": 81,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "thalamus"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 390
     },
     {
       "concept": "Hypothalamus",
-      "definition": "These parts of the brain (thalamus, hypothalamus, amygdala, and hippocampus) are grouped together and called the limbic system because they all deal with aspects of emotion and memory.",
+      "definition": "A small area below the thalamus involved in regulating hunger, thirst, body temperature, and other internal conditions. It also influences hormone release through the pituitary.",
       "example": "In a brain-function case, look for grouped together and called the limbic system because they all deal with aspects of emotion and memory.",
       "page": 81,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "hypothalamus"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 397
     },
     {
       "concept": "Pituitary gland",
-      "definition": "The cerebral cortex is divided into two hemispheres and includes the limbic system (thalamus, hypothalamus, pituitary gland, hippocampus, amygdala), corpus callosum, and the lobes of the cortex.",
+      "definition": "An endocrine gland under the hypothalamus that releases hormones involved in growth and the regulation of other endocrine glands.",
       "example": "In a brain-function case, look for divided into two hemispheres and includes the limbic system (thalamus, hypothalamus, pituitary gland, hippocampus, amygdala), corpus callosum,…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "pituitary gland",
@@ -1577,43 +1622,46 @@ window.cedConcepts = {
         "gland"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 398
     },
     {
       "concept": "Hippocampus",
-      "definition": "(The amygdala and hippocampus are not illustrated in Figure 4.3.) Thalamus The thalamus is located on top of the brain stem.",
+      "definition": "A limbic structure that helps form and consolidate new explicit memories, including memories of events and facts.",
       "example": "In a brain-function case, look for not illustrated in Figure 4.3.) Thalamus The thalamus is located on top of the brain stem.",
       "page": 81,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "hippocampus"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 402
     },
     {
       "concept": "Amygdala",
-      "definition": "Amygdala and Hippocampus There are two armlike structures surrounding the thalamus.",
+      "definition": "Paired clusters of neurons involved in processing emotional significance, including fear and threat, and in learning emotional associations.",
       "example": "In a brain-function case, look for two armlike structures surrounding the thalamus.",
       "page": 81,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "amygdala"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 395
     },
     {
       "concept": "Corpus callosum",
-      "definition": "Most of this research in differences between the hemispheres is done by examining split- brain patients—patients whose corpus callosum (the nerve bundle that connects the two hemispheres, see Figure 4.3) has been cut to treat severe epilepsy.",
+      "definition": "A large bundle of nerve fibers connecting the left and right cerebral hemispheres, allowing information to pass between them.",
       "example": "In a brain-function case, look for done by examining split- brain patients—patients whose corpus callosum (the nerve bundle that connects the two hemispheres,…",
       "page": 83,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4",
       "cedTerms": [
         "corpus callosum",
@@ -1621,15 +1669,16 @@ window.cedConcepts = {
         "corpus"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 2819
     },
     {
       "concept": "Occipital lobes",
-      "definition": "Occipital Lobes Our occipital lobes are at the very back of our brain, farthest from our eyes.",
+      "definition": "The rear regions of the cerebral cortex, important for processing visual information.",
       "example": "In a brain-function case, look for at the very back of our brain, farthest from our eyes.",
       "page": 85,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.i",
       "cedTerms": [
         "occipital lobes",
@@ -1637,15 +1686,16 @@ window.cedConcepts = {
         "lobes"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 405
     },
     {
       "concept": "Temporal lobes",
-      "definition": "The temporal lobe is a region of cerebral cortex near the sides of the head that is central to auditory processing and contributes to language and memory.",
+      "definition": "Regions of the cortex near the ears that process sound and contribute to language and memory.",
       "example": "In a brain-function case, look for a region of cerebral cortex near the sides of the head that is central to auditory processing and contributes to language and memory.",
       "page": 84,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.ii",
       "cedTerms": [
         "temporal lobes",
@@ -1653,15 +1703,16 @@ window.cedConcepts = {
         "lobes"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 405
     },
     {
       "concept": "Parietal lobes",
-      "definition": "Parietal Lobes The parietal lobes are located behind the frontal lobe but still on the top of the brain (see Figure 4.4).",
+      "definition": "Regions near the top and back of the cortex involved in processing body sensations and spatial information.",
       "example": "In a brain-function case, look for located behind the frontal lobe but still on the top of the brain (see Figure 4.4).",
       "page": 85,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.iii",
       "cedTerms": [
         "parietal lobes",
@@ -1669,15 +1720,16 @@ window.cedConcepts = {
         "lobes"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 405
     },
     {
       "concept": "Association areas",
-      "definition": "Although specific functions are not known for each association area, these areas are very active in various human thoughts and behaviors.",
+      "definition": "Regions of the cortex that integrate information for functions such as learning, memory, language, and judgment.",
       "example": "In a brain-function case, look for not known for each association area, these areas are very active in various human thoughts and behaviors.",
       "page": 83,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.iii",
       "cedTerms": [
         "association areas",
@@ -1685,15 +1737,16 @@ window.cedConcepts = {
         "areas"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 2810
     },
     {
       "concept": "Somatosensory cortex",
-      "definition": "The parietal lobes contain the somatosensory cortex (also known as the sensory cortex), which is located right behind the motor cortex in the frontal lobe.",
+      "definition": "A strip at the front of the parietal lobes that receives and processes touch and body-position signals, mainly from the opposite side of the body.",
       "example": "In a brain-function case, look for located right behind the motor cortex in the frontal lobe.",
       "page": 85,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.iii",
       "cedTerms": [
         "somatosensory cortex",
@@ -1701,15 +1754,16 @@ window.cedConcepts = {
         "cortex"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 413
     },
     {
       "concept": "Frontal lobes",
-      "definition": "The anterior or front of the frontal lobe is called the prefrontal cortex and is thought to play a critical role in directing thought processes.",
+      "definition": "The front regions of the cerebral cortex, involved in voluntary movement, speech production, planning, and judgment.",
       "example": "In a brain-function case, look for called the prefrontal cortex and is thought to play a critical role in directing thought processes.",
       "page": 83,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.iv",
       "cedTerms": [
         "frontal lobes",
@@ -1717,15 +1771,16 @@ window.cedConcepts = {
         "lobes"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 405
     },
     {
       "concept": "Prefrontal cortex",
-      "definition": "The anterior or front of the frontal lobe is called the prefrontal cortex and is thought to play a critical role in directing thought processes.",
+      "definition": "The front portion of the frontal lobes, important for planning, judgment, working memory, and controlling impulses.",
       "example": "In a brain-function case, look for called the prefrontal cortex and is thought to play a critical role in directing thought processes.",
       "page": 83,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.iv",
       "cedTerms": [
         "prefrontal cortex",
@@ -1733,15 +1788,16 @@ window.cedConcepts = {
         "cortex"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 385
     },
     {
       "concept": "Motor cortex",
-      "definition": "The parietal lobes contain the somatosensory cortex (also known as the sensory cortex), which is located right behind the motor cortex in the frontal lobe.",
+      "definition": "A region at the back of the frontal lobes that helps control voluntary movements, largely on the opposite side of the body.",
       "example": "In a brain-function case, look for located right behind the motor cortex in the frontal lobe.",
       "page": 85,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.4.iv",
       "cedTerms": [
         "motor cortex",
@@ -1749,15 +1805,16 @@ window.cedConcepts = {
         "motor"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 409
     },
     {
       "concept": "Split-brain research",
-      "definition": "Split brain research, achieved by severing the corpus callosum (often a treatment for severe epilepsy), reveals that the right and left hemispheres of the brain may specialize in different activities and functions.",
+      "definition": "Studies of people whose corpus callosum was severed, usually to treat severe epilepsy. Presenting information to one hemisphere helps researchers study each hemisphere’s specialties.",
       "example": "In a brain-function case, identify Split-brain research: Split brain research, achieved by severing the corpus callosum (often a treatment for severe epilepsy),…",
       "page": 83,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.5",
       "cedTerms": [
         "split brain research",
@@ -1765,22 +1822,24 @@ window.cedConcepts = {
         "brain"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 437
     },
     {
       "concept": "Hemispheric specialization",
-      "definition": "Researchers test for cortex specialization with split-brain patients by showing information in each visual field, taking advantage of the brain’s contralateral hemispheric organization.",
+      "definition": "Some functions rely more heavily on one hemisphere than the other. Language is usually left-lateralized, while most everyday tasks draw on both hemispheres.",
       "example": "In a brain-function case, identify Hemispheric specialization: Researchers test for cortex specialization with split-brain patients by showing information in each visual field,…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.5.ii",
       "cedTerms": [
         "specialization",
         "hemispheric"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 441
     },
     {
       "concept": "Broca’s area",
@@ -1816,25 +1875,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Aphasia",
-      "definition": "Damage to these parts of the brain can lead to aphasia.",
+      "definition": "An impairment in producing or understanding language after brain damage. It can affect speech, reading, or writing.",
       "example": "In a brain-function case, identify Aphasia: Damage to these parts of the brain can lead to aphasia.",
       "page": 84,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.5.i",
       "cedTerms": [
         "aphasia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 2809
     },
     {
       "concept": "Contralateral hemispheric organization",
-      "definition": "(The idea that each side of the brain controls the opposite side of the body is called contralateral hemispheric organization.) Researchers are currently investigating other differences between the hemispheres, such as the possibility that the left hemisphere may be more active during logic and sequential tasks and the right during spatial and creative tasks.",
+      "definition": "The arrangement in which major sensory and motor pathways connect each hemisphere to the opposite side of the body. Each hemisphere also receives information from the opposite visual field.",
       "example": "In a brain-function case, look for the opposite side of the body is called contralateral hemispheric organization.) Researchers are currently investigating other differences…",
       "page": 82,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.5.ii",
       "cedTerms": [
         "contralateral hemispheric organization",
@@ -1843,15 +1903,16 @@ window.cedConcepts = {
         "hemispheric"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 388
     },
     {
       "concept": "Brain plasticity",
-      "definition": "Brain plasticity is the ability of the brain to rewire itself or modify or create new connections throughout development and generally allows for the function of a damaged part of the brain to be assumed by a different part of the brain.",
+      "definition": "The brain’s capacity to change its connections and organization through experience or in response to injury. The amount of recovery varies.",
       "example": "In a brain-function case, look for the ability of the brain to rewire itself or modify or create new connections throughout development and generally allows for the function of a…",
       "page": 63,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.6",
       "cedTerms": [
         "brain plasticity",
@@ -1859,7 +1920,8 @@ window.cedConcepts = {
         "brain"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 365
     },
     {
       "concept": "Electroencephalogram (EEG)",
@@ -1877,26 +1939,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Functional MRI (fMRI)",
-      "definition": "Functional magnetic resonance imaging (fMRI) estimates brain activity by measuring changes in blood oxygenation while also providing detailed structural images.",
+      "definition": "An imaging method that infers changes in brain activity from changes in blood oxygenation and shows where they occur in the brain.",
       "example": "Researchers compare blood-oxygen signals while a participant views faces versus buildings, then infer which networks are more active in each task.",
       "page": 78,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.7",
       "cedTerms": [
         "functions",
         "fmri"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 374
     },
     {
       "concept": "Case studies",
-      "definition": "Although case studies allow researchers to get the richest possible picture of what they are studying, the focus on a single individual or small group means that the findings cannot be generalized to a larger population.",
+      "definition": "Detailed observations of an individual or a small group, such as a person with a rare brain injury. They can suggest connections between brain regions and behavior, with limited generalizability.",
       "example": "In a brain-function case, look for studying, the focus on a single individual or small group means that the findings cannot be generalized to a larger population.",
       "page": 49,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.7",
       "cedTerms": [
         "case studies",
@@ -1904,73 +1967,76 @@ window.cedConcepts = {
         "case"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 369
     },
     {
       "concept": "Lesioning",
-      "definition": "Lesions Lesioning is the removal or destruction of part of the brain.",
+      "definition": "Using damage to a brain region to study its function. Research may examine naturally occurring lesions or experimentally produced lesions in ethically approved animal studies.",
       "example": "In a brain-function case, look for the removal or destruction of part of the brain.",
       "page": 76,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.4.A.7",
       "cedTerms": [
         "lesioning"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 46
+      "cedPage": 46,
+      "myersPage": 369
     }
   ],
   "1.5": [
     {
       "concept": "Consciousness",
-      "definition": "Currently, consciousness is becoming a more common research area due to more sophisticated brain-imaging tools and an increased emphasis on cognitive psychology.",
+      "definition": "Our subjective awareness of ourselves and our environment. Sleep and wakefulness are two types of consciousness.",
       "example": "In a night of sleep, look for becoming a more common research area due to more sophisticated brain-imaging tools and an increased emphasis on cognitive psychology.",
       "page": 87,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.1",
       "cedTerms": [
-        "consciousness"
+        "consciousness",
+        "wakefulness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2818
     },
     {
       "concept": "Sleep",
-      "definition": "Sleep As a student, sleep is probably a subject near and dear to you.",
+      "definition": "A periodic, natural loss of consciousness — as distinct from unconsciousness resulting from a coma, general anesthesia, or hibernation.",
+      "definitionNotes": {
+        "intro": "Sleep is considered an altered state of consciousness because consciousness is not limited to being awake.",
+        "leadIn": "During sleep:",
+        "points": [
+          "Awareness of the external environment is reduced, but not completely absent.",
+          "The brain remains active and moves through organized sleep stages.",
+          "People continue processing information, for example, responding to a loud alarm or hearing their name.",
+          "Internal experiences such as dreams, emotions, and thoughts still occur.",
+          "Consciousness changes rather than simply switching off."
+        ],
+        "conclusion": "Sleep involves a different form of awareness and mental activity from wakefulness. General anesthesia and coma involve different patterns from ordinary sleep."
+      },
       "example": "In a night of sleep, look for probably a subject near and dear to you.",
       "page": 93,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.1",
       "cedTerms": [
         "sleep"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
-    },
-    {
-      "concept": "Wakefulness",
-      "definition": "Sleep and wakefulness are two types of consciousness.",
-      "example": "In a night of sleep, look for two types of consciousness.",
-      "page": 94,
-      "exact": true,
-      "definitionSource": "ced",
-      "cedCode": "1.5.A.1",
-      "cedTerms": [
-        "wakefulness"
-      ],
-      "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2865
     },
     {
       "concept": "Sleep/wake cycle",
-      "definition": "The sleep/wake cycle is a circadian rhythm, which in humans is about a 24-hour cycle.",
+      "definition": "The recurring timing of sleep and wakefulness, shaped by the roughly 24-hour biological clock, light cues, and the buildup of sleep pressure.",
       "example": "In a night of sleep, look for a circadian rhythm, which in humans is about a 24-hour cycle.",
       "page": 95,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.5.A.2",
       "cedTerms": [
         "sleep wake cycle",
@@ -1999,11 +2065,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Jet lag",
-      "definition": "Jet lag and shift work are disruptions of the circadian rhythm.",
+      "definition": "Temporary sleep and alertness disruption after rapid travel across time zones because the internal clock is out of sync with local time.",
       "example": "In a night of sleep, look for disruptions of the circadian rhythm.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.2",
       "cedTerms": [
         "jet lag",
@@ -2011,15 +2077,16 @@ window.cedConcepts = {
         "lag"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 465
     },
     {
       "concept": "Shift work",
-      "definition": "Jet lag and shift work are disruptions of the circadian rhythm.",
+      "definition": "Working outside the usual daytime schedule. Night or rotating shifts can make required sleep and wake times conflict with the internal clock.",
       "example": "In a night of sleep, look for disruptions of the circadian rhythm.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.2",
       "cedTerms": [
         "shift work",
@@ -2027,30 +2094,32 @@ window.cedConcepts = {
         "work"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 465
     },
     {
       "concept": "Sleep stages",
-      "definition": "This sleep stage is sometimes called paradoxical sleep since our brain waves appear as active and intense as they do when we are awake.",
+      "definition": "Distinct recurring patterns of sleep identified using brain waves, eye movements, and muscle activity. A night typically cycles through NREM-1, NREM-2, NREM-3, and REM.",
       "example": "In a night of sleep, look for sometimes called paradoxical sleep since our brain waves appear as active and intense as they do when we are awake.",
       "page": 95,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.3",
       "cedTerms": [
         "stages",
         "sleep"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 465
     },
     {
       "concept": "EEG patterns",
-      "definition": "The stages of sleep are identified by their specific EEG patterns.",
+      "definition": "Patterns of electrical activity recorded at the scalp. During sleep, features such as sleep spindles and slow delta waves help identify different stages.",
       "example": "In a night of sleep, look for identified by their specific EEG patterns.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.5.A.3",
       "cedTerms": [
         "eeg patterns",
@@ -2062,11 +2131,11 @@ window.cedConcepts = {
     },
     {
       "concept": "NREM sleep",
-      "definition": "The rest of the stages of sleep are divided into REM sleep (which you will read about later) and non-REM (NREM) sleep stages: NREM stage 1, NREM stage 2, and NREM stage 3.",
+      "definition": "The three sleep stages outside REM. NREM-1 is a light transition, NREM-2 features sleep spindles, and NREM-3 is deep slow-wave sleep.",
       "example": "In a night of sleep, look for divided into REM sleep (which you will read about later) and non-REM (NREM) sleep stages: NREM stage 1, NREM stage 2, and NREM stage 3.",
       "page": 94,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.3.i",
       "cedTerms": [
         "nrem sleep",
@@ -2074,15 +2143,16 @@ window.cedConcepts = {
         "nrem"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2848
     },
     {
       "concept": "Hypnagogic sensations",
-      "definition": "Hypnagogic sensations occur as one enters Initial Stage 1 sleep.",
+      "definition": "Brief sensory experiences as a person falls asleep, such as vivid images or a feeling of falling.",
       "example": "In a night of sleep, identify Hypnagogic sensations: Hypnagogic sensations occur as one enters Initial Stage 1 sleep.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.3.i",
       "cedTerms": [
         "hypnagogic sensations",
@@ -2090,15 +2160,16 @@ window.cedConcepts = {
         "sensations"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2836
     },
     {
       "concept": "REM sleep",
-      "definition": "Narcoleptics may suddenly fall into REM sleep regardless of what they are doing at the time.",
+      "definition": "A recurring sleep stage with rapid eye movements, relatively active brain waves, and temporary inhibition of most voluntary muscles. Vivid dreaming is common.",
       "example": "In a night of sleep, look for doing at the time.",
       "page": 96,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.3.ii",
       "cedTerms": [
         "rem sleep",
@@ -2106,36 +2177,39 @@ window.cedConcepts = {
         "rem"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2859
     },
     {
       "concept": "Paradoxical sleep",
-      "definition": "This sleep stage is sometimes called paradoxical sleep since our brain waves appear as active and intense as they do when we are awake.",
+      "definition": "Another name for REM sleep. Brain activity looks relatively wake-like while most voluntary skeletal muscles are temporarily inhibited.",
       "example": "In a night of sleep, look for sometimes called paradoxical sleep since our brain waves appear as active and intense as they do when we are awake.",
       "page": 95,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.3.ii",
       "cedTerms": [
         "paradoxical",
         "sleep"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 465
     },
     {
       "concept": "Dreaming",
-      "definition": "Some of us even report lucid dreams in which we are aware that we are dreaming and can control the storyline of the dream.",
+      "definition": "Experiencing images, thoughts, or emotions during sleep. Dreams are often vivid in REM sleep and can also occur during NREM sleep.",
       "example": "In a night of sleep, look for aware that we are dreaming and can control the storyline of the dream.",
       "page": 97,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.3.ii",
       "cedTerms": [
         "dreaming"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 447
     },
     {
       "concept": "REM rebound",
@@ -2155,41 +2229,43 @@ window.cedConcepts = {
     },
     {
       "concept": "Activation-synthesis theory",
-      "definition": "Theories regarding the structure and function of dreams include activation-synthesis and consolidation theory.",
+      "definition": "The proposal that dreams arise when the brain organizes internally generated neural activity during sleep into a coherent experience.",
       "example": "In a night of sleep, identify Activation-synthesis theory: Theories regarding the structure and function of dreams include activation-synthesis and consolidation theory.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.4",
       "cedTerms": [
         "activation",
         "synthesis"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 494
     },
     {
       "concept": "Consolidation theory",
-      "definition": "Theories regarding the structure and function of dreams include activation-synthesis and consolidation theory.",
+      "definition": "The account that dreams may reflect the processing of recent information and experiences as sleep supports the stabilization of memories.",
       "example": "In a night of sleep, identify Consolidation theory: Theories regarding the structure and function of dreams include activation-synthesis and consolidation theory.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.4",
       "cedTerms": [
         "consolidation theory",
         "consolidation"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 494
     },
     {
       "concept": "Memory consolidation",
-      "definition": "Memory consolidation and restoration are current theories about why sleep occurs.",
+      "definition": "The process of stabilizing newly formed memories over time so they remain accessible later. Some kinds of consolidation benefit from sleep.",
       "example": "In a night of sleep, look for current theories about why sleep occurs.",
       "page": 86,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.5",
       "cedTerms": [
         "memory consolidation",
@@ -2197,15 +2273,16 @@ window.cedConcepts = {
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2843
     },
     {
       "concept": "Restoration theory",
-      "definition": "Memory consolidation and restoration are current theories about why sleep occurs.",
+      "definition": "The proposal that sleep helps the body and brain recover, including repairing tissues and restoring resources used during wakefulness.",
       "example": "In a night of sleep, look for current theories about why sleep occurs.",
       "page": 95,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.5.A.5",
       "cedTerms": [
         "restoration"
@@ -2243,11 +2320,11 @@ window.cedConcepts = {
     },
     {
       "concept": "REM sleep behavior disorder",
-      "definition": "Disorders commonly studied in introductory psychology include insomnia, narcolepsy, REM sleep behavior disorder, sleep apnea, and somnambulism.",
+      "definition": "A sleep disorder in which the usual inhibition of muscle activity during REM is reduced or absent, so a person may move or act out dreams.",
       "example": "In a night of sleep, identify REM sleep behavior disorder: Disorders commonly studied in introductory psychology include insomnia, narcolepsy, REM sleep behavior disorder,…",
       "page": 94,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.6",
       "cedTerms": [
         "rem sleep behavior disorder",
@@ -2257,15 +2334,16 @@ window.cedConcepts = {
         "rem"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2859
     },
     {
       "concept": "Sleep apnea",
-      "definition": "Sleep apnea is characterized by waking up in the middle of the night and struggling to breathe, insomnia is difficulty falling or staying asleep, and somnambulism is sleepwalking.",
+      "definition": "Repeated interruptions or reductions in breathing during sleep, often followed by brief arousals that disrupt sleep quality.",
       "example": "In a night of sleep, look for characterized by waking up in the middle of the night and struggling to breathe, insomnia is difficulty falling or staying asleep,…",
       "page": 120,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.6",
       "cedTerms": [
         "sleep apnea",
@@ -2273,21 +2351,23 @@ window.cedConcepts = {
         "apnea"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 2866
     },
     {
       "concept": "Somnambulism",
-      "definition": "The exact causes are not known, but night terrors are probably related in some way to somnambulism (sleepwalking).",
+      "definition": "Sleepwalking, which usually arises during deep NREM sleep. A person may get up and move without full awareness.",
       "example": "In a night of sleep, look for not known, but night terrors are probably related in some way to somnambulism (sleepwalking).",
       "page": 97,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.5.A.6",
       "cedTerms": [
         "somnambulism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 48
+      "cedPage": 48,
+      "myersPage": 494
     }
   ],
   "1.6": [
@@ -2308,11 +2388,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensory thresholds",
-      "definition": "Sensory thresholds are limits for detecting a stimulus or a change in stimulation, including absolute and difference thresholds.",
+      "definition": "Limits on detection, including the absolute threshold for detecting a stimulus and the difference threshold for detecting a change.",
       "example": "In detecting sensory input, look for limits for detecting a stimulus or a change in stimulation, including absolute and difference thresholds.",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "reviewed",
       "cedCode": "1.6.A.2",
       "cedTerms": [
         "sensory"
@@ -2322,17 +2402,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Transduction",
-      "definition": "These messages go through a process called transduction, which means the signals are transformed into neural impulses.",
+      "definition": "Sensory receptors convert stimulus energy, such as light or sound, into signals the nervous system can process.",
       "example": "In detecting sensory input, look for the signals are transformed into neural impulses.",
       "page": 99,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.A.1",
       "cedTerms": [
         "transducing"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2873
     },
     {
       "concept": "Perception",
@@ -2366,11 +2447,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Just-noticeable difference",
-      "definition": "The difference threshold, sometimes called a just-noticeable difference, is the smallest amount of change needed in a stimulus before we detect a change.",
+      "definition": "The smallest difference between two stimuli a person detects on about half of trials. It is also called the difference threshold.",
       "example": "In detecting sensory input, look for the smallest amount of change needed in a stimulus before we detect a change.",
       "page": 125,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.A.2",
       "cedTerms": [
         "just noticeable difference",
@@ -2379,7 +2460,8 @@ window.cedConcepts = {
         "just"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 525
     },
     {
       "concept": "Sensory adaptation",
@@ -2475,59 +2557,63 @@ window.cedConcepts = {
     },
     {
       "concept": "Lens",
-      "definition": "As the light passes through the lens, the image is flipped upside down and inverted.",
+      "definition": "A transparent structure behind the pupil that changes shape to focus light on the retina.",
       "example": "In detecting sensory input, look for flipped upside down and inverted.",
       "page": 101,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.2",
       "cedTerms": [
         "lens"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2841
     },
     {
       "concept": "Accommodation",
-      "definition": "In Piaget's theory, accommodation is modifying an existing schema or creating a new one when experience does not fit current understanding.",
+      "definition": "The eye’s lens changes shape to bring near or distant objects into focus on the retina.",
       "example": "In detecting sensory input, look for modifying an existing schema or creating a new one when experience does not fit current understanding.",
       "page": 102,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.2",
       "cedTerms": [
         "accommodation"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2806
     },
     {
       "concept": "Nearsightedness",
-      "definition": "When this process is altered, nearsightedness or farsightedness can result.",
+      "definition": "Myopia makes distant objects appear blurry because their image focuses in front of the retina when the eye is relaxed.",
       "example": "In detecting sensory input, look for altered, nearsightedness or farsightedness can result.",
       "page": 102,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.2",
       "cedTerms": [
         "nearsightedness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 551
     },
     {
       "concept": "Farsightedness",
-      "definition": "When this process is altered, nearsightedness or farsightedness can result.",
+      "definition": "Hyperopia makes near objects harder to focus on because, without sufficient accommodation, their image would focus behind the retina.",
       "example": "In detecting sensory input, look for altered, nearsightedness or farsightedness can result.",
       "page": 102,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.2",
       "cedTerms": [
         "farsightedness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 551
     },
     {
       "concept": "Rods",
@@ -2545,11 +2631,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Light and dark adaptation",
-      "definition": "These cells play a role in light and dark adaptation.",
+      "definition": "Adjustment of visual sensitivity as illumination changes. Sensitivity increases in darkness, with rods becoming increasingly useful after time in dim light.",
       "example": "In detecting sensory input, identify Light and dark adaptation: These cells play a role in light and dark adaptation.",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.6.B.3",
       "cedTerms": [
         "light and dark adaptation",
@@ -2562,26 +2648,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Trichromatic theory",
-      "definition": "Color vision is explained by both the trichromatic theory and the opponent-process theory.",
+      "definition": "The Young–Helmholtz theory that color vision begins with three classes of cone receptors, most sensitive to short, medium, or long wavelengths. The relative response across them supports color perception.",
       "example": "In detecting sensory input, look for explained by both the trichromatic theory and the opponent-process theory.",
       "page": 104,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.4",
       "cedTerms": [
         "trichromatic theory",
         "trichromatic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 551
     },
     {
       "concept": "Opponent-process theory",
-      "definition": "Opponent-Process Theory The opponent-process theory states that the sensory receptors arranged in the retina come in pairs: red/green pairs, yellow/blue pairs, and black/white pairs.",
+      "definition": "The visual system encodes color partly through opposing response channels, such as red versus green and blue versus yellow, with a light versus dark channel for brightness. This helps explain complementary afterimages.",
       "example": "In detecting sensory input, look for that the sensory receptors arranged in the retina come in pairs: red/green pairs, yellow/blue pairs, and black/white pairs.",
       "page": 105,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.4",
       "cedTerms": [
         "opponent process theory",
@@ -2589,7 +2676,8 @@ window.cedConcepts = {
         "process"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2849
     },
     {
       "concept": "Fovea",
@@ -2621,25 +2709,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Afterimages",
-      "definition": "Afterimages result when certain ganglion cells in the retina are activated while others are not.",
+      "definition": "Visual impressions that persist after the stimulus is removed. Adapting one part of a color-opponent pair can make the opposing color appear when the viewer shifts to a neutral surface.",
       "example": "In detecting sensory input, look for activated while others are not.",
       "page": 104,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.4.ii",
       "cedTerms": [
         "afterimages"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 551
     },
     {
       "concept": "Ganglion cells",
-      "definition": "If enough bipolar cells fire, the next layer of cells, ganglion cells, is activated.",
+      "definition": "Retinal neurons that receive processed input from other retinal cells. Their axons form the optic nerve and carry signals toward the brain.",
       "example": "In detecting sensory input, look for activated.",
       "page": 103,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.4.ii",
       "cedTerms": [
         "ganglion cells",
@@ -2647,15 +2736,16 @@ window.cedConcepts = {
         "cells"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 551
     },
     {
       "concept": "Color vision deficiency",
-      "definition": "Color vision deficiency involves damage or irregularities to one or more cones or ganglion cells (red/green, blue/yellow).",
+      "definition": "A reduced ability to distinguish some colors, commonly due to inherited variation affecting one or more cone photopigments.",
       "example": "In detecting sensory input, look for damage or irregularities to one or more cones or ganglion cells (red/green, blue/yellow).",
       "page": 105,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.4.iii",
       "cedTerms": [
         "color vision deficiency",
@@ -2664,15 +2754,16 @@ window.cedConcepts = {
         "color"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 551
     },
     {
       "concept": "Dichromatism",
-      "definition": "Color vision deficiency includes dichromatism or monochromatism.",
+      "definition": "Color vision that uses two functional classes of cone signals rather than the usual three, reducing discrimination of particular colors.",
       "example": "In detecting sensory input, look for dichromatism or monochromatism.",
       "page": 105,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "1.6.B.4.iii",
       "cedTerms": [
         "dichromatism"
@@ -2682,11 +2773,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Monochromatism",
-      "definition": "(The other type of color blindness is monochromatism, which causes people to see only shades of gray.) Another theory of color vision is needed to explain these phenomena.",
+      "definition": "A rare condition in which only one effective visual receptor channel supports vision, leaving little or no reliable color discrimination.",
       "example": "In detecting sensory input, look for monochromatism, which causes people to see only shades of gray.) Another theory of color vision is needed to explain these phenomena.",
       "page": 105,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "1.6.B.4.iii",
       "cedTerms": [
         "monochromatism"
@@ -2710,25 +2801,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Blindsight",
-      "definition": "Damage to parts of the brain responsible for vision (mainly the occipital lobes) can result in disorders such as prosopagnosia (face blindness) and blindsight.",
+      "definition": "The ability to respond above chance to visual information in part of the visual field without consciously seeing it, typically after damage to the primary visual cortex.",
       "example": "In detecting sensory input, identify Blindsight: Damage to parts of the brain responsible for vision (mainly the occipital lobes) can result in disorders such as prosopagnosia…",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.B.5",
       "cedTerms": [
         "blindsight"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2813
     },
     {
       "concept": "Wavelength and pitch",
-      "definition": "Sound occurs through the movement of air molecules at different wavelengths (called pitch) and amplitudes (called loudness).",
+      "definition": "Wavelength is the distance between successive peaks of a sound wave. At a fixed sound speed, shorter wavelengths correspond to higher frequency, which is generally heard as higher pitch.",
       "example": "In detecting sensory input, look for through the movement of air molecules at different wavelengths (called pitch) and amplitudes (called loudness).",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.6.C.1",
       "cedTerms": [
         "wavelengths",
@@ -2739,11 +2831,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Amplitude and loudness",
-      "definition": "Sound occurs through the movement of air molecules at different wavelengths (called pitch) and amplitudes (called loudness).",
+      "definition": "Amplitude describes the size of a sound wave’s pressure changes. Greater amplitude generally yields greater intensity and perceived loudness, though frequency and hearing sensitivity also matter.",
       "example": "In detecting sensory input, look for through the movement of air molecules at different wavelengths (called pitch) and amplitudes (called loudness).",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "1.6.C.1",
       "cedTerms": [
         "amplitudes",
@@ -2754,56 +2846,59 @@ window.cedConcepts = {
     },
     {
       "concept": "Place theory",
-      "definition": "Frequency Theory Research demonstrates that place theory accurately describes how hair cells sense the upper range of pitches but not the lower tones.",
+      "definition": "Pitch is encoded in part by where sound stimulation produces the strongest vibration along the cochlea’s basilar membrane. This cue is especially important for higher frequencies.",
       "example": "In detecting sensory input, look for that place theory accurately describes how hair cells sense the upper range of pitches but not the lower tones.",
       "page": 108,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.C.2",
       "cedTerms": [
         "place theory",
         "place"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2853
     },
     {
       "concept": "Volley theory",
-      "definition": "Theories that help explain pitch perception include place theory, volley theory, and frequency theory.",
+      "definition": "Groups of auditory neurons can take turns firing in sync with different cycles of a sound wave. Together they represent frequencies too high for one neuron to match cycle by cycle.",
       "example": "In detecting sensory input, identify Volley theory: Theories that help explain pitch perception include place theory, volley theory, and frequency theory.",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.C.2",
       "cedTerms": [
         "volley theory",
         "volley"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 582
     },
     {
       "concept": "Frequency theory",
-      "definition": "Frequency Theory Research demonstrates that place theory accurately describes how hair cells sense the upper range of pitches but not the lower tones.",
+      "definition": "The timing of auditory nerve activity follows the frequency of the sound wave, giving the brain a pitch cue particularly for lower frequencies.",
       "example": "In detecting sensory input, look for that place theory accurately describes how hair cells sense the upper range of pitches but not the lower tones.",
       "page": 108,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.C.2",
       "cedTerms": [
         "frequency theory",
         "frequency"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 2830
     },
     {
       "concept": "Sound localization",
-      "definition": "Sound localization describes how we identify where sounds in our environment are coming from.",
+      "definition": "Working out where sounds come from, in part by comparing small differences in when a sound reaches each ear and how intense it is at each ear.",
       "example": "In detecting sensory input, look for how we identify where sounds in our environment are coming from.",
       "page": 106,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.C.3",
       "cedTerms": [
         "sound localization",
@@ -2811,7 +2906,8 @@ window.cedConcepts = {
         "sound"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 598
     },
     {
       "concept": "Conduction deafness",
@@ -2831,11 +2927,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensorineural deafness",
-      "definition": "Nerve deafness (or sensorineural deafness) occurs when the hair cells in the cochlea are damaged, usually by loud noise.",
+      "definition": "Reduced hearing due to damage to cochlear hair cells or their neural pathways, rather than a problem transmitting sound through the outer or middle ear.",
       "example": "In detecting sensory input, look for the hair cells in the cochlea are damaged, usually by loud noise.",
       "page": 108,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "1.6.C.4",
       "cedTerms": [
         "sensorineural deafness",
@@ -2861,17 +2957,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Pheromones",
-      "definition": "Pheromones produce chemical messages for the olfactory system.",
+      "definition": "Chemicals released by an individual that affect other members of the same species. Evidence for specific human pheromones that reliably produce a response is uncertain.",
       "example": "In detecting sensory input, identify Pheromones: Pheromones produce chemical messages for the olfactory system.",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.1",
       "cedTerms": [
         "pheromones"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Gustation",
@@ -2889,11 +2986,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Basic tastes",
-      "definition": "Structures in the tongue, mouth, and brain process and/or transduce basic tastes.",
+      "definition": "Core taste qualities include sweet, sour, salty, bitter, and umami. The CED also lists oleogustus, the proposed taste quality associated with fatty acids.",
       "example": "In detecting sensory input, identify Basic tastes: Structures in the tongue, mouth, and brain process and/or transduce basic tastes.",
       "page": 98,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.3",
       "cedTerms": [
         "basic tastes",
@@ -2901,15 +2998,16 @@ window.cedConcepts = {
         "basic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Taste receptors",
-      "definition": "The number of taste receptors on the tongue is related to how sensitive people are to tastes, classifying them as supertasters, medium tasters, or nontasters.",
+      "definition": "Specialized receptor cells in taste buds that respond to chemicals dissolved in saliva and initiate signals used in gustation.",
       "example": "In detecting sensory input, look for related to how sensitive people are to tastes, classifying them as supertasters, medium tasters, or nontasters.",
       "page": 109,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.3",
       "cedTerms": [
         "taste receptors",
@@ -2917,29 +3015,31 @@ window.cedConcepts = {
         "taste"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Supertasters",
-      "definition": "(These individuals are called supertasters.) The density of these bumps on the tongue is a trait controlled by genetic predispositions.",
+      "definition": "People who experience certain taste compounds, especially some bitter compounds, as unusually intense.",
       "example": "In detecting sensory input, look for called supertasters.) The density of these bumps on the tongue is a trait controlled by genetic predispositions.",
       "page": 110,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.3",
       "cedTerms": [
         "supertasters"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Medium tasters",
-      "definition": "If the taste buds are spread apart, you are probably a nontaster (or medium taster).",
+      "definition": "People whose sensitivity to a given taste compound falls between that of supertasters and nontasters.",
       "example": "In detecting sensory input, look for spread apart, you are probably a nontaster (or medium taster).",
       "page": 110,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.3",
       "cedTerms": [
         "medium tasters",
@@ -2947,29 +3047,31 @@ window.cedConcepts = {
         "medium"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Nontasters",
-      "definition": "If the taste buds are spread apart, you are probably a nontaster (or medium taster).",
+      "definition": "People who have little or no sensitivity to a particular test compound such as PTC or PROP. They can still perceive other tastes.",
       "example": "In detecting sensory input, look for spread apart, you are probably a nontaster (or medium taster).",
       "page": 110,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.3",
       "cedTerms": [
         "nontasters"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Chemical senses",
-      "definition": "(B) The chemical senses are more important to most people than the energy senses.",
+      "definition": "Taste and smell are chemical senses because their receptor cells respond to chemicals in food, drink, or the air.",
       "example": "In detecting sensory input, look for more important to most people than the energy senses.",
       "page": 116,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.D.4",
       "cedTerms": [
         "chemical senses",
@@ -2977,21 +3079,23 @@ window.cedConcepts = {
         "senses"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 642
     },
     {
       "concept": "Touch",
-      "definition": "Touch When our skin is indented, pierced, or experiences a change in temperature, our sense of touch is activated by this energy.",
+      "definition": "Skin-based sensations include pressure, warmth, cold, and pain. Different patterns of signals contribute to what touching an object feels like.",
       "example": "In detecting sensory input, look for indented, pierced, or experiences a change in temperature, our sense of touch is activated by this energy.",
       "page": 108,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.E.1",
       "cedTerms": [
         "touch"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 603
     },
     {
       "concept": "Pain",
@@ -3058,11 +3162,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Semicircular canals",
-      "definition": "The vestibular sense controls balance and is primarily detected by the semicircular canals and structures in the brain.",
+      "definition": "Three fluid-filled canals in each inner ear that detect head rotation and help the vestibular system maintain balance. Other vestibular organs detect linear acceleration and gravity.",
       "example": "In detecting sensory input, look for balance and is primarily detected by the semicircular canals and structures in the brain.",
       "page": 112,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "1.6.G.1",
       "cedTerms": [
         "semicircular canals",
@@ -3070,7 +3174,8 @@ window.cedConcepts = {
         "canals"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 50
+      "cedPage": 50,
+      "myersPage": 582
     },
     {
       "concept": "Kinesthesis",
@@ -3104,11 +3209,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Bottom-up processing",
-      "definition": "Bottom-Up Processing Bottom-up processing, also called feature analysis, is the opposite of top-down processing.",
+      "definition": "Building a perception from incoming sensory details, such as combining lines and edges to recognize a shape.",
       "example": "In interpreting a visual scene, look for the opposite of top-down processing.",
       "page": 127,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.1",
       "cedTerms": [
         "bottom up processing",
@@ -3116,15 +3221,16 @@ window.cedConcepts = {
         "bottom"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2813
     },
     {
       "concept": "Top-down processing",
-      "definition": "Top-down processing is faster but more prone to error, while bottom-up processing takes longer but is more accurate.",
+      "definition": "Using existing knowledge, expectations, or the context to interpret incoming sensory information.",
       "example": "In interpreting a visual scene, look for faster but more prone to error, while bottom-up processing takes longer but is more accurate.",
       "page": 128,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.1",
       "cedTerms": [
         "top down processing",
@@ -3133,21 +3239,23 @@ window.cedConcepts = {
         "top"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2872
     },
     {
       "concept": "Schemas",
-      "definition": "Our experience creates schemata (also called schema), which are mental representations of how we expect the world to be.",
+      "definition": "Mental frameworks formed from experience that organize information and shape what a person expects or notices.",
       "example": "In interpreting a visual scene, look for schemata (also called schema), which are mental representations of how we expect the world to be.",
       "page": 127,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.2",
       "cedTerms": [
         "schemas"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2861
     },
     {
       "concept": "Perceptual sets",
@@ -3167,25 +3275,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Context effects",
-      "definition": "Contexts, experiences, and cultural experiences and expectations are external factors that filter perceptions of the world.",
+      "definition": "The surroundings or situation bias how an otherwise ambiguous stimulus is perceived.",
       "example": "In interpreting a visual scene, look for external factors that filter perceptions of the world.",
       "page": 123,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.3",
       "cedTerms": [
         "contexts"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 672
     },
     {
       "concept": "Gestalt psychology",
-      "definition": "Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity, and similarity) help explain how humans organize their perceptual world.",
+      "definition": "An approach that studies how the mind organizes sensory components into meaningful wholes, including figure–ground separation and perceptual grouping.",
       "example": "In interpreting a visual scene, identify Gestalt psychology: Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity,…",
       "page": 129,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.1.A.4",
       "cedTerms": [
         "gestalt psychology",
@@ -3197,60 +3306,64 @@ window.cedConcepts = {
     },
     {
       "concept": "Closure",
-      "definition": "Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity, and similarity) help explain how humans organize their perceptual world.",
+      "definition": "Perceptually filling in gaps so incomplete parts are experienced as a whole object.",
       "example": "In interpreting a visual scene, identify Closure: Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity,…",
       "page": 130,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.4",
       "cedTerms": [
         "closure"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Figure-ground",
-      "definition": "One of the first perceptual decisions our mind must make is the figure- ground relationship.",
+      "definition": "Organizing a visual scene into a focal object, the figure, and the surrounding background, the ground.",
       "example": "In interpreting a visual scene, look for the figure- ground relationship.",
       "page": 128,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.4",
       "cedTerms": [
         "figure",
         "ground"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2829
     },
     {
       "concept": "Proximity",
-      "definition": "Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity, and similarity) help explain how humans organize their perceptual world.",
+      "definition": "Grouping elements that are physically near one another.",
       "example": "In interpreting a visual scene, identify Proximity: Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity,…",
       "page": 130,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.4",
       "cedTerms": [
         "proximity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Similarity",
-      "definition": "Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity, and similarity) help explain how humans organize their perceptual world.",
+      "definition": "Grouping elements that share visual features such as color, shape, or size.",
       "example": "In interpreting a visual scene, identify Similarity: Perceptual principles proposed by Gestalt psychology (closure, figure and ground, proximity,…",
       "page": 130,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.4",
       "cedTerms": [
         "similarity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Attention",
@@ -3268,26 +3381,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Selective attention",
-      "definition": "(This phenomenon is called the cocktail party effect.) Selective attention is also related to examples of NOT noticing events.",
+      "definition": "Focusing awareness on one stimulus or task while filtering other competing information.",
       "example": "In interpreting a visual scene, look for called the cocktail party effect.) Selective attention is also related to examples of NOT noticing events.",
       "page": 145,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.5.i",
       "cedTerms": [
         "selective",
         "attention"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2862
     },
     {
       "concept": "Cocktail party effect",
-      "definition": "(This is sometimes called the cocktail party effect.) These processes are our only way to get information about the outside world.",
+      "definition": "Focusing on one conversation amid competing sounds while still being able to notice a personally meaningful cue, such as your name.",
       "example": "In interpreting a visual scene, look for sometimes called the cocktail party effect.) These processes are our only way to get information about the outside world.",
       "page": 100,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.A.5.i",
       "cedTerms": [
         "cocktail party effect",
@@ -3295,15 +3409,16 @@ window.cedConcepts = {
         "party"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 672
     },
     {
       "concept": "Inattention",
-      "definition": "Inattention can lead to a type of “blindness” to aspects of the environment.",
+      "definition": "A failure to allocate attention to a stimulus or task. Stimuli outside the current focus can go unnoticed even when they are visible.",
       "example": "In interpreting a visual scene, identify Inattention: Inattention can lead to a type of “blindness” to aspects of the environment.",
       "page": 123,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.1.A.5.ii",
       "cedTerms": [
         "inattention"
@@ -3329,11 +3444,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Binocular depth cues",
-      "definition": "Binocular depth cues of retinal disparity (the difference between the images projecting onto the retina) and convergence (the merging of the retinal images by the brain) utilize images from each eye to provide perception of depth.",
+      "definition": "Depth information that uses both eyes. Retinal disparity compares the two images, and convergence uses the angle at which the eyes turn inward.",
       "example": "In interpreting a visual scene, identify Binocular depth cues: Binocular depth cues of retinal disparity (the difference between the images projecting onto the retina) and…",
       "page": 133,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.1",
       "cedTerms": [
         "binocular depth cues",
@@ -3342,15 +3457,16 @@ window.cedConcepts = {
         "cues"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 726
     },
     {
       "concept": "Retinal disparity",
-      "definition": "Binocular depth cues of retinal disparity (the difference between the images projecting onto the retina) and convergence (the merging of the retinal images by the brain) utilize images from each eye to provide perception of depth.",
+      "definition": "A binocular depth cue based on differences between the images received by the two eyes. Nearby objects generally produce larger differences.",
       "example": "In interpreting a visual scene, identify Retinal disparity: Binocular depth cues of retinal disparity (the difference between the images projecting onto the retina) and…",
       "page": 133,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.1",
       "cedTerms": [
         "retinal disparity",
@@ -3358,29 +3474,31 @@ window.cedConcepts = {
         "retinal"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2860
     },
     {
       "concept": "Convergence",
-      "definition": "Convergence is a binocular cue and does not work without two functioning eyes.",
+      "definition": "The inward turning of both eyes to focus on a nearby object. The amount of inward turning helps estimate how close the object is.",
       "example": "In interpreting a visual scene, look for a binocular cue and does not work without two functioning eyes.",
       "page": 171,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.1",
       "cedTerms": [
         "convergence"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 2819
     },
     {
       "concept": "Monocular depth cues",
-      "definition": "Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective, and interposition) give the illusion of depth on flat or two-dimensional surfaces.",
+      "definition": "Clues to depth available with one eye, such as relative size, interposition, and linear perspective.",
       "example": "In interpreting a visual scene, identify Monocular depth cues: Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective,…",
       "page": 132,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.2",
       "cedTerms": [
         "monocular depth cues",
@@ -3389,15 +3507,16 @@ window.cedConcepts = {
         "cues"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Relative clarity",
-      "definition": "Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective, and interposition) give the illusion of depth on flat or two-dimensional surfaces.",
+      "definition": "Objects with sharper outlines tend to appear nearer than hazier objects under ordinary viewing conditions.",
       "example": "In interpreting a visual scene, identify Relative clarity: Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective,…",
       "page": 123,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.2",
       "cedTerms": [
         "relative clarity",
@@ -3405,15 +3524,16 @@ window.cedConcepts = {
         "clarity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 726
     },
     {
       "concept": "Relative size",
-      "definition": "Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective, and interposition) give the illusion of depth on flat or two-dimensional surfaces.",
+      "definition": "If two objects are assumed to be similar in physical size, the one casting the smaller image appears farther away.",
       "example": "In interpreting a visual scene, identify Relative size: Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective,…",
       "page": 132,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.2",
       "cedTerms": [
         "relative size",
@@ -3421,15 +3541,16 @@ window.cedConcepts = {
         "size"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 726
     },
     {
       "concept": "Texture gradient",
-      "definition": "Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective, and interposition) give the illusion of depth on flat or two-dimensional surfaces.",
+      "definition": "A surface appears farther away where its texture looks finer and more densely packed.",
       "example": "In interpreting a visual scene, identify Texture gradient: Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective,…",
       "page": 132,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.2",
       "cedTerms": [
         "texture gradient",
@@ -3437,15 +3558,16 @@ window.cedConcepts = {
         "texture"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 726
     },
     {
       "concept": "Linear perspective",
-      "definition": "Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective, and interposition) give the illusion of depth on flat or two-dimensional surfaces.",
+      "definition": "Parallel lines appear closer together as they recede into the distance.",
       "example": "In interpreting a visual scene, identify Linear perspective: Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective,…",
       "page": 132,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.2",
       "cedTerms": [
         "linear perspective",
@@ -3453,29 +3575,31 @@ window.cedConcepts = {
         "linear"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Interposition",
-      "definition": "Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective, and interposition) give the illusion of depth on flat or two-dimensional surfaces.",
+      "definition": "If one object blocks part of another, the blocking object is usually perceived as nearer.",
       "example": "In interpreting a visual scene, identify Interposition: Monocular depth cues (relative clarity, relative size, texture gradient, linear perspective,…",
       "page": 132,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.2",
       "cedTerms": [
         "interposition"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Perceptual constancies",
-      "definition": "Visual perceptual constancies maintain the perception of an object even when the images of the object in the visual field change.",
+      "definition": "Perceiving objects as relatively stable in size, shape, color, or brightness even when their retinal images or lighting change.",
       "example": "In interpreting a visual scene, identify Perceptual constancies: Visual perceptual constancies maintain the perception of an object even when the images of the object in the…",
       "page": 123,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.1.B.3",
       "cedTerms": [
         "perceptual constancies",
@@ -3483,7 +3607,8 @@ window.cedConcepts = {
         "perceptual"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 61
+      "cedPage": 61,
+      "myersPage": 696
     },
     {
       "concept": "Apparent movement",
@@ -3505,18 +3630,19 @@ window.cedConcepts = {
   "2.2": [
     {
       "concept": "Concepts",
-      "definition": "Concepts are similar to the schemata mentioned in Chapter 7.",
+      "definition": "Mental categories for groups of similar objects, events, people, or ideas.",
       "example": "In solving a timed problem, look for similar to the schemata mentioned in Chapter 7.",
       "page": 136,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.1",
       "cedTerms": [
         "concepts",
         "concept"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2817
     },
     {
       "concept": "Prototypes",
@@ -3534,18 +3660,19 @@ window.cedConcepts = {
     },
     {
       "concept": "Schemas",
-      "definition": "Our experience creates schemata (also called schema), which are mental representations of how we expect the world to be.",
+      "definition": "Mental frameworks that organize and interpret information, shaping how new experiences are categorized.",
       "example": "In solving a timed problem, look for schemata (also called schema), which are mental representations of how we expect the world to be.",
       "page": 127,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.2",
       "cedTerms": [
         "schemas",
         "schema"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2861
     },
     {
       "concept": "Assimilation",
@@ -3606,11 +3733,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Representativeness heuristic",
-      "definition": "The representativeness heuristic is a rule of thumb for making a judgment that does not apply well to this example.",
+      "definition": "Judging a situation based on how similar the aspects are to prototypes the person holds in his or her mind. (stereotype)",
       "example": "In solving a timed problem, look for a rule of thumb for making a judgment that does not apply well to this example.",
       "page": 172,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.4",
       "cedTerms": [
         "representativeness heuristic",
@@ -3618,15 +3745,16 @@ window.cedConcepts = {
         "heuristic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2859
     },
     {
       "concept": "Availability heuristic",
-      "definition": "(B) By using the availability heuristic, we draw on examples that are the most readily recalled.",
+      "definition": "Judging a situation based on examples of similar situations that come to mind initially (Media coverage, personal experiences)",
       "example": "In solving a timed problem, look for the most readily recalled.",
       "page": 172,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.4",
       "cedTerms": [
         "availability heuristic",
@@ -3634,7 +3762,8 @@ window.cedConcepts = {
         "heuristic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2811
     },
     {
       "concept": "Mental set",
@@ -3654,17 +3783,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Priming",
-      "definition": "The behaviors demonstrated in examples of priming and mere exposure effect suggest some information is accessible to our subconscious level but not to our conscious level.",
+      "definition": "The activation of associations, often outside conscious awareness, that makes a particular perception, memory, or response more likely.",
       "example": "In solving a timed problem, look for accessible to our subconscious level but not to our conscious level.",
       "page": 89,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.5",
       "cedTerms": [
         "priming"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2855
     },
     {
       "concept": "Framing",
@@ -3682,11 +3812,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Gambler’s fallacy",
-      "definition": "Cognitive processes such as gambler’s fallacy and sunk-cost fallacy can hinder people from making good decisions.",
+      "definition": "Mistakenly expecting independent chance events to compensate for an earlier streak, such as believing tails is due after several heads.",
       "example": "In solving a timed problem, identify Gambler’s fallacy: Cognitive processes such as gambler’s fallacy and sunk-cost fallacy can hinder people from making good decisions.",
       "page": 138,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.6",
       "cedTerms": [
         "gamblers fallacy",
@@ -3694,15 +3824,16 @@ window.cedConcepts = {
         "fallacy"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 750
     },
     {
       "concept": "Sunk-cost fallacy",
-      "definition": "Cognitive processes such as gambler’s fallacy and sunk-cost fallacy can hinder people from making good decisions.",
+      "definition": "Continuing a course of action because of what has already been spent, even when future costs and benefits favor stopping.",
       "example": "In solving a timed problem, identify Sunk-cost fallacy: Cognitive processes such as gambler’s fallacy and sunk-cost fallacy can hinder people from making good decisions.",
       "page": 138,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.6",
       "cedTerms": [
         "sunk cost fallacy",
@@ -3711,7 +3842,8 @@ window.cedConcepts = {
         "cost"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 768
     },
     {
       "concept": "Executive functions",
@@ -3731,11 +3863,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Critical thinking",
-      "definition": "Executive functions are cognitive processes that allow individuals to generate, organize, plan, and carry out goal-directed behaviors and experience critical thinking.",
+      "definition": "Examining assumptions, sources, potential bias, and evidence before deciding whether a conclusion follows.",
       "example": "In solving a timed problem, look for cognitive processes that allow individuals to generate, organize, plan, and carry out goal-directed behaviors and experience critical thinking.",
       "page": 135,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.7",
       "cedTerms": [
         "critical thinking",
@@ -3743,7 +3875,8 @@ window.cedConcepts = {
         "thinking"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2820
     },
     {
       "concept": "Creativity",
@@ -3761,26 +3894,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Divergent thinking",
-      "definition": "Divergent thinking is more closely associated with creativity.",
+      "definition": "Generating several different possible answers or approaches to an open-ended problem.",
       "example": "In solving a timed problem, look for more closely associated with creativity.",
       "page": 140,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.8",
       "cedTerms": [
         "divergent",
         "thinking"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2823
     },
     {
       "concept": "Convergent thinking",
-      "definition": "Some researchers are investigating the distinctions between convergent thinking, which is thinking pointed toward one solution, and divergent thinking, which is thinking that searches for multiple possible answers to a question.",
+      "definition": "Applying knowledge or rules to narrow alternatives toward a single best answer.",
       "example": "In solving a timed problem, look for investigating the distinctions between convergent thinking, which is thinking pointed toward one solution, and divergent thinking,…",
       "page": 140,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.8",
       "cedTerms": [
         "convergent thinking",
@@ -3788,15 +3922,16 @@ window.cedConcepts = {
         "thinking"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 2819
     },
     {
       "concept": "Functional fixedness",
-      "definition": "One specific example of rigidity is functional fixedness, the inability to see a new use for an object.",
+      "definition": "A problem-solving block in which a familiar object’s usual purpose makes it hard to imagine another use for it.",
       "example": "In solving a timed problem, look for functional fixedness, the inability to see a new use for an object.",
       "page": 138,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.2.A.8",
       "cedTerms": [
         "functional fixedness",
@@ -3804,17 +3939,18 @@ window.cedConcepts = {
         "fixedness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 63
+      "cedPage": 63,
+      "myersPage": 733
     }
   ],
   "2.3": [
     {
       "concept": "Explicit memory",
-      "definition": "Explicit memory is a type of memory that is more easily described or explained to others.",
+      "definition": "Long-term memory that can be consciously recalled, including facts and personally experienced events.",
       "example": "In learning and remembering a fact, look for a type of memory that is more easily described or explained to others.",
       "page": 147,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.1.i",
       "cedTerms": [
         "explicit memory",
@@ -3822,7 +3958,8 @@ window.cedConcepts = {
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2827
     },
     {
       "concept": "Episodic memory",
@@ -3921,11 +4058,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Working memory model",
-      "definition": "The working memory model examines how our primary memory system—working memory— engages in a dynamic interaction with several components, namely the central executive, phonological loop, and visuospatial sketchpad, to process information into long-term memory.",
+      "definition": "Baddeley’s model of a limited system that actively holds and works with information. A central executive directs attention and coordinates temporary systems for language sounds and visual-spatial information.",
       "example": "In learning and remembering a fact, identify Working memory model: The working memory model examines how our primary memory system—working memory— engages in a dynamic interaction…",
       "page": 145,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.3.A.3",
       "cedTerms": [
         "working memory model",
@@ -3953,11 +4090,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Central executive",
-      "definition": "So as we use our working memory system to process memories, feelings, and other information in our short-term memory, our central executive figures out what the information is and which elements of our working memory system should process them.",
+      "definition": "The working-memory component that directs attention, coordinates temporary stores, and helps choose what information to work on.",
       "example": "In learning and remembering a fact, identify Central executive: So as we use our working memory system to process memories, feelings,…",
       "page": 146,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.3",
       "cedTerms": [
         "central executive",
@@ -3965,15 +4102,16 @@ window.cedConcepts = {
         "central"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2814
     },
     {
       "concept": "Phonological loop",
-      "definition": "The working memory model examines how our primary memory system—working memory— engages in a dynamic interaction with several components, namely the central executive, phonological loop, and visuospatial sketchpad, to process information into long-term memory.",
+      "definition": "A working-memory component that briefly maintains verbal or sound-based information through temporary storage and mental rehearsal.",
       "example": "In learning and remembering a fact, identify Phonological loop: The working memory model examines how our primary memory system—working memory— engages in a dynamic interaction…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.3",
       "cedTerms": [
         "phonological loop",
@@ -3981,15 +4119,16 @@ window.cedConcepts = {
         "loop"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2853
     },
     {
       "concept": "Visuospatial sketchpad",
-      "definition": "The visuospatial sketchpad—deals with visual information; this is our “mind’s eye” that we use to visualize the world.",
+      "definition": "A working-memory component that briefly holds and manipulates information about what things look like and where they are.",
       "example": "In learning and remembering a fact, look for our “mind’s eye” that we use to visualize the world.",
       "page": 146,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.3",
       "cedTerms": [
         "visuospatial sketchpad",
@@ -3997,15 +4136,16 @@ window.cedConcepts = {
         "sketchpad"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2875
     },
     {
       "concept": "Long-term memory",
-      "definition": "The working memory model examines how our primary memory system—working memory— engages in a dynamic interaction with several components, namely the central executive, phonological loop, and visuospatial sketchpad, to process information into long-term memory.",
+      "definition": "The relatively enduring store for information learned over time, including facts, experiences, and skills.",
       "example": "In learning and remembering a fact, identify Long-term memory: The working memory model examines how our primary memory system—working memory— engages in a dynamic interaction…",
       "page": 146,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.3",
       "cedTerms": [
         "long term memory",
@@ -4014,15 +4154,16 @@ window.cedConcepts = {
         "term"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2842
     },
     {
       "concept": "Multi-store model",
-      "definition": "Three-Box/Information-Processing Model The principal model of memory is the three-box model, also called the information-processing model or the multi-store model.",
+      "definition": "The Atkinson–Shiffrin model describes memory in terms of sensory input, a short-term store, and a long-term store. Attention and encoding help information move between stores.",
       "example": "In learning and remembering a fact, look for the three-box model, also called the information-processing model or the multi-store model.",
       "page": 143,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "multi store model",
@@ -4030,7 +4171,8 @@ window.cedConcepts = {
         "store"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 786
     },
     {
       "concept": "Sensory memory",
@@ -4050,26 +4192,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Iconic memory",
-      "definition": "All the information your senses are processing right now is held in sensory memory for a very short period of time: less than a second for visual information (iconic memory) and three to four seconds for auditory information (echoic memory).",
+      "definition": "A brief trace of visual input that fades within a fraction of a second.",
       "example": "In learning and remembering a fact, look for processing right now is held in sensory memory for a very short period of time: less than a second for visual information (iconic…",
       "page": 144,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "iconic",
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2836
     },
     {
       "concept": "Echoic memory",
-      "definition": "All the information your senses are processing right now is held in sensory memory for a very short period of time: less than a second for visual information (iconic memory) and three to four seconds for auditory information (echoic memory).",
+      "definition": "A short-lived trace of auditory input that can remain available for a few seconds after a sound ends.",
       "example": "In learning and remembering a fact, look for processing right now is held in sensory memory for a very short period of time: less than a second for visual information (iconic…",
       "page": 144,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "echoic memory",
@@ -4077,7 +4220,8 @@ window.cedConcepts = {
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2824
     },
     {
       "concept": "Short-term memory",
@@ -4098,26 +4242,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Automatic processing",
-      "definition": "This model focuses on the impact of automatic and effortful processing on memory encoding, storage, and retrieval.",
+      "definition": "Encoding incidental details or well-practiced information with little conscious effort.",
       "example": "In learning and remembering a fact, identify Automatic processing: This model focuses on the impact of automatic and effortful processing on memory encoding, storage,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "processing",
         "automatic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2810
     },
     {
       "concept": "Effortful processing",
-      "definition": "Elaborative rehearsal is a type of effortful processing: it occurs when we focus on putting mental effort into encoding the meaning of a term, an event, a process, and so on.",
+      "definition": "Encoding that requires deliberate attention and mental effort.",
       "example": "In learning and remembering a fact, look for a type of effortful processing: it occurs when we focus on putting mental effort into encoding the meaning of a term, an event,…",
       "page": 146,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "effortful processing",
@@ -4125,49 +4270,53 @@ window.cedConcepts = {
         "effortful"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2824
     },
     {
       "concept": "Encoding",
-      "definition": "Encoding Memories Encoding is the process by which we put information into our memories, and it can be affected by many factors.",
+      "definition": "Transforming information into a form that can enter the memory system.",
       "example": "In learning and remembering a fact, look for the process by which we put information into our memories, and it can be affected by many factors.",
       "page": 148,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "encoding"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2825
     },
     {
       "concept": "Storage",
-      "definition": "This model focuses on the impact of automatic and effortful processing on memory encoding, storage, and retrieval.",
+      "definition": "Keeping encoded information available over time.",
       "example": "In learning and remembering a fact, identify Storage: This model focuses on the impact of automatic and effortful processing on memory encoding, storage, and retrieval.",
       "page": 146,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "storage"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2869
     },
     {
       "concept": "Retrieval",
-      "definition": "This model focuses on the impact of automatic and effortful processing on memory encoding, storage, and retrieval.",
+      "definition": "Accessing information that was previously stored in memory.",
       "example": "In learning and remembering a fact, identify Retrieval: This model focuses on the impact of automatic and effortful processing on memory encoding, storage, and retrieval.",
       "page": 150,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.3.A.4",
       "cedTerms": [
         "retrieval"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 65
+      "cedPage": 65,
+      "myersPage": 2860
     },
     {
       "concept": "Levels-of-processing model",
@@ -4187,11 +4336,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Structural processing",
-      "definition": "The levels of processing model proposes that memory is encoded on three levels from shallowest to deepest: structural, phonemic, and semantic.",
+      "definition": "Shallow encoding based on physical appearance, such as whether a word is written in capital letters.",
       "example": "In learning and remembering a fact, look for encoded on three levels from shallowest to deepest: structural, phonemic, and semantic.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.3.A.5",
       "cedTerms": [
         "structural",
@@ -4202,11 +4351,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Phonemic processing",
-      "definition": "The levels of processing model proposes that memory is encoded on three levels from shallowest to deepest: structural, phonemic, and semantic.",
+      "definition": "Encoding based on sound, such as whether two words rhyme.",
       "example": "In learning and remembering a fact, look for encoded on three levels from shallowest to deepest: structural, phonemic, and semantic.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.3.A.5",
       "cedTerms": [
         "processing",
@@ -4217,11 +4366,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Semantic processing",
-      "definition": "The levels of processing model proposes that memory is encoded on three levels from shallowest to deepest: structural, phonemic, and semantic.",
+      "definition": "Encoding that focuses on meaning and connects new material with information already known, usually supporting stronger retention than shallow encoding.",
       "example": "In learning and remembering a fact, look for encoded on three levels from shallowest to deepest: structural, phonemic, and semantic.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.3.A.5",
       "cedTerms": [
         "processing",
@@ -4234,25 +4383,26 @@ window.cedConcepts = {
   "2.4": [
     {
       "concept": "Encoding",
-      "definition": "Encoding Memories Encoding is the process by which we put information into our memories, and it can be affected by many factors.",
+      "definition": "Transforming information into a form that can enter the memory system.",
       "example": "In studying for an exam, look for the process by which we put information into our memories, and it can be affected by many factors.",
       "page": 148,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.4.A.1",
       "cedTerms": [
         "encoding"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 67
+      "cedPage": 67,
+      "myersPage": 2825
     },
     {
       "concept": "Mnemonic devices",
-      "definition": "Most mnemonic devices, which are memory aids, are really examples of chunking.",
+      "definition": "Memory aids that use imagery, organization, or other cues to make information easier to encode and retrieve.",
       "example": "In studying for an exam, look for memory aids, are really examples of chunking.",
       "page": 149,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.4.A.2",
       "cedTerms": [
         "mnemonic devices",
@@ -4264,11 +4414,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Method of loci",
-      "definition": "Mnemonic devices, such as method of loci, are processes that aid in encoding information into working and long-term memory.",
+      "definition": "A mnemonic that associates items with familiar locations and retrieves them by mentally walking through those locations.",
       "example": "To remember a shopping list, a student imagines each item placed at a familiar location along the route through home.",
       "page": 149,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.4.A.2",
       "cedTerms": [
         "method of loci",
@@ -4276,49 +4426,53 @@ window.cedConcepts = {
         "loci"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 67
+      "cedPage": 67,
+      "myersPage": 813
     },
     {
       "concept": "Chunking",
-      "definition": "Most mnemonic devices, which are memory aids, are really examples of chunking.",
+      "definition": "Grouping individual items into familiar, meaningful units so fewer separate pieces need to be remembered.",
       "example": "In studying for an exam, look for memory aids, are really examples of chunking.",
       "page": 149,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.4.A.3",
       "cedTerms": [
         "chunking"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 67
+      "cedPage": 67,
+      "myersPage": 2815
     },
     {
       "concept": "Categories",
-      "definition": "Different researchers categorize psychoactive drugs in different ways, but four common categories are stimulants, depressants, hallucinogens, and opiates.",
+      "definition": "Groups of related items that make material easier to organize and retrieve.",
       "example": "In studying for an exam, look for stimulants, depressants, hallucinogens, and opiates.",
       "page": 91,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.4.A.3",
       "cedTerms": [
         "categories"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 67
+      "cedPage": 67,
+      "myersPage": 813
     },
     {
       "concept": "Hierarchies",
-      "definition": "Encoding can be improved by the process of grouping information together into meaningful chunks (“chunking”), categories, or hierarchies.",
+      "definition": "An organization that nests narrower categories under more general ones so related information can be encoded and retrieved together.",
       "example": "In studying for an exam, identify Hierarchies: Encoding can be improved by the process of grouping information together into meaningful chunks (“chunking”), categories,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.4.A.3",
       "cedTerms": [
         "hierarchies"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 67
+      "cedPage": 67,
+      "myersPage": 813
     },
     {
       "concept": "Spacing effect",
@@ -4369,11 +4523,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Distributed practice",
-      "definition": "Research has consistently demonstrated the benefit of spacing studying out or using what is called distributed practice, as opposed to massed practice.",
+      "definition": "Spacing study sessions across time. It generally improves long-term retention compared with concentrating the same study time in one session.",
       "example": "In studying for an exam, look for called distributed practice, as opposed to massed practice.",
       "page": 149,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.4.A.4",
       "cedTerms": [
         "distributed practice",
@@ -4381,7 +4535,8 @@ window.cedConcepts = {
         "practice"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 67
+      "cedPage": 67,
+      "myersPage": 813
     },
     {
       "concept": "Serial-position effect",
@@ -4401,11 +4556,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Primacy effect",
-      "definition": "The serial position effect predicts that information presented at the beginning of a list (primacy effect) or the end of a list (recency effect) will be more memorable than information presented in the middle of a list.",
+      "definition": "Better recall for items near the beginning of a list than for items in the middle, often because early items receive more rehearsal.",
       "example": "In studying for an exam, look for that information presented at the beginning of a list (primacy effect) or the end of a list (recency effect) will be more memorable than…",
       "page": 149,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.4.A.5",
       "cedTerms": [
         "primacy effect",
@@ -4499,11 +4654,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Maintenance rehearsal",
-      "definition": "When you get a confirmation code, you probably need to repeat it to yourself until you type it in; this is an example of maintenance rehearsal.",
+      "definition": "Repeating information to keep it active in short-term or working memory, such as repeating a code long enough to enter it.",
       "example": "In retaining a personal event, look for an example of maintenance rehearsal.",
       "page": 146,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.5.A.2",
       "cedTerms": [
         "maintenance rehearsal",
@@ -4515,11 +4670,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Elaborative rehearsal",
-      "definition": "Elaborative rehearsal is a type of effortful processing: it occurs when we focus on putting mental effort into encoding the meaning of a term, an event, a process, and so on.",
+      "definition": "Thinking about the meaning of new information and linking it to what you already know to strengthen long-term encoding.",
       "example": "In retaining a personal event, look for a type of effortful processing: it occurs when we focus on putting mental effort into encoding the meaning of a term, an event, a process,…",
       "page": 146,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.5.A.2",
       "cedTerms": [
         "elaborative rehearsal",
@@ -4531,11 +4686,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Memory retention",
-      "definition": "Rehearsing information over time in ways that promote meaning (elaborative rehearsal) helps with memory retention.",
+      "definition": "The persistence of learned information across time, as demonstrated by later recall, recognition, or faster relearning.",
       "example": "In retaining a personal event, identify Memory retention: Rehearsing information over time in ways that promote meaning (elaborative rehearsal) helps with memory retention.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.5.A.2",
       "cedTerms": [
         "memory retention",
@@ -4547,11 +4702,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Highly superior autobiographical memory",
-      "definition": "Some people demonstrate highly superior autobiographical memory which may indicate that there are biological processes for superior memory storage.",
+      "definition": "An unusual ability to recall a large number of personal past events and their dates in detail. It does not imply exceptional memory in every domain.",
       "example": "In retaining a personal event, look for biological processes for superior memory storage.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.5.A.3",
       "cedTerms": [
         "highly superior autobiographical memory",
@@ -4565,11 +4720,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Autobiographical memory",
-      "definition": "Some people demonstrate highly superior autobiographical memory which may indicate that there are biological processes for superior memory storage.",
+      "definition": "Memory for your own life, including personally experienced events and facts about yourself.",
       "example": "In retaining a personal event, look for biological processes for superior memory storage.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.5.A.3",
       "cedTerms": [
         "autobiographical memory",
@@ -4595,41 +4750,43 @@ window.cedConcepts = {
     },
     {
       "concept": "Retrograde amnesia",
-      "definition": "(Studies on animals indicate that procedural memories are stored in the cerebellum.) People with retrograde amnesia have a different problem; they are unable to remember information learned before a trauma to the brain.",
+      "definition": "Loss of access to memories formed before an injury or the onset of amnesia.",
       "example": "In retaining a personal event, look for stored in the cerebellum.) People with retrograde amnesia have a different problem;…",
       "page": 150,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.5.A.4",
       "cedTerms": [
         "retrograde",
         "amnesia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 68
+      "cedPage": 68,
+      "myersPage": 2860
     },
     {
       "concept": "Anterograde amnesia",
-      "definition": "Storage processes may be negatively affected by physical impairment and developmental limitations, such as amnesia (retrograde and anterograde), Alzheimer’s disease, and infantile amnesia.",
+      "definition": "Difficulty forming new long-term memories after the onset of amnesia, while many older memories may remain accessible.",
       "example": "In retaining a personal event, identify Anterograde amnesia: Storage processes may be negatively affected by physical impairment and developmental limitations,…",
       "page": 150,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.5.A.4",
       "cedTerms": [
         "anterograde",
         "amnesia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 68
+      "cedPage": 68,
+      "myersPage": 2808
     },
     {
       "concept": "Alzheimer’s disease",
-      "definition": "Acetylcholine Motor movement Lack of acetylcholine is associated with Alzheimer’s disease.",
+      "definition": "A progressive neurodegenerative disease that typically impairs memory and later affects other cognitive functions and daily activities.",
       "example": "In retaining a personal event, look for associated with Alzheimer’s disease.",
       "page": 70,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.5.A.4",
       "cedTerms": [
         "alzheimers disease",
@@ -4641,11 +4798,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Infantile amnesia",
-      "definition": "Storage processes may be negatively affected by physical impairment and developmental limitations, such as amnesia (retrograde and anterograde), Alzheimer’s disease, and infantile amnesia.",
+      "definition": "The common inability to recall most autobiographical experiences from the first few years of life.",
       "example": "In retaining a personal event, identify Infantile amnesia: Storage processes may be negatively affected by physical impairment and developmental limitations,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.5.A.4",
       "cedTerms": [
         "infantile amnesia",
@@ -4653,17 +4810,18 @@ window.cedConcepts = {
         "amnesia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 68
+      "cedPage": 68,
+      "myersPage": 843
     }
   ],
   "2.6": [
     {
       "concept": "Memory retrieval",
-      "definition": "The process of memory retrieval occurs through recall (remembering without cues) or recognition (which relies on retrieval cues).",
+      "definition": "Bringing stored information back into use, for example by recalling it or recognizing it.",
       "example": "In trying to retrieve a name, look for through recall (remembering without cues) or recognition (which relies on retrieval cues).",
       "page": 150,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.6.A.1",
       "cedTerms": [
         "memory retrieval",
@@ -4671,7 +4829,8 @@ window.cedConcepts = {
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 69
+      "cedPage": 69,
+      "myersPage": 862
     },
     {
       "concept": "Recall",
@@ -4719,11 +4878,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Context-dependent memory",
-      "definition": "The process of memory retrieval can be enhanced when people are in the same environmental space (context-dependent memory), mood (mood-congruent memory), or physical state (state-dependent memory) as they were when they encoded the information to be retrieved.",
+      "definition": "Improved retrieval when the external setting at recall matches the setting in which the memory was encoded.",
       "example": "In trying to retrieve a name, look for in the same environmental space (context-dependent memory), mood (mood-congruent memory),…",
       "page": 151,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.6.A.2",
       "cedTerms": [
         "context dependent memory",
@@ -4732,15 +4891,16 @@ window.cedConcepts = {
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 69
+      "cedPage": 69,
+      "myersPage": 862
     },
     {
       "concept": "Mood-congruent memory",
-      "definition": "The process of memory retrieval can be enhanced when people are in the same environmental space (context-dependent memory), mood (mood-congruent memory), or physical state (state-dependent memory) as they were when they encoded the information to be retrieved.",
+      "definition": "A current mood makes memories with a similar emotional tone easier to retrieve, even when those memories were formed in a different mood.",
       "example": "In trying to retrieve a name, look for in the same environmental space (context-dependent memory), mood (mood-congruent memory),…",
       "page": 151,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.6.A.2",
       "cedTerms": [
         "mood congruent memory",
@@ -4749,15 +4909,16 @@ window.cedConcepts = {
         "mood"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 69
+      "cedPage": 69,
+      "myersPage": 2845
     },
     {
       "concept": "State-dependent memory",
-      "definition": "State-dependent memory refers to the phenomenon of recalling events encoded while in particular states of consciousness.",
+      "definition": "Retrieval can improve when the person’s internal state at recall resembles their internal state during encoding.",
       "example": "In trying to retrieve a name, look for the phenomenon of recalling events encoded while in particular states of consciousness.",
       "page": 151,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.6.A.2",
       "cedTerms": [
         "state dependent memory",
@@ -4766,15 +4927,16 @@ window.cedConcepts = {
         "state"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 69
+      "cedPage": 69,
+      "myersPage": 862
     },
     {
       "concept": "Retrieval practice",
-      "definition": "Successful retrieval is more likely when using retrieval practice processes, including testing effect and metacognition.",
+      "definition": "Deliberately recalling material from memory to strengthen later access. The testing effect is the resulting improvement in retention compared with simply restudying.",
       "example": "In trying to retrieve a name, look for more likely when using retrieval practice processes, including testing effect and metacognition.",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.6.A.3",
       "cedTerms": [
         "retrieval practice",
@@ -4782,7 +4944,8 @@ window.cedConcepts = {
         "practice"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 69
+      "cedPage": 69,
+      "myersPage": 862
     },
     {
       "concept": "Testing effect",
@@ -4863,41 +5026,43 @@ window.cedConcepts = {
     },
     {
       "concept": "Proactive interference",
-      "definition": "Many memories are difficult to retrieve due to encoding failure, interference (proactive or retroactive), or inadequate retrieval (i.e., tip-of-the-tongue phenomenon).",
+      "definition": "Earlier learning disrupts retrieval of more recently learned information.",
       "example": "In remembering a witnessed event, look for difficult to retrieve due to encoding failure, interference (proactive or retroactive), or inadequate retrieval (i.e.,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.7.A.2",
       "cedTerms": [
         "interference",
         "proactive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 70
+      "cedPage": 70,
+      "myersPage": 2855
     },
     {
       "concept": "Retroactive interference",
-      "definition": "Many memories are difficult to retrieve due to encoding failure, interference (proactive or retroactive), or inadequate retrieval (i.e., tip-of-the-tongue phenomenon).",
+      "definition": "More recent learning disrupts retrieval of information that was learned earlier.",
       "example": "In remembering a witnessed event, look for difficult to retrieve due to encoding failure, interference (proactive or retroactive), or inadequate retrieval (i.e.,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.7.A.2",
       "cedTerms": [
         "interference",
         "retroactive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 70
+      "cedPage": 70,
+      "myersPage": 2860
     },
     {
       "concept": "Tip-of-the-tongue phenomenon",
-      "definition": "This temporary inability to remember information is sometimes called the tip-of-the-tongue phenomenon.",
+      "definition": "A temporary failure to retrieve a known word while feeling that it is available, often with partial access to sounds or letters.",
       "example": "In remembering a witnessed event, look for sometimes called the tip-of-the-tongue phenomenon.",
       "page": 150,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "2.7.A.2",
       "cedTerms": [
         "tip of the tongue phenomenon",
@@ -4924,18 +5089,19 @@ window.cedConcepts = {
     },
     {
       "concept": "Misinformation effect",
-      "definition": "The accuracy of memories may be affected by the misinformation effect, source amnesia, or constructive memory (via memory consolidation and imagination inflation).",
+      "definition": "Misleading details encountered after an event can alter how a person later remembers it.",
       "example": "After hearing that two cars 'smashed,' a witness later remembers broken glass that was never present.",
       "page": 152,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.7.A.4",
       "cedTerms": [
         "misinformation effect",
         "misinformation"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 70
+      "cedPage": 70,
+      "myersPage": 2844
     },
     {
       "concept": "Source amnesia",
@@ -4971,11 +5137,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Memory consolidation",
-      "definition": "The accuracy of memories may be affected by the misinformation effect, source amnesia, or constructive memory (via memory consolidation and imagination inflation).",
+      "definition": "The process of stabilizing new memories over time. Once retrieved, a memory can become open to modification before being stored again.",
       "example": "In remembering a witnessed event, identify Memory consolidation: The accuracy of memories may be affected by the misinformation effect, source amnesia,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.7.A.4",
       "cedTerms": [
         "memory consolidation",
@@ -4983,15 +5149,16 @@ window.cedConcepts = {
         "memory"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 70
+      "cedPage": 70,
+      "myersPage": 2843
     },
     {
       "concept": "Imagination inflation",
-      "definition": "The accuracy of memories may be affected by the misinformation effect, source amnesia, or constructive memory (via memory consolidation and imagination inflation).",
+      "definition": "Repeatedly imagining an event can increase confidence that it actually occurred, even without reliable evidence that it did.",
       "example": "In remembering a witnessed event, identify Imagination inflation: The accuracy of memories may be affected by the misinformation effect, source amnesia,…",
       "page": 141,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.7.A.4",
       "cedTerms": [
         "imagination inflation",
@@ -4999,31 +5166,33 @@ window.cedConcepts = {
         "inflation"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 70
+      "cedPage": 70,
+      "myersPage": 879
     }
   ],
   "2.8": [
     {
       "concept": "Intelligence",
-      "definition": "Theories of Intelligence Although intelligence is a commonly used term, it is an extremely difficult concept to define.",
+      "definition": "The ability to learn from experience, solve problems, and use knowledge to adapt to new situations.",
       "example": "In interpreting a test score, look for a commonly used term, it is an extremely difficult concept to define.",
       "page": 158,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.A.1",
       "cedTerms": [
         "intelligence"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 2839
     },
     {
       "concept": "General intelligence (g)",
-      "definition": "He used factor analysis, which is a statistical technique that measures the correlations between different items, to conclude that underlying the many different specific abilities, s, that people regard as types of intelligence is a single factor that he named g for general.",
+      "definition": "Spearman’s proposed general ability that helps account for positive correlations among performance on different mental tasks.",
       "example": "In interpreting a test score, look for a statistical technique that measures the correlations between different items,…",
       "page": 159,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.A.1",
       "cedTerms": [
         "intelligence",
@@ -5031,15 +5200,16 @@ window.cedConcepts = {
         "g"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 922
     },
     {
       "concept": "Multiple abilities",
-      "definition": "Researchers debate whether intelligence is a general ability (called g) or is comprised of multiple abilities.",
+      "definition": "The view that intelligence is better described using several abilities or dimensions. Gardner’s and Sternberg’s theories offer different examples.",
       "example": "In interpreting a test score, look for a general ability (called g) or is comprised of multiple abilities.",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.A.1",
       "cedTerms": [
         "multiple abilities",
@@ -5047,7 +5217,8 @@ window.cedConcepts = {
         "multiple"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 922
     },
     {
       "concept": "Intelligence quotient (IQ)",
@@ -5069,11 +5240,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Mental age",
-      "definition": "A person’s IQ score on this test is computed by dividing the person’s mental age by his or her chronological age and multiplying by 100.",
+      "definition": "Binet’s historical measure of test performance expressed as the age at which that score was typical. It is distinct from the person’s actual age.",
       "example": "In interpreting a test score, look for computed by dividing the person’s mental age by his or her chronological age and multiplying by 100.",
       "page": 161,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.B.1",
       "cedTerms": [
         "mental age",
@@ -5081,15 +5252,16 @@ window.cedConcepts = {
         "age"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 2843
     },
     {
       "concept": "Chronological age",
-      "definition": "A person’s IQ score on this test is computed by dividing the person’s mental age by his or her chronological age and multiplying by 100.",
+      "definition": "A person’s age in actual years since birth. The historical ratio IQ compared it with mental age.",
       "example": "In interpreting a test score, look for computed by dividing the person’s mental age by his or her chronological age and multiplying by 100.",
       "page": 161,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.B.1",
       "cedTerms": [
         "chronological age",
@@ -5097,15 +5269,16 @@ window.cedConcepts = {
         "age"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 946
     },
     {
       "concept": "Psychometric principles",
-      "definition": "All psychological assessments, including intelligence tests, should adhere to sound psychometric principles to be considered useful.",
+      "definition": "Standards for constructing and interpreting assessments, including standardized procedures, consistent scores, and evidence that the test measures what it is intended to measure.",
       "example": "In interpreting a test score, identify Psychometric principles: All psychological assessments, including intelligence tests,…",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.8.B.2",
       "cedTerms": [
         "psychometric principles",
@@ -5145,33 +5318,35 @@ window.cedConcepts = {
     },
     {
       "concept": "Construct validity",
-      "definition": "Finally, construct validity is thought to be the most meaningful kind of validity.",
+      "definition": "The degree to which evidence supports interpreting a test score as a measure of the intended psychological construct.",
       "example": "In interpreting a test score, look for thought to be the most meaningful kind of validity.",
       "page": 156,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.B.2.ii",
       "cedTerms": [
         "construct",
         "validity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 2819
     },
     {
       "concept": "Predictive validity",
-      "definition": "Predictive validity is a measure of future performance.",
+      "definition": "How well a test score predicts a relevant later outcome, such as performance in a course.",
       "example": "In interpreting a test score, look for a measure of future performance.",
       "page": 156,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.B.2.ii",
       "cedTerms": [
         "predictive",
         "validity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 2854
     },
     {
       "concept": "Reliability",
@@ -5189,11 +5364,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Test-retest reliability",
-      "definition": "Finally, test-retest reliability refers to the correlation between a person’s score on one administration of the test with the same person’s score on a subsequent administration of the test.",
+      "definition": "Consistency of scores when the same people take the same test again under comparable conditions.",
       "example": "In interpreting a test score, look for the correlation between a person’s score on one administration of the test with the same person’s score on a subsequent administration of…",
       "page": 155,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.B.2.iii",
       "cedTerms": [
         "reliability",
@@ -5201,7 +5376,8 @@ window.cedConcepts = {
         "test"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 1020
     },
     {
       "concept": "Split-half reliability",
@@ -5221,11 +5397,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sociocultural responsiveness",
-      "definition": "Researchers strive to develop assessments of intelligence that are socio-culturally responsive to reduce stereotype threat and potential inequity that may occur due to stereotype lift.",
+      "definition": "Designing and interpreting an assessment with attention to language, cultural experience, access, and testing conditions that might influence scores.",
       "example": "In interpreting a test score, look for socio-culturally responsive to reduce stereotype threat and potential inequity that may occur due to stereotype lift.",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.8.B.3",
       "cedTerms": [
         "responsive",
@@ -5252,11 +5428,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Stereotype lift",
-      "definition": "Researchers strive to develop assessments of intelligence that are socio-culturally responsive to reduce stereotype threat and potential inequity that may occur due to stereotype lift.",
+      "definition": "A potential performance boost when comparison with a negatively stereotyped out-group favors one’s own group.",
       "example": "In interpreting a test score, look for socio-culturally responsive to reduce stereotype threat and potential inequity that may occur due to stereotype lift.",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.B.3",
       "cedTerms": [
         "stereotype lift",
@@ -5264,7 +5440,8 @@ window.cedConcepts = {
         "lift"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 1006
     },
     {
       "concept": "Flynn effect",
@@ -5283,11 +5460,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Socioeconomic status",
-      "definition": "IQ scores across much of the world have generally increased over time (Flynn Effect) due to societal factors, such as higher socioeconomic status and access to better health care and better nutrition.",
+      "definition": "Social and economic position typically indexed by income, education, and occupation. It can shape access to resources and opportunities.",
       "example": "In interpreting a test score, identify Socioeconomic status: IQ scores across much of the world have generally increased over time (Flynn Effect) due to societal factors,…",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.8.C.1",
       "cedTerms": [
         "socioeconomic status",
@@ -5299,11 +5476,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Personal bias",
-      "definition": "Throughout history, consensus about how to define and measure intelligence continues to be elusive and can be subject to bias.",
+      "definition": "A person’s attitudes or expectations can distort how they administer, score, or interpret an assessment.",
       "example": "In interpreting a test score, identify Personal bias: Throughout history, consensus about how to define and measure intelligence continues to be elusive and can be subject to bias.",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.8.A.1",
       "cedTerms": [
         "bias"
@@ -5313,11 +5490,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sociocultural bias",
-      "definition": "Throughout history, consensus about how to define and measure intelligence continues to be elusive and can be subject to bias.",
+      "definition": "Test content or procedures can favor one group’s cultural experiences or language in ways unrelated to the ability being assessed.",
       "example": "In interpreting a test score, identify Sociocultural bias: Throughout history, consensus about how to define and measure intelligence continues to be elusive and can be subject to…",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "2.8.A.1",
       "cedTerms": [
         "bias"
@@ -5359,11 +5536,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Fixed mindset",
-      "definition": "People’s beliefs about whether intelligence is fixed from birth (fixed mindset) or malleable due to experience (growth mindset) can affect academic achievement.",
+      "definition": "The belief that intelligence or an ability is largely fixed and cannot substantially develop.",
       "example": "In interpreting a test score, look for fixed from birth (fixed mindset) or malleable due to experience (growth mindset) can affect academic achievement.",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.D.2",
       "cedTerms": [
         "fixed mindset",
@@ -5371,15 +5548,16 @@ window.cedConcepts = {
         "fixed"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 2829
     },
     {
       "concept": "Growth mindset",
-      "definition": "People’s beliefs about whether intelligence is fixed from birth (fixed mindset) or malleable due to experience (growth mindset) can affect academic achievement.",
+      "definition": "The belief that abilities can develop through learning, effective strategies, practice, and support.",
       "example": "In interpreting a test score, look for fixed from birth (fixed mindset) or malleable due to experience (growth mindset) can affect academic achievement.",
       "page": 153,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "2.8.D.2",
       "cedTerms": [
         "growth mindset",
@@ -5387,17 +5565,18 @@ window.cedConcepts = {
         "growth"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 71
+      "cedPage": 71,
+      "myersPage": 2833
     }
   ],
   "3.1": [
     {
       "concept": "Developmental psychology",
-      "definition": "Developmental Psychology Research Methods Studies in developmental psychology are usually either cross- sectional or longitudinal.",
+      "definition": "The study of physical, cognitive, and social development across the lifespan.",
       "example": "In a lifespan study, look for usually either cross- sectional or longitudinal.",
       "page": 179,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.1.A.1",
       "cedTerms": [
         "developmental psychology",
@@ -5405,15 +5584,16 @@ window.cedConcepts = {
         "psychology"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 81
+      "cedPage": 81,
+      "myersPage": 2822
     },
     {
       "concept": "Lifespan development",
-      "definition": "Developmental psychology is concerned with both chronological order of development and/or thematic issues in development across the lifespan.",
+      "definition": "The study of physical, cognitive, and social change and continuity from before birth through old age.",
       "example": "In a lifespan study, look for concerned with both chronological order of development and/or thematic issues in development across the lifespan.",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.1.A.1",
       "cedTerms": [
         "lifespan"
@@ -5423,11 +5603,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Stability and change",
-      "definition": "Thematic issues of interest to developmental psychologists include stability and change, nature and nurture, and continuous and discontinuous stages of development.",
+      "definition": "The developmental question of which characteristics persist across the lifespan and which change with age, experience, or circumstances.",
       "example": "In a lifespan study, identify Stability and change: Thematic issues of interest to developmental psychologists include stability and change, nature and nurture,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.1.A.1",
       "cedTerms": [
         "stability and change",
@@ -5435,15 +5615,16 @@ window.cedConcepts = {
         "change"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 81
+      "cedPage": 81,
+      "myersPage": 1052
     },
     {
       "concept": "Nature and nurture",
-      "definition": "An important term that researchers use in discussing the effects of nature and nurture is heritability.",
+      "definition": "Inherited biological factors and environmental experiences. Development reflects their joint and interacting influence.",
       "example": "In a lifespan study, look for heritability.",
       "page": 164,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.1.A.1",
       "cedTerms": [
         "nature and nurture",
@@ -5451,7 +5632,8 @@ window.cedConcepts = {
         "nature"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 81
+      "cedPage": 81,
+      "myersPage": 1052
     },
     {
       "concept": "Continuous development",
@@ -5499,11 +5681,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Maternal illness",
-      "definition": "Teratogens, maternal illness, genetic mutations, hormonal, and environmental factors can influence the major physical and psychological milestones that occur during prenatal development.",
+      "definition": "Illness during pregnancy can affect the developing fetus, depending on the illness and when it occurs. Some infections can act as teratogens.",
       "example": "In tracking physical development, identify Maternal illness: Teratogens, maternal illness, genetic mutations, hormonal,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.A.1",
       "cedTerms": [
         "maternal illness",
@@ -5511,15 +5693,16 @@ window.cedConcepts = {
         "illness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 1067
     },
     {
       "concept": "Genetic mutations",
-      "definition": "Teratogens, maternal illness, genetic mutations, hormonal, and environmental factors can influence the major physical and psychological milestones that occur during prenatal development.",
+      "definition": "Changes in DNA that can alter development. Their effects range from negligible to substantial, depending on the change and the circumstances.",
       "example": "In tracking physical development, identify Genetic mutations: Teratogens, maternal illness, genetic mutations, hormonal,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.A.1",
       "cedTerms": [
         "genetic mutations",
@@ -5527,30 +5710,32 @@ window.cedConcepts = {
         "genetic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 1067
     },
     {
       "concept": "Prenatal development",
-      "definition": "Teratogens, maternal illness, genetic mutations, hormonal, and environmental factors can influence the major physical and psychological milestones that occur during prenatal development.",
+      "definition": "Physical and neural development before birth, from conception through the embryonic and fetal periods.",
       "example": "In tracking physical development, identify Prenatal development: Teratogens, maternal illness, genetic mutations, hormonal,…",
       "page": 180,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.A.1",
       "cedTerms": [
         "prenatal development",
         "prenatal"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 1067
     },
     {
       "concept": "Fine motor coordination",
-      "definition": "The development of fine and gross motor coordination is among the major physical and psychological milestones that define infancy and childhood.",
+      "definition": "Control of small, precise movements, such as grasping a button or using a pencil.",
       "example": "In tracking physical development, look for among the major physical and psychological milestones that define infancy and childhood.",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.2.B.1",
       "cedTerms": [
         "coordination",
@@ -5562,11 +5747,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Gross motor coordination",
-      "definition": "The development of fine and gross motor coordination is among the major physical and psychological milestones that define infancy and childhood.",
+      "definition": "Control of large body movements, such as sitting, walking, or jumping.",
       "example": "In tracking physical development, look for among the major physical and psychological milestones that define infancy and childhood.",
       "page": 183,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.2.B.1",
       "cedTerms": [
         "gross motor coordination",
@@ -5594,11 +5779,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Rooting reflex",
-      "definition": "Infants possess reflexes, like the rooting reflex, that indicate on-track physical and psychological milestone development.",
+      "definition": "A newborn’s automatic turning toward a touch on the cheek, which helps the infant find a nipple for feeding.",
       "example": "In tracking physical development, identify Rooting reflex: Infants possess reflexes, like the rooting reflex, that indicate on-track physical and psychological milestone…",
       "page": 182,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.2.B.2",
       "cedTerms": [
         "rooting reflex",
@@ -5641,11 +5826,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensitive periods",
-      "definition": "Research suggests that critical or sensitive periods in infancy and childhood have strong developmental effects, especially for skills such as language.",
+      "definition": "Developmental windows when an experience has an especially strong effect and learning is often easier. Learning can remain possible later.",
       "example": "In tracking physical development, identify Sensitive periods: Research suggests that critical or sensitive periods in infancy and childhood have strong developmental effects,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.2.B.4",
       "cedTerms": [
         "sensitive periods",
@@ -5671,11 +5856,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Adolescent growth spurt",
-      "definition": "The main physical and psychological milestones that occur in adolescence are the adolescent growth spurt and puberty, in which reproductive ability develops.",
+      "definition": "A period of rapid increase in height and other physical changes that occurs around puberty.",
       "example": "In tracking physical development, look for the adolescent growth spurt and puberty, in which reproductive ability develops.",
       "page": 185,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.2.C.1",
       "cedTerms": [
         "adolescent growth spurt",
@@ -5702,11 +5887,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Primary sex characteristics",
-      "definition": "Adolescents develop primary and secondary sex characteristics during this time, such as menarche and spermarche.",
+      "definition": "Body structures directly involved in reproduction, such as the ovaries, testes, and external genitalia.",
       "example": "In tracking physical development, identify Primary sex characteristics: Adolescents develop primary and secondary sex characteristics during this time,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.C.1",
       "cedTerms": [
         "characteristics",
@@ -5714,15 +5899,16 @@ window.cedConcepts = {
         "sex"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 2854
     },
     {
       "concept": "Secondary sex characteristics",
-      "definition": "Adolescents develop primary and secondary sex characteristics during this time, such as menarche and spermarche.",
+      "definition": "Physical traits that develop at puberty and are associated with sexual maturation but are not directly involved in reproduction, such as altered voice pitch or body hair.",
       "example": "In tracking physical development, identify Secondary sex characteristics: Adolescents develop primary and secondary sex characteristics during this time,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.C.1",
       "cedTerms": [
         "secondary sex characteristics",
@@ -5731,35 +5917,38 @@ window.cedConcepts = {
         "sex"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 2862
     },
     {
       "concept": "Menarche",
-      "definition": "Adolescents develop primary and secondary sex characteristics during this time, such as menarche and spermarche.",
+      "definition": "The first menstrual period.",
       "example": "In tracking physical development, identify Menarche: Adolescents develop primary and secondary sex characteristics during this time, such as menarche and spermarche.",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.C.1",
       "cedTerms": [
         "menarche"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 2843
     },
     {
       "concept": "Spermarche",
-      "definition": "Adolescents develop primary and secondary sex characteristics during this time, such as menarche and spermarche.",
+      "definition": "The first ejaculation.",
       "example": "In tracking physical development, identify Spermarche: Adolescents develop primary and secondary sex characteristics during this time, such as menarche and spermarche.",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.2.C.1",
       "cedTerms": [
         "spermarche"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 82
+      "cedPage": 82,
+      "myersPage": 2868
     },
     {
       "concept": "Menopause",
@@ -5777,11 +5966,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensory acuity",
-      "definition": "Adulthood spans most of the lifespan and is characterized by a general leveling off and then a varying decline in reproductive ability (i.e., menopause), mobility, flexibility, reaction time, and visual and auditory sensory acuity.",
+      "definition": "The ability to detect or discriminate fine sensory detail, such as small differences in sounds or shapes.",
       "example": "In tracking physical development, look for characterized by a general leveling off and then a varying decline in reproductive ability (i.e., menopause), mobility, flexibility,…",
       "page": 177,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.2.D.1",
       "cedTerms": [
         "sensory acuity",
@@ -5855,31 +6044,33 @@ window.cedConcepts = {
   "3.4": [
     {
       "concept": "Piaget’s theory",
-      "definition": "According to Piaget, children develop schemas via continuous and discontinuous processes such as assimilation and accommodation.",
+      "definition": "A stage theory in which children actively build knowledge through schemas, assimilating new experiences and accommodating when existing schemas no longer fit.",
       "example": "In a child solving a task, identify Piaget’s theory: According to Piaget, children develop schemas via continuous and discontinuous processes such as assimilation and…",
       "page": 188,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1",
       "cedTerms": [
         "piaget"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 1199
     },
     {
       "concept": "Schemas",
-      "definition": "Our experience creates schemata (also called schema), which are mental representations of how we expect the world to be.",
+      "definition": "Mental frameworks that organize experience. In Piaget’s theory, children build and revise these frameworks through interaction with their environment.",
       "example": "In a child solving a task, look for schemata (also called schema), which are mental representations of how we expect the world to be.",
       "page": 127,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1",
       "cedTerms": [
         "schemas"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 2861
     },
     {
       "concept": "Assimilation",
@@ -5911,11 +6102,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensorimotor stage",
-      "definition": "The sensorimotor stage occurs from infancy through toddlerhood.",
+      "definition": "Piaget’s first stage, when infants learn about the world through senses and actions and begin to develop object permanence.",
       "example": "In a child solving a task, look for from infancy through toddlerhood.",
       "page": 188,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1.i",
       "cedTerms": [
         "sensorimotor stage",
@@ -5923,7 +6114,8 @@ window.cedConcepts = {
         "stage"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 2863
     },
     {
       "concept": "Object permanence",
@@ -5959,11 +6151,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Mental symbols",
-      "definition": "Children become proficient in using mental symbols and engage in pretend play.",
+      "definition": "Internal representations, such as words or images, that can stand for objects and events even when those objects or events are absent.",
       "example": "In a child solving a task, identify Mental symbols: Children become proficient in using mental symbols and engage in pretend play.",
       "page": 189,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.4.A.1.ii",
       "cedTerms": [
         "mental symbols",
@@ -5989,11 +6181,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Reversibility",
-      "definition": "The preoperational stage is identified more by cognitive tasks children cannot perform such as conservation and reversibility, or by those they exhibit, such as animism and egocentrism.",
+      "definition": "The ability to mentally undo a transformation and understand how the original state could be restored, a skill associated with concrete operations.",
       "example": "In a child solving a task, look for identified more by cognitive tasks children cannot perform such as conservation and reversibility, or by those they exhibit,…",
       "page": 185,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.4.A.1.ii",
       "cedTerms": [
         "reversibility"
@@ -6003,46 +6195,49 @@ window.cedConcepts = {
     },
     {
       "concept": "Animism",
-      "definition": "The preoperational stage is identified more by cognitive tasks children cannot perform such as conservation and reversibility, or by those they exhibit, such as animism and egocentrism.",
+      "definition": "Attributing life, feelings, or intentions to inanimate objects, a tendency associated with preoperational thinking.",
       "example": "In a child solving a task, look for identified more by cognitive tasks children cannot perform such as conservation and reversibility, or by those they exhibit,…",
       "page": 185,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1.ii",
       "cedTerms": [
         "animism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 1199
     },
     {
       "concept": "Egocentrism",
-      "definition": "The preoperational stage is identified more by cognitive tasks children cannot perform such as conservation and reversibility, or by those they exhibit, such as animism and egocentrism.",
+      "definition": "In Piaget’s theory, a young child’s difficulty seeing an experience from another person’s point of view.",
       "example": "In a child solving a task, look for identified more by cognitive tasks children cannot perform such as conservation and reversibility, or by those they exhibit,…",
       "page": 185,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1.ii",
       "cedTerms": [
         "egocentrism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 2825
     },
     {
       "concept": "Theory of mind",
-      "definition": "Children begin to develop a theory of mind during this stage.",
+      "definition": "Understanding that other people have beliefs, desires, knowledge, and intentions that can differ from one’s own.",
       "example": "In a child solving a task, identify Theory of mind: Children begin to develop a theory of mind during this stage.",
       "page": 189,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1.ii",
       "cedTerms": [
         "theory of mind",
         "mind"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 2872
     },
     {
       "concept": "Concrete operational stage",
@@ -6063,11 +6258,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Formal operational stage",
-      "definition": "Formal Operational Stage (Twelve Through Adulthood) This final stage of Piaget, the formal operational stage, describes adult reasoning.",
+      "definition": "Piaget’s stage in which people become increasingly able to reason about abstractions, possibilities, and hypothetical outcomes.",
       "example": "In a child solving a task, look for adult reasoning.",
       "page": 191,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.1.iv",
       "cedTerms": [
         "formal operational stage",
@@ -6076,29 +6271,31 @@ window.cedConcepts = {
         "stage"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 2830
     },
     {
       "concept": "Vygotsky’s theory",
-      "definition": "According to Vygotsky, children are social learners who learn through interacting with and scaffolding by other people within sociocultural contexts.",
+      "definition": "A sociocultural theory in which children develop thinking and language through interaction with more knowledgeable people and the use of cultural tools.",
       "example": "In a child solving a task, look for social learners who learn through interacting with and scaffolding by other people within sociocultural contexts.",
       "page": 185,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.2",
       "cedTerms": [
         "vygotsky"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 1199
     },
     {
       "concept": "Social learning",
-      "definition": "Social learning theorists stress that stereotypes and prejudice are often learned through modeling.",
+      "definition": "Learning by observing or interacting with other people. In child development, others can model strategies and provide guidance.",
       "example": "In a child solving a task, look for often learned through modeling.",
       "page": 243,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.4.A.2",
       "cedTerms": [
         "learning",
@@ -6109,25 +6306,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Scaffolding",
-      "definition": "According to Vygotsky, children are social learners who learn through interacting with and scaffolding by other people within sociocultural contexts.",
+      "definition": "Temporary, adjustable support from a teacher or other skilled partner that helps a learner complete a task. The support is gradually withdrawn as skill increases.",
       "example": "In a child solving a task, look for social learners who learn through interacting with and scaffolding by other people within sociocultural contexts.",
       "page": 185,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.2",
       "cedTerms": [
         "scaffolding"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 1235
     },
     {
       "concept": "Sociocultural contexts",
-      "definition": "According to Vygotsky, children are social learners who learn through interacting with and scaffolding by other people within sociocultural contexts.",
+      "definition": "The social relationships, language, tools, and cultural practices that shape how children learn and think.",
       "example": "In a child solving a task, look for social learners who learn through interacting with and scaffolding by other people within sociocultural contexts.",
       "page": 185,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.4.A.2",
       "cedTerms": [
         "sociocultural contexts",
@@ -6139,11 +6337,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Zone of proximal development",
-      "definition": "Psychologist Lev Vygotsky’s concept of zone of proximal development is one answer to this question of continuity versus discontinuity: a child’s zone of proximal development is the range of tasks the child can perform independently and those tasks the child needs assistance with.",
+      "definition": "The range of tasks a learner cannot yet complete alone but can perform with guidance from a more capable partner.",
       "example": "In a child solving a task, look for one answer to this question of continuity versus discontinuity: a child’s zone of proximal development is the range of tasks the child can…",
       "page": 185,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.2",
       "cedTerms": [
         "zone of proximal development",
@@ -6151,15 +6349,16 @@ window.cedConcepts = {
         "zone"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 1199
     },
     {
       "concept": "Crystallized intelligence",
-      "definition": "Fluid intelligence refers to our ability to solve abstract problems and pick up new information and skills, while crystallized intelligence involves using knowledge accumulated over time.",
+      "definition": "Accumulated knowledge and learned skills, such as vocabulary, that can be applied to familiar problems.",
       "example": "In a child solving a task, look for our ability to solve abstract problems and pick up new information and skills,…",
       "page": 158,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.4.A.3",
       "cedTerms": [
         "crystallized intelligence",
@@ -6171,11 +6370,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Fluid intelligence",
-      "definition": "Fluid intelligence refers to our ability to solve abstract problems and pick up new information and skills, while crystallized intelligence involves using knowledge accumulated over time.",
+      "definition": "The ability to reason quickly and solve novel problems without relying mainly on previously learned knowledge.",
       "example": "In a child solving a task, look for our ability to solve abstract problems and pick up new information and skills,…",
       "page": 158,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.4.A.3",
       "cedTerms": [
         "fluid intelligence",
@@ -6187,33 +6386,35 @@ window.cedConcepts = {
     },
     {
       "concept": "Dementia",
-      "definition": "Alzheimer’s is a form of dementia, a deterioration of cognitive abilities, often seen most dramatically in memory.",
+      "definition": "A decline in cognitive functioning severe enough to interfere with everyday life. Alzheimer’s disease is one cause.",
       "example": "In a child solving a task, look for a form of dementia, a deterioration of cognitive abilities, often seen most dramatically in memory.",
       "page": 304,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.4.A.3",
       "cedTerms": [
         "dementia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 85
+      "cedPage": 85,
+      "myersPage": 1199
     }
   ],
   "3.5": [
     {
       "concept": "Language",
-      "definition": "Language Acquisition Many psychologists are particularly interested in how we learn language.",
+      "definition": "A system of spoken, written, or signed symbols and rules for using them to communicate meaning.",
       "example": "In a child learning language, look for particularly interested in how we learn language.",
       "page": 193,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.5.A.1",
       "cedTerms": [
         "language"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 87
+      "cedPage": 87,
+      "myersPage": 2840
     },
     {
       "concept": "Phonemes",
@@ -6273,25 +6474,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Syntax",
-      "definition": "Each language has its own syntax, such as where the verb is usually placed in the sentence.",
+      "definition": "A language’s rules for arranging words and phrases into understandable sentences.",
       "example": "In a child learning language, look for usually placed in the sentence.",
       "page": 193,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.5.A.1",
       "cedTerms": [
         "syntax"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 87
+      "cedPage": 87,
+      "myersPage": 1242
     },
     {
       "concept": "Generativity",
-      "definition": "Generativity versus Erikson felt that by the time we reach this stage, we are starting to Stagnation look critically at our life path.",
+      "definition": "In language, the capacity to use a limited set of words and rules to produce and understand a very large number of novel expressions.",
       "example": "In a child learning language, look for starting to Stagnation look critically at our life path.",
       "page": 187,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.5.A.1",
       "cedTerms": [
         "generative"
@@ -6301,11 +6503,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Nonverbal gestures",
-      "definition": "In language development across all cultures, people use nonverbal manual gestures (e.g., pointing) to communicate and develop formal language through specific stages (cooing, babbling, one-word stage, and telegraphic speech).",
+      "definition": "Communicative movements, such as pointing, that can convey intention or direct another person’s attention before or alongside spoken words.",
       "example": "In a child learning language, identify Nonverbal gestures: In language development across all cultures, people use nonverbal manual gestures (e.g.,…",
       "page": 192,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.5.B.1",
       "cedTerms": [
         "nonverbal",
@@ -6330,17 +6532,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Babbling",
-      "definition": "In language development across all cultures, people use nonverbal manual gestures (e.g., pointing) to communicate and develop formal language through specific stages (cooing, babbling, one-word stage, and telegraphic speech).",
+      "definition": "An early stage when infants produce a variety of speech-like sounds before they consistently use meaningful words.",
       "example": "In a child learning language, identify Babbling: In language development across all cultures, people use nonverbal manual gestures (e.g.,…",
       "page": 193,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.5.B.1",
       "cedTerms": [
         "babbling"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 87
+      "cedPage": 87,
+      "myersPage": 1242
     },
     {
       "concept": "One-word stage",
@@ -6377,11 +6580,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Overgeneralization",
-      "definition": "This misapplication of grammar rules is called overgeneralization or overregularization.",
+      "definition": "Applying a learned language rule to an exception, such as saying “goed” after learning to add -ed to form past tense.",
       "example": "In a child learning language, look for called overgeneralization or overregularization.",
       "page": 194,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.5.B.1",
       "cedTerms": [
         "overgeneralization"
@@ -6393,11 +6596,11 @@ window.cedConcepts = {
   "3.6": [
     {
       "concept": "Ecological systems theory",
-      "definition": "The ecological systems theory describes five interrelated systems that influence development: Microsystem: direct interactions between the child and their immediate surroundings, including their caregivers.",
+      "definition": "Bronfenbrenner’s account of development as shaped by nested settings, from immediate relationships and connections among settings to wider social institutions, culture, and change over time.",
       "example": "In development within family and culture, look for five interrelated systems that influence development: Microsystem: direct interactions between the child and their immediate…",
       "page": 197,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.1",
       "cedTerms": [
         "ecological systems theory",
@@ -6405,7 +6608,8 @@ window.cedConcepts = {
         "systems"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 2824
     },
     {
       "concept": "Microsystem",
@@ -6479,11 +6683,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Parenting styles",
-      "definition": "Researchers agree that parenting style is certainly not the whole or final answer to why we develop the way we do (and the research is correlational, not causational).",
+      "definition": "Patterns of caregiving described by how much warmth and responsiveness caregivers show and how much control or structure they provide.",
       "example": "In development within family and culture, look for certainly not the whole or final answer to why we develop the way we do (and the research is correlational, not causational).",
       "page": 199,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.2",
       "cedTerms": [
         "parenting styles",
@@ -6491,15 +6695,16 @@ window.cedConcepts = {
         "styles"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Authoritarian parenting",
-      "definition": "Research has identified different parenting styles of caregivers, including authoritarian, authoritative, and permissive.",
+      "definition": "High demands and strict rules combined with relatively low responsiveness to the child’s perspective.",
       "example": "In development within family and culture, identify Authoritarian parenting: Research has identified different parenting styles of caregivers, including authoritarian,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.2",
       "cedTerms": [
         "authoritarian",
@@ -6510,11 +6715,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Authoritative parenting",
-      "definition": "Research has identified different parenting styles of caregivers, including authoritarian, authoritative, and permissive.",
+      "definition": "Clear expectations and consistent boundaries combined with warmth, responsiveness, and age-appropriate discussion.",
       "example": "In development within family and culture, identify Authoritative parenting: Research has identified different parenting styles of caregivers, including authoritarian,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.2",
       "cedTerms": [
         "authoritative",
@@ -6525,11 +6730,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Permissive parenting",
-      "definition": "Research has identified different parenting styles of caregivers, including authoritarian, authoritative, and permissive.",
+      "definition": "High responsiveness and warmth combined with relatively few rules or demands.",
       "example": "In development within family and culture, identify Permissive parenting: Research has identified different parenting styles of caregivers, including authoritarian, authoritative,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.2",
       "cedTerms": [
         "permissive",
@@ -6540,11 +6745,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Attachment styles",
-      "definition": "Research has identified different attachment styles demonstrated by infants and children, which vary by culture.",
+      "definition": "Patterns in how children seek comfort from caregivers and respond to separation and reunion. They can differ across relationships and contexts.",
       "example": "In development within family and culture, identify Attachment styles: Research has identified different attachment styles demonstrated by infants and children,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.3",
       "cedTerms": [
         "attachment styles",
@@ -6552,82 +6757,88 @@ window.cedConcepts = {
         "styles"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Secure attachment",
-      "definition": "Two significant areas of study in this field are contact comfort and secure attachment.",
+      "definition": "A pattern in which an infant uses a caregiver as a base for exploration and is comforted by the caregiver’s return after separation.",
       "example": "In development within family and culture, look for contact comfort and secure attachment.",
       "page": 195,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.3",
       "cedTerms": [
         "attachment",
         "secure"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 2862
     },
     {
       "concept": "Insecure attachment",
-      "definition": "The types of attachment infants and children display include secure and insecure (avoidant, anxious, and disorganized).",
+      "definition": "Patterns in which an infant has difficulty using the caregiver as a reliable source of security. Responses may be avoidant, resistant or anxious, or disorganized.",
       "example": "In development within family and culture, identify Insecure attachment: The types of attachment infants and children display include secure and insecure (avoidant, anxious,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.3",
       "cedTerms": [
         "attachment",
         "insecure"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 2838
     },
     {
       "concept": "Avoidant attachment",
-      "definition": "The types of attachment infants and children display include secure and insecure (avoidant, anxious, and disorganized).",
+      "definition": "An insecure attachment pattern in which an infant shows relatively little outward distress at separation and tends to avoid or ignore the caregiver at reunion.",
       "example": "In development within family and culture, identify Avoidant attachment: The types of attachment infants and children display include secure and insecure (avoidant, anxious,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.3",
       "cedTerms": [
         "attachment",
         "avoidant"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Anxious attachment",
-      "definition": "The types of attachment infants and children display include secure and insecure (avoidant, anxious, and disorganized).",
+      "definition": "An insecure, resistant or ambivalent pattern in which an infant becomes highly distressed at separation and seeks contact at reunion while resisting comfort.",
       "example": "In development within family and culture, identify Anxious attachment: The types of attachment infants and children display include secure and insecure (avoidant, anxious,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.3",
       "cedTerms": [
         "attachment",
         "anxious"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Disorganized attachment",
-      "definition": "The types of attachment infants and children display include secure and insecure (avoidant, anxious, and disorganized).",
+      "definition": "An insecure pattern marked by contradictory, confused, or disoriented responses to a caregiver during reunion.",
       "example": "In development within family and culture, identify Disorganized attachment: The types of attachment infants and children display include secure and insecure (avoidant, anxious,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.3",
       "cedTerms": [
         "disorganized",
         "attachment"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Temperament",
@@ -6661,25 +6872,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Contact comfort",
-      "definition": "Two significant areas of study in this field are contact comfort and secure attachment.",
+      "definition": "Security and comfort supplied by soft physical contact. Harlow’s infant monkeys often preferred a cloth surrogate even when another surrogate provided milk.",
       "example": "In development within family and culture, look for contact comfort and secure attachment.",
       "page": 195,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.1",
       "cedTerms": [
         "contact"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Peer relationships",
-      "definition": "However, it is a key influence along with genetic makeup, peer relationships, and other environmental influences on thought and behavior.",
+      "definition": "Interactions with people of a similar age or status that provide companionship, social practice, and opportunities for cooperation and conflict.",
       "example": "In development within family and culture, look for a key influence along with genetic makeup, peer relationships, and other environmental influences on thought and behavior.",
       "page": 199,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.4",
       "cedTerms": [
         "peer relationships",
@@ -6687,15 +6899,16 @@ window.cedConcepts = {
         "peer"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1316
     },
     {
       "concept": "Parallel play",
-      "definition": "Children engage with peers via play (parallel and pretend).",
+      "definition": "When children play near one another with similar materials while largely pursuing their own activities.",
       "example": "In development within family and culture, identify Parallel play: Children engage with peers via play (parallel and pretend).",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.4.i",
       "cedTerms": [
         "parallel",
@@ -6706,11 +6919,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Pretend play",
-      "definition": "Children engage with peers via play (parallel and pretend).",
+      "definition": "Using objects, actions, or roles to represent an imagined situation, such as using a box as a spaceship.",
       "example": "In development within family and culture, identify Pretend play: Children engage with peers via play (parallel and pretend).",
       "page": 189,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.4.i",
       "cedTerms": [
         "pretend",
@@ -6721,11 +6934,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Adolescent egocentrism",
-      "definition": "As adolescents interact with peers, they demonstrate a type of egocentrism that is often demonstrated via the imaginary audience and the personal fable.",
+      "definition": "A tendency to focus heavily on one’s own perspective and overestimate how much others notice or think about oneself.",
       "example": "In development within family and culture, look for often demonstrated via the imaginary audience and the personal fable.",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.4.ii",
       "cedTerms": [
         "egocentrism",
@@ -6736,11 +6949,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Imaginary audience",
-      "definition": "Other researchers connect this idea with the tendency of adolescents to think about how they are viewed by an imaginary audience and overestimate how much other people are thinking about or focusing on them.",
+      "definition": "The belief that other people are paying more attention to one’s appearance or behavior than they generally are.",
       "example": "In development within family and culture, look for viewed by an imaginary audience and overestimate how much other people are thinking about or focusing on them.",
       "page": 187,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.4.ii",
       "cedTerms": [
         "imaginary audience",
@@ -6752,11 +6965,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Personal fable",
-      "definition": "This new ability to think abstractly can lead some adolescents into a different kind of egocentric thinking: they can develop a personal fable, which is a belief that they are unique or different from everyone else, or they can develop an attitude of superiority or invulnerability.",
+      "definition": "The belief that one’s experiences are uniquely special or incomprehensible to others, sometimes accompanied by a sense of invulnerability.",
       "example": "In development within family and culture, identify Personal fable: This new ability to think abstractly can lead some adolescents into a different kind of egocentric thinking:…",
       "page": 191,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.4.ii",
       "cedTerms": [
         "personal fable",
@@ -6784,11 +6997,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Emerging adulthood",
-      "definition": "Some cultures allow for a time of emerging adulthood as a transition from adolescence to adulthood.",
+      "definition": "A transitional period between adolescence and established adult roles, often from the late teens through the twenties in societies where those roles are delayed.",
       "example": "In development within family and culture, identify Emerging adulthood: Some cultures allow for a time of emerging adulthood as a transition from adolescence to adulthood.",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.5.i",
       "cedTerms": [
         "emerging adulthood",
@@ -6796,45 +7009,48 @@ window.cedConcepts = {
         "emerging"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 2825
     },
     {
       "concept": "Adult attachment",
-      "definition": "Childhood attachment styles can affect how adults form attachments to other adults.",
+      "definition": "Patterns of security, anxiety, or avoidance in close adult relationships. Early experiences can influence these patterns, which can change.",
       "example": "In development within family and culture, identify Adult attachment: Childhood attachment styles can affect how adults form attachments to other adults.",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.5.ii",
       "cedTerms": [
         "attachment",
         "adults"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1279
     },
     {
       "concept": "Psychosocial development",
-      "definition": "The stage theory of psychosocial development, which was a reconceptualization of the psychosexual theory, proposes that people must resolve psychosocial conflicts at each stage of the lifespan.",
+      "definition": "Erikson’s view that social relationships and personal development present a series of challenges across the lifespan.",
       "example": "In development within family and culture, identify Psychosocial development: The stage theory of psychosocial development,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "psychosocial development",
         "psychosocial"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1316
     },
     {
       "concept": "Psychosocial conflicts",
-      "definition": "The stage theory of psychosocial development, which was a reconceptualization of the psychosexual theory, proposes that people must resolve psychosocial conflicts at each stage of the lifespan.",
+      "definition": "Developmental tensions in Erikson’s theory, each involving a social and psychological challenge such as forming a sense of identity.",
       "example": "In development within family and culture, identify Psychosocial conflicts: The stage theory of psychosocial development,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "psychosocial conflicts",
@@ -6846,11 +7062,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Trust versus mistrust",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, infants develop basic trust when their needs are met dependably.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "mistrust",
@@ -6861,11 +7077,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Autonomy versus shame and doubt",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, toddlers work toward independence and self-control as they learn to do things for themselves.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "autonomy",
@@ -6877,11 +7093,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Initiative versus guilt",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, preschoolers learn to start activities and pursue goals while responding to limits.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "initiative",
@@ -6892,11 +7108,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Industry versus inferiority",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, school-age children develop competence through learning skills and completing valued tasks.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 224,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "inferiority",
@@ -6907,11 +7123,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Identity versus role confusion",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, adolescents explore roles, values, and goals to develop a coherent sense of self.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 224,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "confusion",
@@ -6923,11 +7139,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Intimacy versus isolation",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, young adults work toward close, mutually committed relationships.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "isolation",
@@ -6938,11 +7154,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Generativity versus stagnation",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, middle adults seek to contribute to others and to future generations through caregiving, work, or community life.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "generativity",
@@ -6953,11 +7169,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Integrity versus despair",
-      "definition": "The stages are as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and role confusion § Intimacy and isolation § Generativity and stagnation § Integrity and despair",
+      "definition": "In Erikson’s theory, older adults look back and work toward accepting the life they have lived.",
       "example": "In development within family and culture, look for as follows: § Trust and mistrust § Autonomy and shame and doubt § Initiative and guilt § Industry and inferiority § Identity and…",
       "page": 224,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.6",
       "cedTerms": [
         "integrity",
@@ -6987,26 +7203,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Identity achievement",
-      "definition": "Adolescents develop a sense of identity for who they will be as an adult through the processes of achievement, diffusion, foreclosure, and moratorium.",
+      "definition": "Committing to important values, goals, or roles after exploring meaningful alternatives.",
       "example": "In development within family and culture, identify Identity achievement: Adolescents develop a sense of identity for who they will be as an adult through the processes of…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.8",
       "cedTerms": [
         "achievement",
         "identity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1316
     },
     {
       "concept": "Identity diffusion",
-      "definition": "Adolescents develop a sense of identity for who they will be as an adult through the processes of achievement, diffusion, foreclosure, and moratorium.",
+      "definition": "Having neither made strong commitments nor actively explored alternatives.",
       "example": "In development within family and culture, identify Identity diffusion: Adolescents develop a sense of identity for who they will be as an adult through the processes of…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.8",
       "cedTerms": [
         "diffusion",
@@ -7017,11 +7234,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Identity foreclosure",
-      "definition": "Adolescents develop a sense of identity for who they will be as an adult through the processes of achievement, diffusion, foreclosure, and moratorium.",
+      "definition": "Committing to values or roles without first exploring meaningful alternatives.",
       "example": "In development within family and culture, identify Identity foreclosure: Adolescents develop a sense of identity for who they will be as an adult through the processes of…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.8",
       "cedTerms": [
         "foreclosure",
@@ -7032,11 +7249,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Identity moratorium",
-      "definition": "Adolescents develop a sense of identity for who they will be as an adult through the processes of achievement, diffusion, foreclosure, and moratorium.",
+      "definition": "Actively exploring alternatives while commitments remain unsettled.",
       "example": "In development within family and culture, identify Identity moratorium: Adolescents develop a sense of identity for who they will be as an adult through the processes of…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.6.A.8",
       "cedTerms": [
         "moratorium",
@@ -7047,11 +7264,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Possible selves",
-      "definition": "Identity development also includes processes for developing identities such as racial/ethnic identity, gender identity, sexual orientation, religious identity, occupational identity, and familial identity, often through considering possible selves.",
+      "definition": "Images of who a person might become, including hoped-for and feared futures that can guide choices.",
       "example": "In development within family and culture, look for processes for developing identities such as racial/ethnic identity, gender identity, sexual orientation, religious identity,…",
       "page": 195,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.6.A.8",
       "cedTerms": [
         "possible selves",
@@ -7059,17 +7276,18 @@ window.cedConcepts = {
         "selves"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 88
+      "cedPage": 88,
+      "myersPage": 1316
     }
   ],
   "3.7": [
     {
       "concept": "Behavioral perspective",
-      "definition": "The behavioral perspective evolved from theories about learning via conditioning.",
+      "definition": "An approach that uses observable behavior and learning principles, such as conditioning, to explain how behavior changes.",
       "example": "In a tone paired with food, identify Behavioral perspective: The behavioral perspective evolved from theories about learning via conditioning.",
       "page": 33,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.7.A.1",
       "cedTerms": [
         "behavioral perspective",
@@ -7081,25 +7299,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Conditioning",
-      "definition": "During conditioning (B), the bell is paired repeatedly with food, and the dog salivates to this combination.",
+      "definition": "Learning associations, either between stimuli in classical conditioning or between a behavior and its consequences in operant conditioning.",
       "example": "In a tone paired with food, look for paired repeatedly with food, and the dog salivates to this combination.",
       "page": 203,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.7.A.1",
       "cedTerms": [
         "conditioning"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 91
+      "cedPage": 91,
+      "myersPage": 1357
     },
     {
       "concept": "Classical conditioning",
-      "definition": "Biology and Classical Conditioning As is evident from its description, classical conditioning can be used only when one wants to pair an involuntary, natural response with something else.",
+      "definition": "Learning an association between stimuli so a previously neutral cue comes to elicit a learned response.",
       "example": "After a tone is repeatedly paired with food, a dog salivates to the tone alone.",
       "page": 206,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.7.A.2",
       "cedTerms": [
         "classical conditioning",
@@ -7107,7 +7326,8 @@ window.cedConcepts = {
         "classical"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 91
+      "cedPage": 91,
+      "myersPage": 2816
     },
     {
       "concept": "Associative learning",
@@ -7213,17 +7433,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Extinction",
-      "definition": "Extinction is achieved by repeatedly presenting the CS without the US, thus breaking the association between the two.",
+      "definition": "In classical conditioning, the learned response weakens when the conditioned stimulus is repeatedly presented without the unconditioned stimulus.",
       "example": "In a tone paired with food, look for achieved by repeatedly presenting the CS without the US, thus breaking the association between the two.",
       "page": 204,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.7.A.2.iii",
       "cedTerms": [
         "extinction"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 91
+      "cedPage": 91,
+      "myersPage": 2828
     },
     {
       "concept": "Spontaneous recovery",
@@ -7242,11 +7463,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Stimulus discrimination",
-      "definition": "Stimulus discrimination and generalization have been demonstrated in studies of classical conditioning.",
+      "definition": "Learning to respond to one cue and withhold the response to a similar cue that does not predict the same outcome.",
       "example": "In a tone paired with food, identify Stimulus discrimination: Stimulus discrimination and generalization have been demonstrated in studies of classical conditioning.",
       "page": 200,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.7.A.2.iv",
       "cedTerms": [
         "stimulus discrimination",
@@ -7290,11 +7511,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Emotional conditioning",
-      "definition": "Research has demonstrated that emotional responses can be classically conditioned.",
+      "definition": "Learning an emotional response when a previously neutral cue becomes associated with an experience that elicits that emotion.",
       "example": "In a tone paired with food, identify Emotional conditioning: Research has demonstrated that emotional responses can be classically conditioned.",
       "page": 200,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.7.A.3",
       "cedTerms": [
         "conditioned",
@@ -7334,11 +7555,11 @@ window.cedConcepts = {
     },
     {
       "concept": "One-trial conditioning",
-      "definition": "Research on taste aversions, which are acquired through classical conditioning, demonstrates one-trial conditioning and biological preparedness.",
+      "definition": "Acquiring a conditioned response after one pairing, as sometimes happens with a taste followed by nausea.",
       "example": "In a tone paired with food, look for acquired through classical conditioning, demonstrates one-trial conditioning and biological preparedness.",
       "page": 207,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.7.A.4",
       "cedTerms": [
         "one trial conditioning",
@@ -7347,15 +7568,16 @@ window.cedConcepts = {
         "one"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 91
+      "cedPage": 91,
+      "myersPage": 1392
     },
     {
       "concept": "One-trial learning",
-      "definition": "This kind of classical conditioning occurs so quickly and so powerfully that it is sometimes called one-trial learning.",
+      "definition": "A lasting change in behavior or expectation after a single experience. Conditioned taste aversion is a common example.",
       "example": "In a tone paired with food, look for so quickly and so powerfully that it is sometimes called one-trial learning.",
       "page": 207,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "3.7.A.4",
       "cedTerms": [
         "one trial learning",
@@ -7368,11 +7590,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Biological preparedness",
-      "definition": "occur because of biological preparedness: we are biologically predisposed to associate nausea with something we ate or drank.",
+      "definition": "An inherited predisposition that makes certain associations easier to learn than others, such as associating an unfamiliar taste with later illness.",
       "example": "In a tone paired with food, look for biologically predisposed to associate nausea with something we ate or drank.",
       "page": 208,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.7.A.4",
       "cedTerms": [
         "biological preparedness",
@@ -7380,7 +7602,8 @@ window.cedConcepts = {
         "biological"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 91
+      "cedPage": 91,
+      "myersPage": 1392
     },
     {
       "concept": "Habituation",
@@ -7459,101 +7682,107 @@ window.cedConcepts = {
     },
     {
       "concept": "Positive reinforcement",
-      "definition": "Positive reinforcement refers to the addition of something pleasant.",
+      "definition": "Adding a consequence after a behavior that increases the future frequency of the behavior.",
       "example": "In consequences changing behavior, look for the addition of something pleasant.",
       "page": 209,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "reinforcement",
         "positive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2853
     },
     {
       "concept": "Negative reinforcement",
-      "definition": "Negative reinforcement refers to the removal of something unpleasant.",
+      "definition": "Removing or avoiding an aversive stimulus after a behavior, which increases the future frequency of the behavior.",
       "example": "In consequences changing behavior, look for the removal of something unpleasant.",
       "page": 209,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "reinforcement",
         "negative"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2846
     },
     {
       "concept": "Positive punishment",
-      "definition": "The two types of punishment are known as positive punishment (usually referred to simply as punishment), which is the addition of something unpleasant, and omission training or negative punishment, which is the removal of something pleasant.",
+      "definition": "Adding a consequence after a behavior that reduces the future frequency of that behavior.",
       "example": "In consequences changing behavior, look for known as positive punishment (usually referred to simply as punishment), which is the addition of something unpleasant,…",
       "page": 209,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "punishment",
         "positive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 1408
     },
     {
       "concept": "Negative punishment",
-      "definition": "The two types of punishment are known as positive punishment (usually referred to simply as punishment), which is the addition of something unpleasant, and omission training or negative punishment, which is the removal of something pleasant.",
+      "definition": "Removing a stimulus or privilege after a behavior in a way that reduces the future frequency of that behavior.",
       "example": "In consequences changing behavior, look for known as positive punishment (usually referred to simply as punishment), which is the addition of something unpleasant,…",
       "page": 209,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "punishment",
         "negative"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 1408
     },
     {
       "concept": "Primary reinforcers",
-      "definition": "Primary reinforcers are, in and of themselves, rewarding.",
+      "definition": "Consequences that have reinforcing value without prior learning because they satisfy a biological need.",
       "example": "In consequences changing behavior, identify Primary reinforcers: Primary reinforcers are, in and of themselves, rewarding.",
       "page": 212,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "reinforcers",
         "primary"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2854
     },
     {
       "concept": "Secondary reinforcers",
-      "definition": "Secondary reinforcers are things we have learned to value such as praise or the chance to play a video game.",
+      "definition": "Consequences that acquire reinforcing value through association with other reinforcers. Money is a common example.",
       "example": "In consequences changing behavior, look for things we have learned to value such as praise or the chance to play a video game.",
       "page": 212,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "reinforcers",
         "secondary"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 1408
     },
     {
       "concept": "Reinforcement discrimination",
-      "definition": "Reinforcement discrimination and generalization have been demonstrated in studies of operant conditioning.",
+      "definition": "Learning to respond in the presence of a cue that predicts reinforcement while responding less to cues that do not.",
       "example": "In consequences changing behavior, identify Reinforcement discrimination: Reinforcement discrimination and generalization have been demonstrated in studies of operant conditioning.",
       "page": 200,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "reinforcement discrimination",
@@ -7565,11 +7794,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Reinforcement generalization",
-      "definition": "Reinforcement discrimination and generalization have been demonstrated in studies of operant conditioning.",
+      "definition": "Performing a reinforced behavior in the presence of new cues similar to the original cue.",
       "example": "In consequences changing behavior, identify Reinforcement generalization: Reinforcement discrimination and generalization have been demonstrated in studies of operant conditioning.",
       "page": 227,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "3.8.A.2",
       "cedTerms": [
         "generalization",
@@ -7594,11 +7823,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Successive approximations",
-      "definition": "Reinforcement can be used to shape behavior (“shaping”) gradually through rewarding successive approximations of the desired behavior.",
+      "definition": "The increasingly close versions of a target behavior that are reinforced when shaping a new behavior.",
       "example": "In consequences changing behavior, identify Successive approximations: Reinforcement can be used to shape behavior (“shaping”) gradually through rewarding successive…",
       "page": 200,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.3",
       "cedTerms": [
         "successive approximations",
@@ -7606,7 +7835,8 @@ window.cedConcepts = {
         "successive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 1408
     },
     {
       "concept": "Instinctive drift",
@@ -7690,11 +7920,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Partial reinforcement",
-      "definition": "However, once the skill has been learned, partial reinforcement schedules—which all the other choices are examples of—will make the behaviors more resistant to extinction.",
+      "definition": "Reinforcing a response only some of the times it occurs. After learning, such responses often persist longer during extinction than continuously reinforced responses.",
       "example": "In consequences changing behavior, look for examples of—will make the behaviors more resistant to extinction.",
       "page": 225,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.5.ii",
       "cedTerms": [
         "partial reinforcement",
@@ -7702,15 +7932,16 @@ window.cedConcepts = {
         "partial"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 1408
     },
     {
       "concept": "Fixed-interval schedule",
-      "definition": "Each type of reinforcement behavior can be graphed, resulting in a distinctive pattern on the graph (e.g., fixed-interval schedule produces a scalloped graph).",
+      "definition": "Reinforcing the first target response after a set amount of time has passed.",
       "example": "In consequences changing behavior, identify Fixed-interval schedule: Each type of reinforcement behavior can be graphed, resulting in a distinctive pattern on the graph (e.g.,…",
       "page": 226,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.5",
       "cedTerms": [
         "fixed interval schedule",
@@ -7719,15 +7950,16 @@ window.cedConcepts = {
         "fixed"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2829
     },
     {
       "concept": "Variable-interval schedule",
-      "definition": "(D) Tina’s slug hunting is rewarded on a variable-interval schedule.",
+      "definition": "Reinforcing the first target response after a time interval that varies unpredictably.",
       "example": "In consequences changing behavior, look for rewarded on a variable-interval schedule.",
       "page": 226,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.5.ii",
       "cedTerms": [
         "variable",
@@ -7735,15 +7967,16 @@ window.cedConcepts = {
         "schedule"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2874
     },
     {
       "concept": "Fixed-ratio schedule",
-      "definition": "The partial reinforcement schedules focus on whether reinforcement is delivered on a time-based schedule (fixed- or variable-interval) or for the number of behaviors performed (fixed- or variable-ratio).",
+      "definition": "Reinforcing a response after a set number of target responses.",
       "example": "In consequences changing behavior, look for delivered on a time-based schedule (fixed- or variable-interval) or for the number of behaviors performed (fixed- or variable-ratio).",
       "page": 226,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.5.ii",
       "cedTerms": [
         "schedule",
@@ -7751,15 +7984,16 @@ window.cedConcepts = {
         "ratio"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2829
     },
     {
       "concept": "Variable-ratio schedule",
-      "definition": "The partial reinforcement schedules focus on whether reinforcement is delivered on a time-based schedule (fixed- or variable-interval) or for the number of behaviors performed (fixed- or variable-ratio).",
+      "definition": "Reinforcing a response after a varying, unpredictable number of target responses.",
       "example": "In consequences changing behavior, look for delivered on a time-based schedule (fixed- or variable-interval) or for the number of behaviors performed (fixed- or variable-ratio).",
       "page": 215,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "3.8.A.5.ii",
       "cedTerms": [
         "variable",
@@ -7767,7 +8001,8 @@ window.cedConcepts = {
         "ratio"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 93
+      "cedPage": 93,
+      "myersPage": 2874
     }
   ],
   "3.9": [
@@ -7834,11 +8069,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Insight learning",
-      "definition": "Insight Learning Wolfgang Köhler is well-known for his studies of insight learning in chimpanzees (see Table 12.8).",
+      "definition": "A sudden grasp of how the parts of a problem fit together, enabling a solution without working through every possible action.",
       "example": "In learning by watching a model, look for well-known for his studies of insight learning in chimpanzees (see Table 12.8).",
       "page": 219,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.9.B.1",
       "cedTerms": [
         "insight learning",
@@ -7846,15 +8081,16 @@ window.cedConcepts = {
         "insight"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 95
+      "cedPage": 95,
+      "myersPage": 2838
     },
     {
       "concept": "Latent learning",
-      "definition": "Latent means hidden, and latent learning is learning that becomes obvious only once a reinforcement is given for demonstrating it.",
+      "definition": "Learning that takes place without being immediately shown in behavior. It can become evident when there is a reason to use what was learned.",
       "example": "In learning by watching a model, look for hidden, and latent learning is learning that becomes obvious only once a reinforcement is given for demonstrating it.",
       "page": 218,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "3.9.B.2",
       "cedTerms": [
         "latent learning",
@@ -7862,7 +8098,8 @@ window.cedConcepts = {
         "latent"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 95
+      "cedPage": 95,
+      "myersPage": 2840
     },
     {
       "concept": "Cognitive maps",
@@ -7884,26 +8121,27 @@ window.cedConcepts = {
   "4.1": [
     {
       "concept": "Attributions",
-      "definition": "Attribution Theory Attribution theory is an area of study within the field of social cognition.",
+      "definition": "Explanations people make for behavior or outcomes, often emphasizing characteristics of the person or features of the situation.",
       "example": "In explaining a classmate's behavior, look for an area of study within the field of social cognition.",
       "page": 232,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.1.A.3",
       "cedTerms": [
         "attributions",
         "attribution"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 103
+      "cedPage": 103,
+      "myersPage": 1521
     },
     {
       "concept": "Dispositional attributions",
-      "definition": "Dispositional attributions relate to internal qualities of others (such as intelligence or personality) while situational attributions relate to external circumstances that are experienced.",
+      "definition": "Explanations that assign behavior to internal factors such as personality, ability, or intentions.",
       "example": "In explaining a classmate's behavior, identify Dispositional attributions: Dispositional attributions relate to internal qualities of others (such as intelligence or personality)…",
       "page": 232,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.1.A.1",
       "cedTerms": [
         "dispositional attributions",
@@ -7915,11 +8153,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Situational attributions",
-      "definition": "Dispositional attributions relate to internal qualities of others (such as intelligence or personality) while situational attributions relate to external circumstances that are experienced.",
+      "definition": "Explanations that assign behavior to external factors such as social pressure, context, or chance.",
       "example": "In explaining a classmate's behavior, identify Situational attributions: Dispositional attributions relate to internal qualities of others (such as intelligence or personality)…",
       "page": 235,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.1.A.1",
       "cedTerms": [
         "situational attributions",
@@ -7927,7 +8165,8 @@ window.cedConcepts = {
         "situational"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 103
+      "cedPage": 103,
+      "myersPage": 1521
     },
     {
       "concept": "Explanatory style",
@@ -7947,11 +8186,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Optimistic explanatory style",
-      "definition": "If you have an optimistic explanatory style, you will attribute that to something internal, like you are a good student.",
+      "definition": "A tendency to explain setbacks as relatively temporary, specific, or externally influenced, leaving room for improvement.",
       "example": "In explaining a classmate's behavior, look for a good student.",
       "page": 263,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.1.A.2",
       "cedTerms": [
         "explanatory",
@@ -7963,11 +8202,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Pessimistic explanatory style",
-      "definition": "Explanatory style can be optimistic or pessimistic.",
+      "definition": "A tendency to explain setbacks as relatively lasting, wide-ranging, and due to personal shortcomings.",
       "example": "In explaining a classmate's behavior, identify Pessimistic explanatory style: Explanatory style can be optimistic or pessimistic.",
       "page": 263,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.1.A.2",
       "cedTerms": [
         "pessimistic",
@@ -8046,11 +8285,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Self-fulfilling prophecy",
-      "definition": "Such a phenomenon is called a self-fulfilling prophecy.",
+      "definition": "An expectation shapes behavior toward a person or situation in ways that make the expected outcome more likely.",
       "example": "In explaining a classmate's behavior, look for called a self-fulfilling prophecy.",
       "page": 233,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.1.C.2",
       "cedTerms": [
         "self fulfilling prophecy",
@@ -8059,15 +8298,16 @@ window.cedConcepts = {
         "self"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 103
+      "cedPage": 103,
+      "myersPage": 2863
     },
     {
       "concept": "Social comparison",
-      "definition": "Upward social comparison is when we compare ourselves to people doing better than we are, while downward social comparison is when we compare ourselves to people doing worse than we are.",
+      "definition": "Evaluating one’s abilities, opinions, or circumstances in relation to those of others.",
       "example": "In explaining a classmate's behavior, look for when we compare ourselves to people doing better than we are, while downward social comparison is when we compare ourselves to…",
       "page": 247,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.1.C.3",
       "cedTerms": [
         "social comparison",
@@ -8075,15 +8315,16 @@ window.cedConcepts = {
         "social"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 103
+      "cedPage": 103,
+      "myersPage": 1521
     },
     {
       "concept": "Upward social comparison",
-      "definition": "Upward social comparison is when we compare ourselves to people doing better than we are, while downward social comparison is when we compare ourselves to people doing worse than we are.",
+      "definition": "Comparing oneself with someone who is doing better on a relevant dimension. It can inspire improvement or make one feel inadequate.",
       "example": "In explaining a classmate's behavior, look for when we compare ourselves to people doing better than we are, while downward social comparison is when we compare ourselves to…",
       "page": 247,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.1.C.3",
       "cedTerms": [
         "comparison",
@@ -8095,11 +8336,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Downward social comparison",
-      "definition": "Upward social comparison is when we compare ourselves to people doing better than we are, while downward social comparison is when we compare ourselves to people doing worse than we are.",
+      "definition": "Comparing oneself with someone who is doing worse on a relevant dimension. It can improve one’s evaluation of one’s own situation.",
       "example": "In explaining a classmate's behavior, look for when we compare ourselves to people doing better than we are, while downward social comparison is when we compare ourselves to…",
       "page": 247,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.1.C.3",
       "cedTerms": [
         "comparison",
@@ -8144,11 +8385,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cognitive load",
-      "definition": "Stereotypes can help reduce cognitive load when making decisions or judgments.",
+      "definition": "The amount of information or effort occupying limited mental resources at one time. Higher load can encourage reliance on shortcuts.",
       "example": "In judging a social group, identify Cognitive load: Stereotypes can help reduce cognitive load when making decisions or judgments.",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.2.A.1",
       "cedTerms": [
         "cognitive load",
@@ -8221,11 +8462,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Out-group homogeneity bias",
-      "definition": "This phenomenon is often referred to as out-group homogeneity bias.",
+      "definition": "Seeing members of another group as more alike than members of one’s own group.",
       "example": "In judging a social group, look for often referred to as out-group homogeneity bias.",
       "page": 242,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.2.A.2",
       "cedTerms": [
         "out group homogeneity bias",
@@ -8239,11 +8480,11 @@ window.cedConcepts = {
     },
     {
       "concept": "In-group bias",
-      "definition": "In-group bias is thought to stem from people’s belief that they themselves are good people.",
+      "definition": "Favoring people who belong to one’s own group, sometimes at the expense of people outside it.",
       "example": "In judging a social group, look for thought to stem from people’s belief that they themselves are good people.",
       "page": 243,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.2.A.2",
       "cedTerms": [
         "in group bias",
@@ -8285,11 +8526,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Confirmation bias",
-      "definition": "Confirmation bias is the tendency to pay more attention to information that supports our preexisting ideas, and overconfidence is the tendency to be, well, overconfident about the things we believe.",
+      "definition": "Looking for or interpreting evidence in ways that support an existing belief while giving less weight to contradictory evidence.",
       "example": "A student who believes phones ruin attention saves articles that support the belief but dismisses equally strong studies that do not.",
       "page": 37,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.2.B.1",
       "cedTerms": [
         "confirmation bias",
@@ -8297,7 +8538,8 @@ window.cedConcepts = {
         "bias"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 105
+      "cedPage": 105,
+      "myersPage": 2818
     },
     {
       "concept": "Cognitive dissonance",
@@ -8335,11 +8577,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Social influence theory",
-      "definition": "Another key concept is social influence theory, the idea that how people feel and act is affected by the other people around them.",
+      "definition": "The study of how other people or groups influence behavior and beliefs through processes such as conformity, compliance, and obedience.",
       "example": "In making a decision in a group, look for social influence theory, the idea that how people feel and act is affected by the other people around them.",
       "page": 232,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.3.A.2",
       "cedTerms": [
         "social influence theory",
@@ -8397,11 +8639,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Elaboration likelihood model",
-      "definition": "The elaboration likelihood model outlines two main routes to persuasion: central and peripheral.",
+      "definition": "A model of persuasion in which people who are motivated and able to think carefully use the central route. Otherwise, their judgments rely more on peripheral cues.",
       "example": "In making a decision in a group, identify Elaboration likelihood model: The elaboration likelihood model outlines two main routes to persuasion: central and peripheral.",
       "page": 237,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.3.A.3.i",
       "cedTerms": [
         "elaboration likelihood model",
@@ -8413,11 +8655,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Central route to persuasion",
-      "definition": "The central route to persuasion involves deeply processing the content of the message; what about this potato chip is so much better than all the others?",
+      "definition": "Attitude change that comes from carefully evaluating the evidence and logic of a message.",
       "example": "In making a decision in a group, look for deeply processing the content of the message; what about this potato chip is so much better than all the others.",
       "page": 237,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.3.A.3.i",
       "cedTerms": [
         "persuasion",
@@ -8429,11 +8671,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Peripheral route to persuasion",
-      "definition": "The halo effect is an example of a peripheral route to persuasion.",
+      "definition": "Attitude change prompted by incidental cues, such as an attractive speaker or a popular endorsement, without much scrutiny of the argument.",
       "example": "In making a decision in a group, look for an example of a peripheral route to persuasion.",
       "page": 237,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.3.A.3.i",
       "cedTerms": [
         "peripheral route to persuasion",
@@ -8446,11 +8688,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Halo effect",
-      "definition": "The halo effect is an example of a peripheral route to persuasion.",
+      "definition": "Allowing an overall positive impression or one favorable trait to bias judgments of other traits.",
       "example": "In making a decision in a group, look for an example of a peripheral route to persuasion.",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.3.A.3.i",
       "cedTerms": [
         "halo effect",
@@ -8461,11 +8703,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Foot-in-the-door technique",
-      "definition": "Persuasion can depend on how information is presented, as demonstrated by the foot-in-the-door and the door-in-the-face techniques.",
+      "definition": "Increasing compliance with a larger request by first obtaining agreement to a smaller related request.",
       "example": "In making a decision in a group, look for presented, as demonstrated by the foot-in-the-door and the door-in-the-face techniques.",
       "page": 239,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.A.3.ii",
       "cedTerms": [
         "techniques",
@@ -8473,15 +8715,16 @@ window.cedConcepts = {
         "door"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 1582
     },
     {
       "concept": "Door-in-the-face technique",
-      "definition": "Persuasion can depend on how information is presented, as demonstrated by the foot-in-the-door and the door-in-the-face techniques.",
+      "definition": "Making a large request that is likely to be refused and then presenting a smaller request that seems like a concession.",
       "example": "In making a decision in a group, look for presented, as demonstrated by the foot-in-the-door and the door-in-the-face techniques.",
       "page": 239,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.3.A.3.ii",
       "cedTerms": [
         "techniques",
@@ -8521,45 +8764,48 @@ window.cedConcepts = {
     },
     {
       "concept": "Individualism",
-      "definition": "Cultural phenomena such as individualism, collectivism, and multiculturalism can influence how one perceives and behaves towards oneself and others.",
+      "definition": "A cultural orientation that emphasizes personal goals, independence, and an identity defined by individual characteristics.",
       "example": "In making a decision in a group, identify Individualism: Cultural phenomena such as individualism, collectivism,…",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.B.1",
       "cedTerms": [
         "individualism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2837
     },
     {
       "concept": "Collectivism",
-      "definition": "Cultural phenomena such as individualism, collectivism, and multiculturalism can influence how one perceives and behaves towards oneself and others.",
+      "definition": "A cultural orientation that emphasizes group goals, interdependence, and obligations to important groups such as family.",
       "example": "In making a decision in a group, identify Collectivism: Cultural phenomena such as individualism, collectivism,…",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.B.1",
       "cedTerms": [
         "collectivism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2817
     },
     {
       "concept": "Multiculturalism",
-      "definition": "The opposite belief is known as multiculturalism; it involves a recognition of the contribution of many different groups in society, making us richer as a result.",
+      "definition": "Recognizing and valuing cultural diversity while supporting participation across cultural groups.",
       "example": "In making a decision in a group, look for known as multiculturalism; it involves a recognition of the contribution of many different groups in society,…",
       "page": 241,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.B.1",
       "cedTerms": [
         "multiculturalism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 1613
     },
     {
       "concept": "Group polarization",
@@ -8593,11 +8839,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Diffusion of responsibility",
-      "definition": "One explanation for this phenomenon is called diffusion of responsibility.",
+      "definition": "Feeling less individually responsible for acting when others are also present or able to act.",
       "example": "In making a decision in a group, look for called diffusion of responsibility.",
       "page": 245,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.B.2",
       "cedTerms": [
         "diffusion of responsibility",
@@ -8605,7 +8851,8 @@ window.cedConcepts = {
         "diffusion"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 1696
     },
     {
       "concept": "Social loafing",
@@ -8639,11 +8886,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Social facilitation",
-      "definition": "This phenomenon, that the presence of others improves task performance, is known as social facilitation.",
+      "definition": "The presence of others can strengthen dominant responses, improving familiar or simple performance and sometimes worsening difficult or newly learned performance.",
       "example": "In making a decision in a group, look for known as social facilitation.",
       "page": 246,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.B.3",
       "cedTerms": [
         "social facilitation",
@@ -8651,15 +8898,16 @@ window.cedConcepts = {
         "social"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2866
     },
     {
       "concept": "False consensus effect",
-      "definition": "A few typical biases are the fundamental attribution error, false-consensus effect, self- serving bias, and the just-world belief.",
+      "definition": "Overestimating how many other people share one’s beliefs, choices, or behavior.",
       "example": "In making a decision in a group, look for the fundamental attribution error, false-consensus effect, self- serving bias, and the just-world belief.",
       "page": 234,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.3.B.4",
       "cedTerms": [
         "false consensus effect",
@@ -8687,11 +8935,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Social traps",
-      "definition": "Social traps are situations that tend to undermine these efforts.",
+      "definition": "Situations in which choices that seem advantageous to individuals in the short term can create worse outcomes for the group over time.",
       "example": "In making a decision in a group, look for situations that tend to undermine these efforts.",
       "page": 240,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.B.5",
       "cedTerms": [
         "social traps",
@@ -8699,15 +8947,16 @@ window.cedConcepts = {
         "traps"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2867
     },
     {
       "concept": "Industrial-organizational psychology",
-      "definition": "Industrial-organizational (I/O) psychologists study how people perform in the workplace.",
+      "definition": "The application of psychological principles and research to workplaces, including personnel selection, training, performance, and employee well-being.",
       "example": "In making a decision in a group, identify Industrial-organizational psychology: Industrial-organizational (I/O) psychologists study how people perform in the workplace.",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.3.B.6",
       "cedTerms": [
         "organizational",
@@ -8733,40 +8982,42 @@ window.cedConcepts = {
     },
     {
       "concept": "Altruism",
-      "definition": "Altruism refers to selfless behavior, but some researchers suggest that people act in prosocial ways due to incurring social debt.",
+      "definition": "Helping motivated by concern for another person’s welfare, without expecting a personal reward.",
       "example": "In making a decision in a group, look for selfless behavior, but some researchers suggest that people act in prosocial ways due to incurring social debt.",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.C.1",
       "cedTerms": [
         "altruism"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2808
     },
     {
       "concept": "Prosocial behavior",
-      "definition": "Altruism refers to selfless behavior, but some researchers suggest that people act in prosocial ways due to incurring social debt.",
+      "definition": "Voluntary behavior intended to benefit others, including helping, sharing, and cooperating.",
       "example": "In making a decision in a group, look for selfless behavior, but some researchers suggest that people act in prosocial ways due to incurring social debt.",
       "page": 245,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.C.1",
       "cedTerms": [
         "prosocial",
         "behavior"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2855
     },
     {
       "concept": "Social debt",
-      "definition": "Altruism refers to selfless behavior, but some researchers suggest that people act in prosocial ways due to incurring social debt.",
+      "definition": "A felt obligation to respond after receiving a favor, which helps explain some reciprocal behavior.",
       "example": "In making a decision in a group, look for selfless behavior, but some researchers suggest that people act in prosocial ways due to incurring social debt.",
       "page": 230,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.3.C.1",
       "cedTerms": [
         "social debt",
@@ -8778,11 +9029,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Social reciprocity norm",
-      "definition": "Another common strategy involves using the social reciprocity norm (also known as norms of reciprocity).",
+      "definition": "The social expectation that people should return help or favors they have received.",
       "example": "In making a decision in a group, look for using the social reciprocity norm (also known as norms of reciprocity).",
       "page": 239,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.3.C.1",
       "cedTerms": [
         "social reciprocity norm",
@@ -8812,28 +9063,29 @@ window.cedConcepts = {
     },
     {
       "concept": "Bystander effect",
-      "definition": "Another factor contributing to the bystander effect is known as pluralistic ignorance.",
+      "definition": "A person may be less likely to give assistance when other potential helpers are present.",
       "example": "A person is slower to offer help in a crowded station because responsibility seems spread across many witnesses.",
       "page": 245,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.3.C.2",
       "cedTerms": [
         "bystander effect",
         "bystander"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 106
+      "cedPage": 106,
+      "myersPage": 2814
     }
   ],
   "4.4": [
     {
       "concept": "Psychodynamic theory of personality",
-      "definition": "According to the psychodynamic theory of personality, unconscious processes drive personality.",
+      "definition": "A family of theories that explain personality in terms of unconscious motives, conflicts, and the influence of early relationships and experiences.",
       "example": "In a personality assessment, identify Psychodynamic theory of personality: According to the psychodynamic theory of personality, unconscious processes drive personality.",
       "page": 254,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.4.A.1",
       "cedTerms": [
         "psychodynamic theory of personality",
@@ -8845,11 +9097,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Unconscious processes",
-      "definition": "Freud believed that much of people’s behavior is controlled by unconscious processes.",
+      "definition": "Mental activity outside awareness that can influence behavior. Freud’s psychodynamic account emphasizes motives and conflicts outside awareness.",
       "example": "In a personality assessment, look for controlled by unconscious processes.",
       "page": 254,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.1",
       "cedTerms": [
         "unconscious processes",
@@ -8857,15 +9109,16 @@ window.cedConcepts = {
         "processes"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1737
     },
     {
       "concept": "Ego defense mechanisms",
-      "definition": "Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression, and sublimation) serve to protect the ego unconsciously from threats.",
+      "definition": "In psychodynamic theory, largely unconscious ways of managing anxiety by changing how a person experiences a threat or conflict.",
       "example": "In a personality assessment, identify Ego defense mechanisms: Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression,…",
       "page": 255,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "ego defense mechanisms",
@@ -8874,71 +9127,76 @@ window.cedConcepts = {
         "ego"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1749
     },
     {
       "concept": "Denial",
-      "definition": "Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression, and sublimation) serve to protect the ego unconsciously from threats.",
+      "definition": "In psychodynamic theory, refusing to acknowledge a distressing reality.",
       "example": "In a personality assessment, identify Denial: Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression,…",
       "page": 256,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "denial"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1749
     },
     {
       "concept": "Displacement",
-      "definition": "Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression, and sublimation) serve to protect the ego unconsciously from threats.",
+      "definition": "In psychodynamic theory, redirecting a feeling or impulse away from its original source toward a safer target.",
       "example": "In a personality assessment, identify Displacement: Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression,…",
       "page": 256,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "displacement"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1749
     },
     {
       "concept": "Projection",
-      "definition": "Projection Believing that the feelings one has toward someone else are actually held by the other person and directed at oneself.",
+      "definition": "In psychodynamic theory, attributing one's own unacceptable feelings or impulses to someone else.",
       "example": "In a personality assessment, look for actually held by the other person and directed at oneself.",
       "page": 256,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "projection"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1749
     },
     {
       "concept": "Rationalization",
-      "definition": "Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression, and sublimation) serve to protect the ego unconsciously from threats.",
+      "definition": "In psychodynamic theory, offering a plausible, self-protective explanation that conceals a more uncomfortable motive.",
       "example": "In a personality assessment, identify Rationalization: Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression,…",
       "page": 257,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "rationalization"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1749
     },
     {
       "concept": "Reaction formation",
-      "definition": "Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression, and sublimation) serve to protect the ego unconsciously from threats.",
+      "definition": "In psychodynamic theory, expressing a feeling or behavior that is the opposite of an unacceptable impulse.",
       "example": "In a personality assessment, identify Reaction formation: Ego defense mechanisms (denial, displacement, projection, rationalization, reaction formation, regression, repression,…",
       "page": 256,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "reaction formation",
@@ -8946,49 +9204,53 @@ window.cedConcepts = {
         "reaction"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1764
     },
     {
       "concept": "Regression",
-      "definition": "The line of best fit, or regression line, is the line drawn through the scatter plot that minimizes the distance of all the points from the line.",
+      "definition": "In psychodynamic theory, reverting under stress to behavior associated with an earlier stage of development.",
       "example": "In a personality assessment, look for the line drawn through the scatter plot that minimizes the distance of all the points from the line.",
       "page": 55,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "regression"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1749
     },
     {
       "concept": "Repression",
-      "definition": "Repression is the psychodynamic proposal that anxiety-provoking thoughts or memories are unconsciously kept out of awareness.",
+      "definition": "In Freud’s theory, unconsciously keeping anxiety-provoking thoughts, feelings, or memories out of awareness. This claim differs from deliberately trying to suppress a thought.",
       "example": "In a personality assessment, look for the psychodynamic proposal that anxiety-provoking thoughts or memories are unconsciously kept out of awareness.",
       "page": 256,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "repression"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 2859
     },
     {
       "concept": "Sublimation",
-      "definition": "Sublimation is viewed as a particularly healthy defense mechanism.",
+      "definition": "In psychodynamic theory, channeling an unacceptable impulse into a socially valued activity.",
       "example": "In a personality assessment, look for viewed as a particularly healthy defense mechanism.",
       "page": 257,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.2",
       "cedTerms": [
         "sublimation"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1737
     },
     {
       "concept": "Projective tests",
@@ -9008,11 +9270,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Preconscious mind",
-      "definition": "Psychodynamic personality psychologists assess personality using projective tests that are designed to probe the preconscious and unconscious mind.",
+      "definition": "In Freud’s model, information outside present awareness that can readily be brought into consciousness.",
       "example": "In a personality assessment, look for designed to probe the preconscious and unconscious mind.",
       "page": 254,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.4.A.3",
       "cedTerms": [
         "preconscious",
@@ -9023,11 +9285,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Unconscious mind",
-      "definition": "The ego is partly in the conscious mind and partly in the unconscious mind.",
+      "definition": "In Freud’s model, mental contents outside awareness, including wishes and conflicts that may influence behavior.",
       "example": "In a personality assessment, look for partly in the conscious mind and partly in the unconscious mind.",
       "page": 255,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.A.3",
       "cedTerms": [
         "unconscious mind",
@@ -9035,15 +9297,16 @@ window.cedConcepts = {
         "mind"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1737
     },
     {
       "concept": "Humanistic psychology",
-      "definition": "Free will is an idea that has been embraced by humanistic psychology.",
+      "definition": "An approach emphasizing personal growth, subjective experience, agency, self-concept, and conditions that help people realize their potential.",
       "example": "In a personality assessment, look for an idea that has been embraced by humanistic psychology.",
       "page": 259,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.4.B.1",
       "cedTerms": [
         "humanistic psychology",
@@ -9051,7 +9314,8 @@ window.cedConcepts = {
         "psychology"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 108
+      "cedPage": 108,
+      "myersPage": 1779
     },
     {
       "concept": "Unconditional regard",
@@ -9071,11 +9335,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Self-actualizing tendency",
-      "definition": "According to humanistic psychology, personality focuses on unconditional regard and the self-actualizing tendency as primary motivating factors.",
+      "definition": "In humanistic theory, a drive to develop one’s abilities and become more fully oneself. Rogers emphasized a supportive, accepting environment.",
       "example": "In a personality assessment, identify Self-actualizing tendency: According to humanistic psychology, personality focuses on unconditional regard and the self-actualizing tendency…",
       "page": 252,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.4.B.1",
       "cedTerms": [
         "self actualizing tendency",
@@ -9090,11 +9354,11 @@ window.cedConcepts = {
   "4.5": [
     {
       "concept": "Social-cognitive theory",
-      "definition": "According to social-cognitive theory, reciprocal determinism shapes personality.",
+      "definition": "An approach that explains personality through the ongoing interplay between a person’s thoughts and expectations, their behavior, and their environment.",
       "example": "In measuring personality across situations, look for personality.",
       "page": 184,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.A.1",
       "cedTerms": [
         "social cognitive theory",
@@ -9102,7 +9366,8 @@ window.cedConcepts = {
         "social"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1847
     },
     {
       "concept": "Reciprocal determinism",
@@ -9170,11 +9435,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Trait theories",
-      "definition": "The main criticism of trait theories is that they underestimate the importance of the situation.",
+      "definition": "Approaches that describe personality through relatively enduring dimensions of thought, feeling, and behavior.",
       "example": "In measuring personality across situations, look for that they underestimate the importance of the situation.",
       "page": 261,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.B.1",
       "cedTerms": [
         "trait theories",
@@ -9182,7 +9447,8 @@ window.cedConcepts = {
         "trait"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1800
     },
     {
       "concept": "Personality traits",
@@ -9202,11 +9468,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Big Five theory",
-      "definition": "The Big Five theory of personality proposes that traits of agreeableness, openness to experience, extraversion, conscientiousness, and emotional stability make up one’s personality.",
+      "definition": "A trait model describing personality along five dimensions: openness, conscientiousness, extraversion, agreeableness, and neuroticism, whose low end is emotional stability.",
       "example": "In measuring personality across situations, identify Big Five theory: The Big Five theory of personality proposes that traits of agreeableness, openness to experience,…",
       "page": 260,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.5.B.2",
       "cedTerms": [
         "big five theory",
@@ -9218,25 +9484,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Agreeableness",
-      "definition": "Agreeableness has to do with how easy to get along with someone is.",
+      "definition": "A tendency toward cooperation, trust, and concern for others.",
       "example": "In measuring personality across situations, identify Agreeableness: Agreeableness has to do with how easy to get along with someone is.",
       "page": 260,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.B.2",
       "cedTerms": [
         "agreeableness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1800
     },
     {
       "concept": "Openness to experience",
-      "definition": "The Big Five theory of personality proposes that traits of agreeableness, openness to experience, extraversion, conscientiousness, and emotional stability make up one’s personality.",
+      "definition": "A tendency toward curiosity, imagination, and willingness to explore unfamiliar ideas and experiences.",
       "example": "In measuring personality across situations, identify Openness to experience: The Big Five theory of personality proposes that traits of agreeableness, openness to experience,…",
       "page": 260,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.B.2",
       "cedTerms": [
         "openness to experience",
@@ -9244,43 +9511,46 @@ window.cedConcepts = {
         "openness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1827
     },
     {
       "concept": "Extraversion",
-      "definition": "The Big Five theory of personality proposes that traits of agreeableness, openness to experience, extraversion, conscientiousness, and emotional stability make up one’s personality.",
+      "definition": "A tendency toward sociability, assertiveness, and energy in social settings.",
       "example": "In measuring personality across situations, identify Extraversion: The Big Five theory of personality proposes that traits of agreeableness, openness to experience, extraversion,…",
       "page": 252,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.B.2",
       "cedTerms": [
         "extraversion"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1800
     },
     {
       "concept": "Conscientiousness",
-      "definition": "The Big Five theory of personality proposes that traits of agreeableness, openness to experience, extraversion, conscientiousness, and emotional stability make up one’s personality.",
+      "definition": "A tendency toward organization, dependability, self-discipline, and follow-through.",
       "example": "In measuring personality across situations, identify Conscientiousness: The Big Five theory of personality proposes that traits of agreeableness, openness to experience,…",
       "page": 261,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.B.2",
       "cedTerms": [
         "conscientiousness"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1800
     },
     {
       "concept": "Emotional stability",
-      "definition": "Finally, emotional stability has to do with how consistent one’s mood is.",
+      "definition": "A tendency toward steadier emotions and less frequent or intense negative reactions. It is the low-neuroticism end of a Big Five dimension.",
       "example": "In measuring personality across situations, identify Emotional stability: Finally, emotional stability has to do with how consistent one’s mood is.",
       "page": 261,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.5.B.2",
       "cedTerms": [
         "emotional stability",
@@ -9288,7 +9558,8 @@ window.cedConcepts = {
         "stability"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 109
+      "cedPage": 109,
+      "myersPage": 1800
     },
     {
       "concept": "Personality inventories",
@@ -9326,26 +9597,27 @@ window.cedConcepts = {
   "4.6": [
     {
       "concept": "Motivation",
-      "definition": "Motivations are feelings or ideas that cause us to act toward a goal.",
+      "definition": "A need, desire, or process that energizes and directs behavior toward a goal.",
       "example": "In choosing between competing goals, look for feelings or ideas that cause us to act toward a goal.",
       "page": 266,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.2",
       "cedTerms": [
         "motivations",
         "motivation"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 2845
     },
     {
       "concept": "Drive-reduction theory",
-      "definition": "Drive Reduction Theory One early theory about how our physiology motivates us was drive reduction theory, the theory that our behavior is motivated by biological needs.",
+      "definition": "An unmet bodily need can produce an uncomfortable drive that motivates actions to reduce it and restore internal balance.",
       "example": "In choosing between competing goals, identify Drive-reduction theory: Drive Reduction Theory One early theory about how our physiology motivates us was drive reduction theory,…",
       "page": 267,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.1",
       "cedTerms": [
         "drive reduction theory",
@@ -9353,7 +9625,8 @@ window.cedConcepts = {
         "drive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 2823
     },
     {
       "concept": "Arousal theory",
@@ -9386,26 +9659,27 @@ window.cedConcepts = {
     },
     {
       "concept": "Optimal arousal",
-      "definition": "Drive-reduction theory addresses how certain behaviors help maintain homeostasis while arousal theory addresses how people seek an optimal level of arousal when they behave (as demonstrated by the Yerkes-Dodson Law).",
+      "definition": "The level of alertness or stimulation that best suits a person or task. The most helpful level can vary with task difficulty.",
       "example": "In choosing between competing goals, identify Optimal arousal: Drive-reduction theory addresses how certain behaviors help maintain homeostasis while arousal theory addresses how…",
       "page": 268,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.1",
       "cedTerms": [
         "optimal",
         "arousal"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Yerkes-Dodson Law",
-      "definition": "(This concept is similar to social facilitation, described in Chapter 13 “Social Psychology.”) This relationship is called the Yerkes-Dodson law after the researchers who first investigated the concept in animals and is graphed in Figure 15.1.",
+      "definition": "Performance often improves as arousal rises to a useful level, then declines when arousal becomes excessive. Difficult tasks often benefit from lower arousal than easy tasks.",
       "example": "In choosing between competing goals, look for similar to social facilitation, described in Chapter 13 “Social Psychology.”) This relationship is called the Yerkes-Dodson law after…",
       "page": 268,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.1",
       "cedTerms": [
         "yerkes dodson law",
@@ -9414,7 +9688,8 @@ window.cedConcepts = {
         "law"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 2876
     },
     {
       "concept": "Self-determination theory",
@@ -9465,18 +9740,19 @@ window.cedConcepts = {
     },
     {
       "concept": "Incentive theory",
-      "definition": "Incentive Theory Sometimes behavior is not pushed by a need; it is pulled by a desire.",
+      "definition": "Behavior can be motivated by anticipated external rewards or by the prospect of avoiding adverse outcomes.",
       "example": "In choosing between competing goals, look for not pushed by a need; it is pulled by a desire.",
       "page": 269,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.2",
       "cedTerms": [
         "incentive theory",
         "incentive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Instincts",
@@ -9494,11 +9770,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Motivational conflicts theory",
-      "definition": "Lewin’s motivational conflicts theory proposes that choices create conflicts one must resolve as the basis of motivation.",
+      "definition": "Lewin’s account of competing attractions and aversions that can make a decision difficult.",
       "example": "In choosing between competing goals, identify Motivational conflicts theory: Lewin’s motivational conflicts theory proposes that choices create conflicts one must resolve as the…",
       "page": 277,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.4",
       "cedTerms": [
         "motivational conflicts theory",
@@ -9506,15 +9782,16 @@ window.cedConcepts = {
         "conflicts"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Approach-approach conflict",
-      "definition": "The first, named an approach-approach conflict, occurs when you must choose between two desirable outcomes.",
+      "definition": "Choosing between two attractive alternatives when only one can be selected.",
       "example": "In choosing between competing goals, look for you must choose between two desirable outcomes.",
       "page": 277,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.6.A.4",
       "cedTerms": [
         "conflicts",
@@ -9525,11 +9802,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Approach-avoidance conflict",
-      "definition": "The type of conflicts faced include approach-approach, approach-avoidance, and avoidance-avoidance.",
+      "definition": "Feeling drawn to and repelled by different features of the same option.",
       "example": "In choosing between competing goals, identify Approach-avoidance conflict: The type of conflicts faced include approach-approach, approach-avoidance, and avoidance-avoidance.",
       "page": 277,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.6.A.4",
       "cedTerms": [
         "avoidance",
@@ -9541,11 +9818,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Avoidance-avoidance conflict",
-      "definition": "Another type of conflict, an avoidance-avoidance conflict, occurs when you must choose between two unattractive outcomes.",
+      "definition": "Having to choose between two unattractive alternatives.",
       "example": "In choosing between competing goals, look for you must choose between two unattractive outcomes.",
       "page": 277,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.6.A.4",
       "cedTerms": [
         "avoidance",
@@ -9556,11 +9833,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Sensation-seeking theory",
-      "definition": "Arousal (or Sensation-Seeking) Theory Some motivations that seem to violate biological theories of motivation can be explained by arousal theory (or sensation- seeking theory), which states that we seek an optimum level of excitement or arousal.",
+      "definition": "An account of individual differences in the motivation to pursue novel, varied, or intense experiences, sometimes despite risk.",
       "example": "In choosing between competing goals, identify Sensation-seeking theory: Arousal (or Sensation-Seeking) Theory Some motivations that seem to violate biological theories of…",
       "page": 267,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.5",
       "cedTerms": [
         "sensation seeking theory",
@@ -9568,15 +9845,16 @@ window.cedConcepts = {
         "seeking"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Experience seeking",
-      "definition": "The types of sensation seeking are experience seeking, thrill or adventure seeking, disinhibition, and boredom susceptibility.",
+      "definition": "Seeking novelty through new ideas, people, environments, or sensory experiences.",
       "example": "In choosing between competing goals, look for experience seeking, thrill or adventure seeking, disinhibition, and boredom susceptibility.",
       "page": 265,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.5",
       "cedTerms": [
         "experience seeking",
@@ -9584,15 +9862,16 @@ window.cedConcepts = {
         "seeking"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Thrill and adventure seeking",
-      "definition": "The types of sensation seeking are experience seeking, thrill or adventure seeking, disinhibition, and boredom susceptibility.",
+      "definition": "Seeking excitement through physically challenging or adventurous activities that may involve risk.",
       "example": "In choosing between competing goals, look for experience seeking, thrill or adventure seeking, disinhibition, and boredom susceptibility.",
       "page": 265,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.6.A.5",
       "cedTerms": [
         "adventure",
@@ -9604,25 +9883,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Disinhibition",
-      "definition": "The types of sensation seeking are experience seeking, thrill or adventure seeking, disinhibition, and boredom susceptibility.",
+      "definition": "In sensation seeking, a preference for experiences that loosen usual social restraints.",
       "example": "In choosing between competing goals, look for experience seeking, thrill or adventure seeking, disinhibition, and boredom susceptibility.",
       "page": 265,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.5",
       "cedTerms": [
         "disinhibition"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Boredom susceptibility",
-      "definition": "Some people are thrill seekers who are especially susceptible to becoming bored (boredom susceptibility).",
+      "definition": "A tendency to tire quickly of repetition and become restless when stimulation is low.",
       "example": "In choosing between competing goals, look for thrill seekers who are especially susceptible to becoming bored (boredom susceptibility).",
       "page": 268,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.A.5",
       "cedTerms": [
         "boredom susceptibility",
@@ -9630,7 +9910,8 @@ window.cedConcepts = {
         "boredom"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Ghrelin",
@@ -9662,25 +9943,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Hypothalamus",
-      "definition": "Another part of the hypothalamus, the ventromedial hypothalamus (satiety center), causes the animal to stop eating when it is stimulated.",
+      "definition": "A brain area that helps regulate hunger and satiety by integrating signals from the body with other information. It also helps regulate thirst, temperature, and endocrine activity.",
       "example": "In choosing between competing goals, look for stimulated.",
       "page": 270,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.B.1.i",
       "cedTerms": [
         "hypothalamus"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 2836
     },
     {
       "concept": "Pituitary gland",
-      "definition": "Hormones, such as ghrelin and leptin (regulated by the hypothalamus via the pituitary gland), regulate feelings of hunger and satiety.",
+      "definition": "An endocrine gland under the influence of the hypothalamus that releases hormones involved in growth and regulation of other glands. Ghrelin comes mainly from the stomach and leptin mainly from fat cells.",
       "example": "In choosing between competing goals, identify Pituitary gland: Hormones, such as ghrelin and leptin (regulated by the hypothalamus via the pituitary gland),…",
       "page": 265,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.B.1.i",
       "cedTerms": [
         "pituitary gland",
@@ -9688,60 +9970,64 @@ window.cedConcepts = {
         "gland"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 398
     },
     {
       "concept": "Hunger",
-      "definition": "Like hunger, sex is motivated by both biological and psychological factors.",
+      "definition": "A motivation to eat shaped by physiological signals and by psychological, social, and environmental cues.",
       "example": "In choosing between competing goals, look for motivated by both biological and psychological factors.",
       "page": 273,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.B.1.i",
       "cedTerms": [
         "hunger"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1881
     },
     {
       "concept": "Satiety",
-      "definition": "Another part of the hypothalamus, the ventromedial hypothalamus (satiety center), causes the animal to stop eating when it is stimulated.",
+      "definition": "The feeling of fullness that helps end a meal or delay further eating. It reflects several signals from the brain and body.",
       "example": "In choosing between competing goals, look for stimulated.",
       "page": 270,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.6.B.1.i",
       "cedTerms": [
         "satiety"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 110
+      "cedPage": 110,
+      "myersPage": 1941
     }
   ],
   "4.7": [
     {
       "concept": "Emotion (affect)",
-      "definition": "Finally, we will review the psychological research and theories about emotion and stress that are closely related to motivation theory.",
+      "definition": "A response involving subjective feeling, bodily arousal, and expressive or behavioral changes. The term affect can refer more broadly to feeling states.",
       "example": "In responding emotionally to an event, look for closely related to motivation theory.",
       "page": 266,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.7.A.1",
       "cedTerms": [
         "emotion",
         "affect"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 112
+      "cedPage": 112,
+      "myersPage": 1965
     },
     {
       "concept": "Physiological experience of emotion",
-      "definition": "The facial-feedback hypothesis suggests that the experience of emotion is influenced by facial expressions, which supports theories that propose the physiological experience of emotion precedes the cognitive appraisal, and research testing this hypothesis has produced mixed results.",
+      "definition": "The body changes that accompany emotion, including changes in autonomic activity, such as a racing heart or sweating.",
       "example": "In responding emotionally to an event, look for influenced by facial expressions, which supports theories that propose the physiological experience of emotion precedes the…",
       "page": 279,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.7.A.1",
       "cedTerms": [
         "physiological experience of emotion",
@@ -9754,11 +10040,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cognitive experience of emotion",
-      "definition": "Other theories emphasize that the cognitive label is required to experience an emotion.",
+      "definition": "The interpretation or appraisal of an event and one’s bodily response, which can help shape which emotion is experienced.",
       "example": "In responding emotionally to an event, look for required to experience an emotion.",
       "page": 265,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.7.A.1",
       "cedTerms": [
         "experience",
@@ -9786,11 +10072,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Facial-feedback hypothesis",
-      "definition": "The facial feedback hypothesis is a related idea that suggests that we infer our emotions from our facial expressions.",
+      "definition": "The proposal that facial movements can feed back into and influence emotional experience. Studies find effects that depend on the conditions.",
       "example": "In responding emotionally to an event, look for a related idea that suggests that we infer our emotions from our facial expressions.",
       "page": 278,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "4.7.A.1",
       "cedTerms": [
         "facial feedback hypothesis",
@@ -9803,11 +10089,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cognitive appraisal",
-      "definition": "The facial-feedback hypothesis suggests that the experience of emotion is influenced by facial expressions, which supports theories that propose the physiological experience of emotion precedes the cognitive appraisal, and research testing this hypothesis has produced mixed results.",
+      "definition": "Evaluating what an event means for one’s goals, safety, or well-being. Different appraisals can lead to different emotions in the same situation.",
       "example": "In responding emotionally to an event, look for influenced by facial expressions, which supports theories that propose the physiological experience of emotion precedes the…",
       "page": 279,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.7.A.1",
       "cedTerms": [
         "cognitive appraisal",
@@ -9815,15 +10101,16 @@ window.cedConcepts = {
         "appraisal"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 112
+      "cedPage": 112,
+      "myersPage": 1965
     },
     {
       "concept": "Broaden-and-build theory",
-      "definition": "The broaden-and-build theory of emotion proposes that positive emotional experiences tend to broaden awareness and encourage new actions and thoughts.",
+      "definition": "Positive emotions can broaden attention and the range of actions a person considers. Over time, those experiences can help develop skills, relationships, and resilience.",
       "example": "In responding emotionally to an event, identify Broaden-and-build theory: The broaden-and-build theory of emotion proposes that positive emotional experiences tend to broaden…",
       "page": 280,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.7.A.2",
       "cedTerms": [
         "broaden and build theory",
@@ -9831,30 +10118,32 @@ window.cedConcepts = {
         "build"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 112
+      "cedPage": 112,
+      "myersPage": 2813
     },
     {
       "concept": "Positive emotions",
-      "definition": "The broaden-and-build theory of emotion proposes that positive emotional experiences tend to broaden awareness and encourage new actions and thoughts.",
+      "definition": "Pleasant feeling states such as joy, interest, and gratitude that can broaden attention and encourage exploration or social connection.",
       "example": "In responding emotionally to an event, identify Positive emotions: The broaden-and-build theory of emotion proposes that positive emotional experiences tend to broaden awareness…",
       "page": 280,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.7.A.2",
       "cedTerms": [
         "positive",
         "emotions"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 112
+      "cedPage": 112,
+      "myersPage": 1995
     },
     {
       "concept": "Negative emotions",
-      "definition": "When people displace negative emotions like anger, they often displace them onto people who are less threatening than the source of the emotion.",
+      "definition": "Unpleasant emotions such as fear, sadness, and anger. They can focus attention on a problem and prepare a person to respond.",
       "example": "In responding emotionally to an event, look for less threatening than the source of the emotion.",
       "page": 256,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "4.7.A.2",
       "cedTerms": [
         "negative emotions",
@@ -9862,7 +10151,8 @@ window.cedConcepts = {
         "emotions"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 112
+      "cedPage": 112,
+      "myersPage": 2017
     },
     {
       "concept": "Universal emotions",
@@ -9897,11 +10187,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Emotional elicitors",
-      "definition": "Display rules and elicitors for emotional expression can differ among cultures.",
+      "definition": "Events or stimuli that tend to evoke an emotional response. Their effects depend on the person’s interpretation and cultural context.",
       "example": "In responding emotionally to an event, identify Emotional elicitors: Display rules and elicitors for emotional expression can differ among cultures.",
       "page": 265,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "4.7.B.2",
       "cedTerms": [
         "emotional",
@@ -9928,17 +10218,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Stressors",
-      "definition": "Our response pattern to many different physical and emotional stressors is very consistent.",
+      "definition": "Events or demands that a person appraises as threatening or challenging and that can trigger a stress response.",
       "example": "In coping with an exam deadline, look for very consistent.",
       "page": 294,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.1.B.2",
       "cedTerms": [
         "stressors"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 121
+      "cedPage": 121,
+      "myersPage": 2050
     },
     {
       "concept": "Eustress",
@@ -9970,11 +10261,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Daily hassles",
-      "definition": "Stressors can be experienced as traumatic or as daily hassles that can build up over time.",
+      "definition": "Repeated everyday stressors such as delays, interruptions, or conflicts. Their effects can accumulate.",
       "example": "In coping with an exam deadline, identify Daily hassles: Stressors can be experienced as traumatic or as daily hassles that can build up over time.",
       "page": 292,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.1.B.2",
       "cedTerms": [
         "daily hassles",
@@ -9982,7 +10273,8 @@ window.cedConcepts = {
         "daily"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 121
+      "cedPage": 121,
+      "myersPage": 2050
     },
     {
       "concept": "Adverse childhood experiences (ACEs)",
@@ -10024,11 +10316,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Alarm reaction",
-      "definition": "Table 16.1 Stages Described by General Adaptation Syndrome Alarm reaction Our heart rate increases, and blood is diverted away from other body functions to muscles that are needed to react.",
+      "definition": "The initial stage of general adaptation syndrome, when the body rapidly mobilizes resources in response to a stressor.",
       "example": "In coping with an exam deadline, look for diverted away from other body functions to muscles that are needed to react.",
       "page": 294,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.1.C.1",
       "cedTerms": [
         "alarm reaction",
@@ -10036,15 +10328,16 @@ window.cedConcepts = {
         "alarm"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 121
+      "cedPage": 121,
+      "myersPage": 2050
     },
     {
       "concept": "Fight-flight-freeze response",
-      "definition": "Initially, alarm reaction occurs when the stress is encountered (via a fight-flight-freeze response).",
+      "definition": "Immediate defensive reactions to a perceived threat. The person may prepare to confront it, escape it, or briefly become still.",
       "example": "In coping with an exam deadline, look for the stress is encountered (via a fight-flight-freeze response).",
       "page": 292,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.1.C.1",
       "cedTerms": [
         "fight flight freeze response",
@@ -10058,11 +10351,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Resistance phase",
-      "definition": "Then, a resistance phase occurs as the stress is confronted.",
+      "definition": "The second stage of general adaptation syndrome, when the body continues responding to an ongoing stressor and draws on its resources to cope.",
       "example": "In coping with an exam deadline, look for as the stress is confronted.",
       "page": 292,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.1.C.1",
       "cedTerms": [
         "resistance phase",
@@ -10074,11 +10367,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Exhaustion phase",
-      "definition": "Finally, an exhaustion phase occurs when the stress subsides, or resources are spent.",
+      "definition": "The third stage of general adaptation syndrome, when prolonged stress has depleted resources and increased vulnerability to illness.",
       "example": "In coping with an exam deadline, look for the stress subsides, or resources are spent.",
       "page": 292,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.1.C.1",
       "cedTerms": [
         "exhaustion phase",
@@ -10090,11 +10383,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Tend-and-befriend theory",
-      "definition": "Researchers are exploring two more recent techniques: Tend-and-befriend theory—Some people successfully manage stress by actively seeking ways to tend to their own self-care needs and attend to the needs of friends and family members.",
+      "definition": "The proposal that some people respond to stress by caring for themselves or others and seeking support or affiliation.",
       "example": "In coping with an exam deadline, look for exploring two more recent techniques: Tend-and-befriend theory—Some people successfully manage stress by actively seeking ways to tend to…",
       "page": 295,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.1.C.2",
       "cedTerms": [
         "tend and befriend theory",
@@ -10188,11 +10481,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Positive emotions",
-      "definition": "Positive psychology seeks to identify factors that lead to well-being, resilience, positive emotions, and psychological health.",
+      "definition": "Pleasant feeling states such as joy, gratitude, and interest that can promote well-being and expand the actions people consider.",
       "example": "In rebuilding well-being after stress, identify Positive emotions: Positive psychology seeks to identify factors that lead to well-being, resilience, positive emotions,…",
       "page": 280,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.2.A.1",
       "cedTerms": [
         "positive emotions",
@@ -10200,15 +10493,16 @@ window.cedConcepts = {
         "emotions"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 123
+      "cedPage": 123,
+      "myersPage": 2127
     },
     {
       "concept": "Psychological health",
-      "definition": "Researchers have long known that intrinsic motivations are an important element of our overall psychological health and sense of well-being.",
+      "definition": "Mental and emotional well-being that supports coping, relationships, and participation in daily life.",
       "example": "In rebuilding well-being after stress, look for an important element of our overall psychological health and sense of well-being.",
       "page": 269,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.2.A.1",
       "cedTerms": [
         "psychological health",
@@ -10216,7 +10510,8 @@ window.cedConcepts = {
         "health"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 123
+      "cedPage": 123,
+      "myersPage": 2182
     },
     {
       "concept": "Gratitude",
@@ -10309,59 +10604,63 @@ window.cedConcepts = {
     },
     {
       "concept": "Humanity",
-      "definition": "A classification of character strengths has been developed around 6 categories of virtues: wisdom, courage, humanity, justice, temperance, and transcendence.",
+      "definition": "A category of character strengths concerned with caring interpersonal relationships, including love, kindness, and social intelligence.",
       "example": "In rebuilding well-being after stress, identify Humanity: A classification of character strengths has been developed around 6 categories of virtues: wisdom, courage, humanity,…",
       "page": 296,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.2.B.2",
       "cedTerms": [
         "humanity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 123
+      "cedPage": 123,
+      "myersPage": 2127
     },
     {
       "concept": "Justice",
-      "definition": "The virtue of justice involves striving to be a socially responsible citizen of our world and actively striving to improve the world.",
+      "definition": "A category of character strengths that supports fair and constructive community life, including fairness, teamwork, and leadership.",
       "example": "In rebuilding well-being after stress, look for striving to be a socially responsible citizen of our world and actively striving to improve the world.",
       "page": 296,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.2.B.2",
       "cedTerms": [
         "justice"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 123
+      "cedPage": 123,
+      "myersPage": 2127
     },
     {
       "concept": "Temperance",
-      "definition": "The word temperance means moderation, and this virtue eschews excess and encourages self-control.",
+      "definition": "Strengths that help manage excess or impulses, including forgiveness, humility, prudence, and self-regulation.",
       "example": "In rebuilding well-being after stress, look for moderation, and this virtue eschews excess and encourages self-control.",
       "page": 296,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.2.B.2",
       "cedTerms": [
         "temperance"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 123
+      "cedPage": 123,
+      "myersPage": 2127
     },
     {
       "concept": "Transcendence",
-      "definition": "Finally, transcendence involves seeing beyond oneself and valuing one’s connection with the world, including nature, beauty, and hope for the future.",
+      "definition": "Strengths that connect people with meaning beyond themselves, such as gratitude, hope, and appreciation of beauty.",
       "example": "In rebuilding well-being after stress, look for seeing beyond oneself and valuing one’s connection with the world, including nature, beauty, and hope for the future.",
       "page": 296,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.2.B.2",
       "cedTerms": [
         "transcendence"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 123
+      "cedPage": 123,
+      "myersPage": 2127
     },
     {
       "concept": "Posttraumatic growth",
@@ -10397,25 +10696,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Distress",
-      "definition": "Distress is unpleasant or harmful stress that exceeds perceived coping resources or interferes with functioning.",
+      "definition": "Significant emotional suffering experienced by the person. It is one consideration in assessing a possible psychological disorder, along with impairment and context.",
       "example": "In classifying a psychological problem, look for unpleasant or harmful stress that exceeds perceived coping resources or interferes with functioning.",
       "page": 301,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.3.A.1",
       "cedTerms": [
         "distress"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 124
+      "cedPage": 124,
+      "myersPage": 2187
     },
     {
       "concept": "Deviation from social norms",
-      "definition": "Level of dysfunction, perception of distress, and deviation from the social norm are all factors used to identify psychological disorders.",
+      "definition": "Difference from the expectations of a particular cultural or social setting. Unusual behavior by itself is insufficient for a diagnosis.",
       "example": "In classifying a psychological problem, look for all factors used to identify psychological disorders.",
       "page": 302,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.3.A.1",
       "cedTerms": [
         "deviation",
@@ -10427,11 +10727,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Psychological diagnosis",
-      "definition": "Diagnosing or classifying psychological disorders has positive and negative consequences depending on the nature of the disorder, the individual being diagnosed, and the presence of cultural/societal norms, stigma, racism, sexism, ageism, and discrimination.",
+      "definition": "A clinician’s identification of a pattern of symptoms based on relevant criteria, history, functioning, and cultural context.",
       "example": "In classifying a psychological problem, identify Psychological diagnosis: Diagnosing or classifying psychological disorders has positive and negative consequences depending on the…",
       "page": 317,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.3.A.2",
       "cedTerms": [
         "psychological",
@@ -10442,17 +10742,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Stigma",
-      "definition": "Diagnosing or classifying psychological disorders has positive and negative consequences depending on the nature of the disorder, the individual being diagnosed, and the presence of cultural/societal norms, stigma, racism, sexism, ageism, and discrimination.",
+      "definition": "Social devaluation or stereotyping associated with a diagnosis or characteristic, which can lead to discrimination or discourage help-seeking.",
       "example": "In classifying a psychological problem, identify Stigma: Diagnosing or classifying psychological disorders has positive and negative consequences depending on the nature of the…",
       "page": 298,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.3.A.2",
       "cedTerms": [
         "stigma"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 124
+      "cedPage": 124,
+      "myersPage": 2187
     },
     {
       "concept": "Diagnostic and Statistical Manual (DSM)",
@@ -10475,11 +10776,11 @@ window.cedConcepts = {
     },
     {
       "concept": "International Classification of Mental Disorders (ICD)",
-      "definition": "The International Classification of Diseases (ICD) is the World Health Organization's global classification system for health conditions, including mental and behavioral disorders.",
+      "definition": "The International Classification of Diseases is the World Health Organization’s system for classifying health conditions, including mental, behavioral, and neurodevelopmental disorders.",
       "example": "In classifying a psychological problem, look for the World Health Organization's global classification system for health conditions, including mental and behavioral disorders.",
       "page": 301,
       "exact": false,
-      "definitionSource": "ced-aligned",
+      "definitionSource": "reviewed",
       "cedCode": "5.3.A.3",
       "cedTerms": [
         "international classification of mental disorders icd",
@@ -10638,11 +10939,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Diathesis-stress model",
-      "definition": "The diathesis-stress model assumes that psychological disorders develop due to a genetic vulnerability (diathesis) in combination with stressful life experiences (stress).",
+      "definition": "A predisposition can increase the likelihood of a disorder when combined with environmental or psychological stress. Vulnerability and stress both vary across people.",
       "example": "In classifying a psychological problem, identify Diathesis-stress model: The diathesis-stress model assumes that psychological disorders develop due to a genetic vulnerability…",
       "page": 302,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.3.C.2",
       "cedTerms": [
         "diathesis stress model",
@@ -10650,21 +10951,23 @@ window.cedConcepts = {
         "stress"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 124
+      "cedPage": 124,
+      "myersPage": 2822
     },
     {
       "concept": "Diathesis",
-      "definition": "The diathesis-stress model assumes that psychological disorders develop due to a genetic vulnerability (diathesis) in combination with stressful life experiences (stress).",
+      "definition": "An existing vulnerability to a disorder, which can have biological or psychological origins. In the diathesis–stress model, stress can interact with this vulnerability.",
       "example": "In classifying a psychological problem, identify Diathesis: The diathesis-stress model assumes that psychological disorders develop due to a genetic vulnerability (diathesis) in…",
       "page": 302,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.3.C.2",
       "cedTerms": [
         "diathesis"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 124
+      "cedPage": 124,
+      "myersPage": 2187
     }
   ],
   "5.4": [
@@ -10725,11 +11028,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Schizophrenia spectrum disorders",
-      "definition": "Schizophrenia spectrum disorders are probably the most severe and debilitating of the psychological disorders.",
+      "definition": "A group of conditions involving disturbances in thought, perception, or behavior, often including psychotic symptoms. Patterns and severity vary.",
       "example": "In evaluating persistent symptoms, look for probably the most severe and debilitating of the psychological disorders.",
       "page": 311,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1",
       "cedTerms": [
         "schizophrenia",
@@ -10737,7 +11040,8 @@ window.cedConcepts = {
         "spectrum"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2862
     },
     {
       "concept": "Schizophrenia",
@@ -10755,17 +11059,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Delusions",
-      "definition": "Schizophrenic spectrum disorders are characterized by issues in one or more of these five areas: delusions, hallucinations, disorganized thinking or speech, disorganized motor behavior, and negative symptoms.",
+      "definition": "Strongly held beliefs that persist despite substantial contradictory evidence and are not explained by the person’s cultural context.",
       "example": "In evaluating persistent symptoms, look for characterized by issues in one or more of these five areas: delusions, hallucinations, disorganized thinking or speech,…",
       "page": 311,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1",
       "cedTerms": [
         "delusions"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2821
     },
     {
       "concept": "Hallucinations",
@@ -10783,11 +11088,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Disorganized thinking or speech",
-      "definition": "Schizophrenic spectrum disorders are characterized by issues in one or more of these five areas: delusions, hallucinations, disorganized thinking or speech, disorganized motor behavior, and negative symptoms.",
+      "definition": "Difficulty expressing ideas in a coherent, connected way, which may be apparent as abrupt shifts between unrelated topics.",
       "example": "In evaluating persistent symptoms, look for characterized by issues in one or more of these five areas: delusions, hallucinations, disorganized thinking or speech,…",
       "page": 311,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1",
       "cedTerms": [
         "disorganized thinking or speech",
@@ -10796,15 +11101,16 @@ window.cedConcepts = {
         "speech"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Word salad",
-      "definition": "As a result, it may be difficult to understand what they are trying to communicate, and the resultant speech has been described as word salad.",
+      "definition": "Severely disorganized speech in which words or phrases have little understandable connection.",
       "example": "In evaluating persistent symptoms, look for trying to communicate, and the resultant speech has been described as word salad.",
       "page": 311,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1.iii",
       "cedTerms": [
         "word salad",
@@ -10812,15 +11118,16 @@ window.cedConcepts = {
         "word"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Disorganized motor behavior",
-      "definition": "The fundamental symptom of schizophrenia is disordered, distorted thinking often demonstrated through delusions, hallucinations, disorganized thinking, disorganized speech, and/or disorganized motor behavior.",
+      "definition": "Marked disruption in goal-directed movement or behavior, ranging from odd or unpredictable actions to reduced responsiveness in some presentations.",
       "example": "In evaluating persistent symptoms, look for disordered, distorted thinking often demonstrated through delusions, hallucinations, disorganized thinking, disorganized speech,…",
       "page": 311,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.4.B.1",
       "cedTerms": [
         "disorganized motor behavior",
@@ -10833,25 +11140,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Catatonia",
-      "definition": "Disorganized motor behavior may manifest as catatonia.",
+      "definition": "A syndrome of marked disturbance in movement and responsiveness. Signs can include immobility, mutism, sustained postures, or excessive purposeless movement.",
       "example": "In evaluating persistent symptoms, identify Catatonia: Disorganized motor behavior may manifest as catatonia.",
       "page": 312,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1.iv",
       "cedTerms": [
         "catatonia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Positive symptoms",
-      "definition": "Delusions (false beliefs) are positive symptoms and may manifest in ways such as delusions of persecution or grandeur.",
+      "definition": "Experiences or behaviors added to usual functioning, such as hallucinations, delusions, or markedly disorganized speech.",
       "example": "In evaluating persistent symptoms, look for positive symptoms and may manifest in ways such as delusions of persecution or grandeur.",
       "page": 312,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1.i",
       "cedTerms": [
         "positive symptoms",
@@ -10859,15 +11167,16 @@ window.cedConcepts = {
         "symptoms"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Negative symptoms",
-      "definition": "Some research has suggested that negative symptoms are linked to genetic factors, whereas positive symptoms tend to be related to abnormalities in dopamine levels.",
+      "definition": "Reductions in typical functioning, such as diminished emotional expression, motivation, speech, or social engagement.",
       "example": "In evaluating persistent symptoms, look for linked to genetic factors, whereas positive symptoms tend to be related to abnormalities in dopamine levels.",
       "page": 313,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1",
       "cedTerms": [
         "negative symptoms",
@@ -10875,15 +11184,16 @@ window.cedConcepts = {
         "symptoms"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Flat affect",
-      "definition": "Negative symptoms present as the lack of a typical behavior, such as the lack of emotional expression (flat affect) or lack of movement (catatonic stupor).",
+      "definition": "Little outward display of emotion in facial expression, voice, or gesture. This does not establish what the person feels internally.",
       "example": "In evaluating persistent symptoms, identify Flat affect: Negative symptoms present as the lack of a typical behavior,…",
       "page": 312,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.1.v",
       "cedTerms": [
         "flat affect",
@@ -10891,15 +11201,16 @@ window.cedConcepts = {
         "flat"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Dopamine hypothesis",
-      "definition": "The basic idea behind the dopamine hypothesis is that high levels of dopamine seem to be associated with schizophrenia.",
+      "definition": "The proposal that abnormal dopamine signaling in some brain pathways contributes to schizophrenia, especially some positive symptoms. It is one part of a broader explanation.",
       "example": "In evaluating persistent symptoms, look for that high levels of dopamine seem to be associated with schizophrenia.",
       "page": 312,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.B.2",
       "cedTerms": [
         "dopamine hypothesis",
@@ -10907,15 +11218,16 @@ window.cedConcepts = {
         "dopamine"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2294
     },
     {
       "concept": "Depressive disorders",
-      "definition": "Major depressive disorder, also known as unipolar depression, is the most common mood disorder and is often referred to as the common cold of all psychological disorders.",
+      "definition": "A group of conditions involving persistent depressed or irritable mood or loss of interest, with other changes that can impair daily functioning.",
       "example": "In evaluating persistent symptoms, look for the most common mood disorder and is often referred to as the common cold of all psychological disorders.",
       "page": 308,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.C.1",
       "cedTerms": [
         "depressive disorders",
@@ -10924,15 +11236,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2822
     },
     {
       "concept": "Major depressive disorder",
-      "definition": "Major depressive disorder, also known as unipolar depression, is the most common mood disorder and is often referred to as the common cold of all psychological disorders.",
+      "definition": "A disorder involving a sustained depressive episode with depressed mood or loss of interest and other symptoms for at least two weeks, with significant distress or impairment.",
       "example": "In evaluating persistent symptoms, look for the most common mood disorder and is often referred to as the common cold of all psychological disorders.",
       "page": 308,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.C.1",
       "cedTerms": [
         "major depressive disorder",
@@ -10941,15 +11254,16 @@ window.cedConcepts = {
         "major"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2842
     },
     {
       "concept": "Persistent depressive disorder",
-      "definition": "Persistent depressive disorder is diagnosed when the depression is long-lasting but not as severe.",
+      "definition": "A chronic pattern of depressed or irritable mood with additional symptoms. It lasts at least two years in adults and one year in children or adolescents.",
       "example": "In evaluating persistent symptoms, look for diagnosed when the depression is long-lasting but not as severe.",
       "page": 308,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.C.1",
       "cedTerms": [
         "persistent depressive disorder",
@@ -10958,15 +11272,16 @@ window.cedConcepts = {
         "disorder"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2851
     },
     {
       "concept": "Bipolar disorders",
-      "definition": "Bipolar and Related Disorders Unlike unipolar depression, bipolar disorder, formerly known as manic depression, usually involves both depressed and manic episodes.",
+      "definition": "Mood disorders that involve episodes of mania or hypomania. Depressive episodes are common and are required for bipolar II.",
       "example": "In evaluating persistent symptoms, look for both depressed and manic episodes.",
       "page": 310,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.D.1",
       "cedTerms": [
         "bipolar disorders",
@@ -10974,29 +11289,31 @@ window.cedConcepts = {
         "bipolar"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2813
     },
     {
       "concept": "Mania",
-      "definition": "The major difference is that bipolar II involves at least one episode of hypomania, which is a less extreme level of mania than in bipolar I.",
+      "definition": "A period of distinctly elevated, expansive, or irritable mood and increased energy or activity that causes marked impairment, requires hospitalization, or includes psychosis.",
       "example": "In evaluating persistent symptoms, look for that bipolar II involves at least one episode of hypomania, which is a less extreme level of mania than in bipolar I.",
       "page": 310,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.D.1",
       "cedTerms": [
         "mania"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2842
     },
     {
       "concept": "Bipolar cycling",
-      "definition": "Bipolar cycling involves experiencing periods of depression and mania in alternating periods that can last various amounts of time.",
+      "definition": "Changes across distinct episodes of mania or hypomania and depression over time. Symptom-free intervals can occur and episode patterns vary.",
       "example": "In evaluating persistent symptoms, look for experiencing periods of depression and mania in alternating periods that can last various amounts of time.",
       "page": 298,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.4.D.1",
       "cedTerms": [
         "bipolar cycling",
@@ -11008,11 +11325,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Bipolar I disorder",
-      "definition": "Selected disorders in scope for AP Psychology in this category are Bipolar I disorder and Bipolar II disorder.",
+      "definition": "A bipolar disorder defined by at least one manic episode. A person may also experience depressive episodes.",
       "example": "In evaluating persistent symptoms, look for bipolar I disorder and Bipolar II disorder.",
       "page": 310,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.D.1",
       "cedTerms": [
         "bipolar i disorder",
@@ -11020,15 +11337,16 @@ window.cedConcepts = {
         "bipolar"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2813
     },
     {
       "concept": "Bipolar II disorder",
-      "definition": "Selected disorders in scope for AP Psychology in this category are Bipolar I disorder and Bipolar II disorder.",
+      "definition": "A bipolar disorder involving at least one hypomanic episode and one major depressive episode, without a history of a full manic episode.",
       "example": "In evaluating persistent symptoms, look for bipolar I disorder and Bipolar II disorder.",
       "page": 310,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.D.1",
       "cedTerms": [
         "bipolar ii disorder",
@@ -11036,15 +11354,16 @@ window.cedConcepts = {
         "bipolar"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2813
     },
     {
       "concept": "Anxiety disorders",
-      "definition": "Therefore, they assert that anxiety disorders are learned.",
+      "definition": "A group of conditions involving excessive fear, anxiety, or related avoidance that causes significant distress or interferes with daily functioning.",
       "example": "In evaluating persistent symptoms, look for learned.",
       "page": 305,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.E.1",
       "cedTerms": [
         "anxiety disorders",
@@ -11053,7 +11372,8 @@ window.cedConcepts = {
         "anxiety"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2809
     },
     {
       "concept": "Specific phobia",
@@ -11073,25 +11393,26 @@ window.cedConcepts = {
     },
     {
       "concept": "Agoraphobia",
-      "definition": "Selected disorders in scope for AP Psychology in this category are specific phobia, agoraphobia, panic disorder, social anxiety disorder, and generalized anxiety disorder.",
+      "definition": "Marked fear or avoidance of settings where escape might be hard or help might be unavailable if panic-like or other disabling symptoms occur.",
       "example": "In evaluating persistent symptoms, look for specific phobia, agoraphobia, panic disorder, social anxiety disorder, and generalized anxiety disorder.",
       "page": 304,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.E.1",
       "cedTerms": [
         "agoraphobia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2807
     },
     {
       "concept": "Panic disorder",
-      "definition": "Selected disorders in scope for AP Psychology in this category are specific phobia, agoraphobia, panic disorder, social anxiety disorder, and generalized anxiety disorder.",
+      "definition": "Recurrent unexpected panic attacks followed by continuing worry about further attacks or behavior changes intended to prevent them.",
       "example": "In evaluating persistent symptoms, look for specific phobia, agoraphobia, panic disorder, social anxiety disorder, and generalized anxiety disorder.",
       "page": 304,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.E.1",
       "cedTerms": [
         "panic disorder",
@@ -11099,15 +11420,16 @@ window.cedConcepts = {
         "panic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2850
     },
     {
       "concept": "Panic attacks",
-      "definition": "Panic disorder involves the experience of panic attacks (unanticipated and overwhelming biological, cognitive, and emotional experiences of fear/anxiety).",
+      "definition": "Sudden surges of intense fear or discomfort that peak quickly and may include rapid heartbeat, breathlessness, trembling, or fear of losing control.",
       "example": "In evaluating persistent symptoms, look for the experience of panic attacks (unanticipated and overwhelming biological, cognitive, and emotional experiences of fear/anxiety).",
       "page": 305,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.E.1.iii",
       "cedTerms": [
         "panic attacks",
@@ -11115,15 +11437,16 @@ window.cedConcepts = {
         "panic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2230
     },
     {
       "concept": "Ataque de nervios",
-      "definition": "In Caribbean cultures, similar symptoms are labeled as ataque de nervios.",
+      "definition": "A culturally recognized episode of intense distress, reported particularly in some Latin American and Caribbean communities. Crying, trembling, or a sense of loss of control may occur.",
       "example": "In evaluating persistent symptoms, look for labeled as ataque de nervios.",
       "page": 305,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.E.1.iii",
       "cedTerms": [
         "ataque de nervios",
@@ -11131,15 +11454,16 @@ window.cedConcepts = {
         "ataque"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2230
     },
     {
       "concept": "Social anxiety disorder",
-      "definition": "Selected disorders in scope for AP Psychology in this category are specific phobia, agoraphobia, panic disorder, social anxiety disorder, and generalized anxiety disorder.",
+      "definition": "Persistent fear of being scrutinized or negatively evaluated in social or performance situations, often leading to avoidance or significant distress.",
       "example": "In evaluating persistent symptoms, look for specific phobia, agoraphobia, panic disorder, social anxiety disorder, and generalized anxiety disorder.",
       "page": 303,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.E.1",
       "cedTerms": [
         "social anxiety disorder",
@@ -11148,15 +11472,16 @@ window.cedConcepts = {
         "social"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2866
     },
     {
       "concept": "Taijin kyofusho",
-      "definition": "For instance, taijin kyofusho is overwhelmingly diagnosed in Japanese people.",
+      "definition": "A culturally recognized form of social fear, especially described in Japan, involving concern that one’s appearance or behavior might offend or discomfort others.",
       "example": "In evaluating persistent symptoms, look for overwhelmingly diagnosed in Japanese people.",
       "page": 305,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.4.E.1.iv",
       "cedTerms": [
         "taijin kyofusho",
@@ -11206,39 +11531,41 @@ window.cedConcepts = {
     },
     {
       "concept": "Obsessions",
-      "definition": "Obsessions result in anxiety, and this anxiety is reduced when the person performs the compulsive behavior.",
+      "definition": "Recurrent, intrusive thoughts, urges, or images that are unwanted and often cause distress.",
       "example": "In evaluating persistent symptoms, look for reduced when the person performs the compulsive behavior.",
       "page": 315,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.F.1",
       "cedTerms": [
         "obsessions"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2230
     },
     {
       "concept": "Compulsions",
-      "definition": "obsession compulsion might be plagued with constant worries that his environment is dirty and full of germs.",
+      "definition": "Repeated behaviors or mental acts a person feels driven to perform, often to ease anxiety or prevent a feared outcome.",
       "example": "In evaluating persistent symptoms, look for dirty and full of germs.",
       "page": 315,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.F.1",
       "cedTerms": [
         "compulsions"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2230
     },
     {
       "concept": "Obsessive-compulsive disorder",
-      "definition": "Obsessive-Compulsive and Related Disorders Obsessive-compulsive disorder (OCD) is when persistent, unwanted thoughts (obsessions) cause someone to feel the need (compulsion) to engage in a particular action.",
+      "definition": "A disorder involving obsessions, compulsions, or both, when symptoms consume substantial time, cause distress, or interfere with functioning.",
       "example": "In evaluating persistent symptoms, look for when persistent, unwanted thoughts (obsessions) cause someone to feel the need (compulsion) to engage in a particular action.",
       "page": 314,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.F.1",
       "cedTerms": [
         "obsessive compulsive disorder",
@@ -11247,15 +11574,16 @@ window.cedConcepts = {
         "disorder"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2848
     },
     {
       "concept": "Hoarding disorder",
-      "definition": "Selected disorders in scope for AP Psychology in this category are obsessive-compulsive disorder and hoarding disorder.",
+      "definition": "Persistent difficulty discarding possessions, often leading to clutter that compromises living spaces and causes significant distress or impairment.",
       "example": "In evaluating persistent symptoms, look for obsessive-compulsive disorder and hoarding disorder.",
       "page": 315,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.F.1",
       "cedTerms": [
         "hoarding disorder",
@@ -11263,7 +11591,8 @@ window.cedConcepts = {
         "disorder"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2835
     },
     {
       "concept": "Dissociative disorders",
@@ -11283,11 +11612,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Dissociative amnesia",
-      "definition": "Dissociative amnesia and dissociative identity disorder (DID) are classified as dissociative disorders.",
+      "definition": "An inability to recall important autobiographical information, often associated with trauma or stress, beyond ordinary forgetting.",
       "example": "In evaluating persistent symptoms, look for classified as dissociative disorders.",
       "page": 307,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.G.1",
       "cedTerms": [
         "dissociative amnesia",
@@ -11295,30 +11624,32 @@ window.cedConcepts = {
         "amnesia"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2823
     },
     {
       "concept": "Dissociative fugue",
-      "definition": "Selected disorders in scope for AP Psychology in this category are dissociative amnesia (with and without fugue) and dissociative identity disorder.",
+      "definition": "A presentation of dissociative amnesia involving unexpected travel or wandering with inability to recall identity or important autobiographical information.",
       "example": "In evaluating persistent symptoms, look for dissociative amnesia (with and without fugue) and dissociative identity disorder.",
       "page": 298,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.G.1",
       "cedTerms": [
         "dissociative",
         "fugue"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2319
     },
     {
       "concept": "Dissociative identity disorder",
-      "definition": "Dissociative identity disorder, formerly known as multiple personality disorder, is when a person has several personalities rather than one integrated personality.",
+      "definition": "A dissociative disorder involving disruption of identity with two or more distinct identity states and recurrent gaps in memory.",
       "example": "In evaluating persistent symptoms, look for when a person has several personalities rather than one integrated personality.",
       "page": 307,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.G.1",
       "cedTerms": [
         "dissociative identity disorder",
@@ -11327,7 +11658,8 @@ window.cedConcepts = {
         "disorder"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2823
     },
     {
       "concept": "Trauma- and stressor-related disorders",
@@ -11367,31 +11699,33 @@ window.cedConcepts = {
     },
     {
       "concept": "Hypervigilance",
-      "definition": "Symptoms of trauma and stressor-related disorders may involve hypervigilance, severe anxiety, flashbacks to traumatic or stressful experiences, insomnia, emotional detachment, and hostility.",
+      "definition": "An ongoing state of heightened watchfulness for possible threats, which can occur after trauma.",
       "example": "In evaluating persistent symptoms, identify Hypervigilance: Symptoms of trauma and stressor-related disorders may involve hypervigilance, severe anxiety,…",
       "page": 298,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.H.1",
       "cedTerms": [
         "hypervigilance"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2230
     },
     {
       "concept": "Flashbacks",
-      "definition": "PTSD usually involves flashbacks or nightmares following a person’s involvement in or observation of an extremely troubling event such as a war or natural disaster.",
+      "definition": "Involuntary re-experiencing in which aspects of a traumatic event can feel as if they are happening again.",
       "example": "In evaluating persistent symptoms, look for flashbacks or nightmares following a person’s involvement in or observation of an extremely troubling event such as a war or natural…",
       "page": 315,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.H.1",
       "cedTerms": [
         "flashbacks"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2230
     },
     {
       "concept": "Feeding and eating disorders",
@@ -11413,11 +11747,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Anorexia nervosa",
-      "definition": "Anorexia nervosa, which predominates in girls and young women, is essentially a form of self-starvation.",
+      "definition": "Restriction of energy intake leading to significantly low body weight, together with fear of gaining weight or persistent behavior preventing weight gain and a disturbance in weight or shape experience.",
       "example": "In evaluating persistent symptoms, look for essentially a form of self-starvation.",
       "page": 316,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.I.1",
       "cedTerms": [
         "anorexia nervosa",
@@ -11425,15 +11759,16 @@ window.cedConcepts = {
         "nervosa"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2808
     },
     {
       "concept": "Bulimia nervosa",
-      "definition": "Selected disorders in scope for AP Psychology in this category are anorexia nervosa and bulimia nervosa.",
+      "definition": "Repeated binge-eating episodes followed by compensatory behaviors intended to prevent weight gain, such as purging, fasting, or excessive exercise.",
       "example": "In evaluating persistent symptoms, look for anorexia nervosa and bulimia nervosa.",
       "page": 315,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.I.1",
       "cedTerms": [
         "bulimia nervosa",
@@ -11441,7 +11776,8 @@ window.cedConcepts = {
         "nervosa"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2814
     },
     {
       "concept": "Personality disorders",
@@ -11461,11 +11797,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cluster A personality disorders",
-      "definition": "Cluster A is the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
+      "definition": "The group characterized by odd or eccentric patterns, comprising paranoid, schizoid, and schizotypal personality disorders.",
       "example": "In evaluating persistent symptoms, look for the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
       "page": 314,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.i",
       "cedTerms": [
         "personality",
@@ -11473,15 +11809,16 @@ window.cedConcepts = {
         "cluster"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2326
     },
     {
       "concept": "Paranoid personality disorder",
-      "definition": "Cluster A is the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
+      "definition": "A pervasive pattern of distrust and suspicious interpretation of other people’s motives.",
       "example": "In evaluating persistent symptoms, look for the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
       "page": 307,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.i",
       "cedTerms": [
         "personality",
@@ -11489,15 +11826,16 @@ window.cedConcepts = {
         "paranoid"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Schizoid personality disorder",
-      "definition": "Cluster A is the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
+      "definition": "A pervasive pattern of detachment from social relationships and limited expression of emotion in interpersonal settings.",
       "example": "In evaluating persistent symptoms, look for the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
       "page": 307,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.i",
       "cedTerms": [
         "personality",
@@ -11505,15 +11843,16 @@ window.cedConcepts = {
         "schizoid"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Schizotypal personality disorder",
-      "definition": "Cluster A is the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
+      "definition": "A pattern of interpersonal discomfort, unusual thinking or perceptions, and eccentric behavior.",
       "example": "In evaluating persistent symptoms, look for the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
       "page": 307,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.i",
       "cedTerms": [
         "schizotypal",
@@ -11521,15 +11860,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Cluster B personality disorders",
-      "definition": "Cluster A is the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
+      "definition": "The group characterized by dramatic, emotional, or erratic patterns, comprising antisocial, borderline, histrionic, and narcissistic personality disorders.",
       "example": "In evaluating persistent symptoms, look for the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
       "page": 314,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.i",
       "cedTerms": [
         "personality",
@@ -11537,15 +11877,16 @@ window.cedConcepts = {
         "cluster"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2326
     },
     {
       "concept": "Antisocial personality disorder",
-      "definition": "For instance, many students incorrectly assume that people who suffer from antisocial personality disorder are merely unfriendly.",
+      "definition": "An enduring pattern of disregarding and violating others’ rights that may involve deceit, impulsivity, irresponsibility, and limited remorse.",
       "example": "In evaluating persistent symptoms, look for merely unfriendly.",
       "page": 313,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.ii",
       "cedTerms": [
         "personality",
@@ -11553,15 +11894,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2809
     },
     {
       "concept": "Histrionic personality disorder",
-      "definition": "Narcissistic personality disorder involves seeing oneself as the center of the universe (narcissism means “self-love”), and histrionic personality disorder connotes overly dramatic behavior (histrionics).",
+      "definition": "A pervasive pattern of excessive emotional expression and attention seeking.",
       "example": "In evaluating persistent symptoms, look for seeing oneself as the center of the universe (narcissism means “self-love”),…",
       "page": 314,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.ii",
       "cedTerms": [
         "personality",
@@ -11569,15 +11911,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Narcissistic personality disorder",
-      "definition": "Narcissistic personality disorder involves seeing oneself as the center of the universe (narcissism means “self-love”), and histrionic personality disorder connotes overly dramatic behavior (histrionics).",
+      "definition": "A pervasive pattern of grandiosity, a strong need for admiration, and difficulties with empathy.",
       "example": "In evaluating persistent symptoms, look for seeing oneself as the center of the universe (narcissism means “self-love”),…",
       "page": 314,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.ii",
       "cedTerms": [
         "narcissistic",
@@ -11585,15 +11928,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Borderline personality disorder",
-      "definition": "Cluster B is the dramatic, emotional, or erratic cluster and includes antisocial, histrionic, narcissistic, and borderline personality disorders.",
+      "definition": "A pattern of instability in relationships, self-image, and emotion, often accompanied by impulsivity.",
       "example": "In evaluating persistent symptoms, look for the dramatic, emotional, or erratic cluster and includes antisocial, histrionic, narcissistic, and borderline personality disorders.",
       "page": 314,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.ii",
       "cedTerms": [
         "personality",
@@ -11601,15 +11945,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Cluster C personality disorders",
-      "definition": "Cluster A is the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
+      "definition": "The group characterized by anxious or fearful patterns, comprising avoidant, dependent, and obsessive-compulsive personality disorders.",
       "example": "In evaluating persistent symptoms, look for the odd or eccentric cluster and includes paranoid, schizoid, and schizotypal personality disorders.",
       "page": 314,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.i",
       "cedTerms": [
         "personality",
@@ -11617,15 +11962,16 @@ window.cedConcepts = {
         "cluster"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2326
     },
     {
       "concept": "Avoidant personality disorder",
-      "definition": "People with avoidant personality disorder are plagued by feelings of inadequacy, which can lead them to avoid social situations and be very sensitive to criticism.",
+      "definition": "A pattern of social inhibition and avoidance driven by feelings of inadequacy and sensitivity to rejection.",
       "example": "In evaluating persistent symptoms, look for plagued by feelings of inadequacy, which can lead them to avoid social situations and be very sensitive to criticism.",
       "page": 314,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.iii",
       "cedTerms": [
         "personality",
@@ -11633,15 +11979,16 @@ window.cedConcepts = {
         "avoidant"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Dependent personality disorder",
-      "definition": "Cluster C is the anxious or fearful cluster and includes avoidant, dependent, and obsessive-compulsive personality disorders.",
+      "definition": "An enduring, excessive need to be cared for, which can lead to difficulty deciding independently and overly submissive or clinging behavior.",
       "example": "In evaluating persistent symptoms, look for the anxious or fearful cluster and includes avoidant, dependent, and obsessive-compulsive personality disorders.",
       "page": 314,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.iii",
       "cedTerms": [
         "personality",
@@ -11649,15 +11996,16 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     },
     {
       "concept": "Obsessive-compulsive personality disorder",
-      "definition": "Cluster C is the anxious or fearful cluster and includes avoidant, dependent, and obsessive-compulsive personality disorders.",
+      "definition": "An enduring preoccupation with order, perfection, and control that can impair flexibility or efficiency. Its defining features differ from the intrusive thoughts and rituals of OCD.",
       "example": "In evaluating persistent symptoms, look for the anxious or fearful cluster and includes avoidant, dependent, and obsessive-compulsive personality disorders.",
       "page": 314,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.4.J.1.iii",
       "cedTerms": [
         "personality",
@@ -11666,7 +12014,8 @@ window.cedConcepts = {
         "disorders"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 126
+      "cedPage": 126,
+      "myersPage": 2327
     }
   ],
   "5.5": [
@@ -11701,11 +12050,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Evidence-based interventions",
-      "definition": "Many psychologists use evidence-based interventions to develop treatment plans.",
+      "definition": "Treatments selected using research evidence, clinical expertise, and the client’s needs, circumstances, and preferences.",
       "example": "In selecting and monitoring treatment, identify Evidence-based interventions: Many psychologists use evidence-based interventions to develop treatment plans.",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.A.1",
       "cedTerms": [
         "evidence based interventions",
@@ -11718,11 +12067,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Treatment plans",
-      "definition": "Many psychologists use evidence-based interventions to develop treatment plans.",
+      "definition": "Individualized plans that identify treatment goals, select interventions, and set a way to monitor progress and revise care.",
       "example": "In selecting and monitoring treatment, identify Treatment plans: Many psychologists use evidence-based interventions to develop treatment plans.",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.A.1",
       "cedTerms": [
         "treatment plans",
@@ -11734,11 +12083,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cultural humility",
-      "definition": "Therapists should exhibit cultural humility and establish a therapeutic alliance with the client to deliver therapy successfully.",
+      "definition": "An ongoing practice of reflecting on one’s assumptions and learning from each client about their cultural experiences, values, and needs.",
       "example": "In selecting and monitoring treatment, identify Cultural humility: Therapists should exhibit cultural humility and establish a therapeutic alliance with the client to deliver…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.A.1",
       "cedTerms": [
         "cultural humility",
@@ -11766,11 +12115,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Psychotropic medication therapy",
-      "definition": "Due to the increased use and effectiveness of psychotropic medication therapy, hospitals and asylums deinstitutionalized massive numbers of people in the late 20th century.",
+      "definition": "Using medication that affects brain function to manage symptoms of psychological disorders. Benefits and side effects vary by drug and individual.",
       "example": "In selecting and monitoring treatment, identify Psychotropic medication therapy: Due to the increased use and effectiveness of psychotropic medication therapy,…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.B.1",
       "cedTerms": [
         "psychotropic medication therapy",
@@ -11797,53 +12146,56 @@ window.cedConcepts = {
     },
     {
       "concept": "Nonmaleficence",
-      "definition": "Psychologists in clinical or therapeutic situations must follow certain ethical principles as established by the APA, including nonmaleficence, fidelity, integrity, and respect for people’s rights and dignity.",
+      "definition": "The ethical obligation to avoid causing harm and reduce foreseeable risks to clients.",
       "example": "In selecting and monitoring treatment, identify Nonmaleficence: Psychologists in clinical or therapeutic situations must follow certain ethical principles as established by the…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.C.1",
       "cedTerms": [
         "nonmaleficence"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2424
     },
     {
       "concept": "Fidelity",
-      "definition": "Psychologists in clinical or therapeutic situations must follow certain ethical principles as established by the APA, including nonmaleficence, fidelity, integrity, and respect for people’s rights and dignity.",
+      "definition": "The ethical responsibility to honor professional commitments and maintain trust in the therapeutic relationship.",
       "example": "In selecting and monitoring treatment, identify Fidelity: Psychologists in clinical or therapeutic situations must follow certain ethical principles as established by the APA,…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.C.1",
       "cedTerms": [
         "fidelity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2424
     },
     {
       "concept": "Integrity",
-      "definition": "Integrity versus Toward the end of life, we look back at our accomplishments and Despair decide whether or not we are satisfied with them.",
+      "definition": "The ethical commitment to accuracy, honesty, and truthfulness in professional work.",
       "example": "In selecting and monitoring treatment, look for satisfied with them.",
       "page": 187,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.C.1",
       "cedTerms": [
         "integrity"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2424
     },
     {
       "concept": "Respect for rights and dignity",
-      "definition": "Psychologists in clinical or therapeutic situations must follow certain ethical principles as established by the APA, including nonmaleficence, fidelity, integrity, and respect for people’s rights and dignity.",
+      "definition": "The ethical obligation to respect clients’ autonomy, privacy, confidentiality, and equal worth.",
       "example": "In selecting and monitoring treatment, identify Respect for rights and dignity: Psychologists in clinical or therapeutic situations must follow certain ethical principles as…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.C.1",
       "cedTerms": [
         "respect",
@@ -11855,11 +12207,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Psychodynamic therapies",
-      "definition": "Psychodynamic therapies employ free association and dream interpretation to uncover the unconscious mind.",
+      "definition": "Therapies that explore recurring patterns, relationships, and processes outside awareness to help clients understand present difficulties.",
       "example": "In selecting and monitoring treatment, identify Psychodynamic therapies: Psychodynamic therapies employ free association and dream interpretation to uncover the unconscious mind.",
       "page": 322,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.1",
       "cedTerms": [
         "psychodynamic therapies",
@@ -11867,15 +12219,16 @@ window.cedConcepts = {
         "therapies"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2364
     },
     {
       "concept": "Free association",
-      "definition": "Psychodynamic therapies employ free association and dream interpretation to uncover the unconscious mind.",
+      "definition": "A psychoanalytic technique in which clients say whatever comes to mind, allowing recurring themes and possible conflicts to emerge.",
       "example": "In selecting and monitoring treatment, identify Free association: Psychodynamic therapies employ free association and dream interpretation to uncover the unconscious mind.",
       "page": 320,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.1",
       "cedTerms": [
         "free association",
@@ -11883,15 +12236,16 @@ window.cedConcepts = {
         "free"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2830
     },
     {
       "concept": "Dream interpretation",
-      "definition": "Psychodynamic therapies employ free association and dream interpretation to uncover the unconscious mind.",
+      "definition": "In psychoanalysis, examining the content and themes of dreams for possible links to underlying concerns or conflicts.",
       "example": "In selecting and monitoring treatment, identify Dream interpretation: Psychodynamic therapies employ free association and dream interpretation to uncover the unconscious mind.",
       "page": 321,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.5.D.1",
       "cedTerms": [
         "dream interpretation",
@@ -11903,11 +12257,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cognitive therapies",
-      "definition": "In stark contrast to the cognitive therapies to be discussed later, client-centered therapy—and humanistic therapies in general—are nondirective.",
+      "definition": "Therapies that help clients identify and evaluate unhelpful thought patterns and practice more realistic or useful ways of interpreting experiences.",
       "example": "In selecting and monitoring treatment, look for nondirective.",
       "page": 323,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.2",
       "cedTerms": [
         "cognitive therapies",
@@ -11915,15 +12269,16 @@ window.cedConcepts = {
         "therapies"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2385
     },
     {
       "concept": "Cognitive restructuring",
-      "definition": "The goal of cognitive therapy is often referred to as cognitive restructuring, which involves challenging people’s patterns of maladaptive thinking.",
+      "definition": "Identifying and testing unhelpful interpretations and developing alternatives that better fit available evidence.",
       "example": "In selecting and monitoring treatment, look for often referred to as cognitive restructuring, which involves challenging people’s patterns of maladaptive thinking.",
       "page": 327,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.2",
       "cedTerms": [
         "cognitive restructuring",
@@ -11931,15 +12286,16 @@ window.cedConcepts = {
         "cognitive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2385
     },
     {
       "concept": "Fear hierarchies",
-      "definition": "Cognitive therapies may employ cognitive restructuring or fear hierarchies to combat maladaptive thinking.",
+      "definition": "Ordered lists of feared situations, from least to most distressing, used to guide gradual exposure in procedures such as systematic desensitization.",
       "example": "In selecting and monitoring treatment, identify Fear hierarchies: Cognitive therapies may employ cognitive restructuring or fear hierarchies to combat maladaptive thinking.",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.D.2",
       "cedTerms": [
         "fear hierarchies",
@@ -11951,11 +12307,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Cognitive triad",
-      "definition": "Cognitive therapy proposes that people should focus on the cognitive triad—negative thoughts about oneself, the world, and the future.",
+      "definition": "Beck’s term for persistently negative views of oneself, one’s world or experiences, and one’s future in depression.",
       "example": "In selecting and monitoring treatment, identify Cognitive triad: Cognitive therapy proposes that people should focus on the cognitive triad—negative thoughts about oneself,…",
       "page": 327,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.5.D.2",
       "cedTerms": [
         "cognitive triad",
@@ -11967,11 +12323,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Applied behavior analysis",
-      "definition": "One behavioral approach, most used to help people with developmental disorders like autism spectrum disorder, is known as applied behavior analysis (ABA).",
+      "definition": "Using principles of learning and measured observation to understand behavior and design changes that improve meaningful skills or outcomes.",
       "example": "In selecting and monitoring treatment, look for known as applied behavior analysis (ABA).",
       "page": 323,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.3",
       "cedTerms": [
         "applied behavior analysis",
@@ -11980,15 +12336,16 @@ window.cedConcepts = {
         "applied"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2385
     },
     {
       "concept": "Exposure therapies",
-      "definition": "However, discussing it with systematic desensitization and flooding makes sense because all three are exposure therapies; all involve some degree of contact with the feared stimuli.",
+      "definition": "Behavioral treatments that involve planned contact with feared cues or situations to reduce fear and avoidance over time.",
       "example": "In selecting and monitoring treatment, look for exposure therapies; all involve some degree of contact with the feared stimuli.",
       "page": 326,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.3",
       "cedTerms": [
         "exposure therapies",
@@ -11996,15 +12353,16 @@ window.cedConcepts = {
         "exposure"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2827
     },
     {
       "concept": "Systematic desensitization",
-      "definition": "However, discussing it with systematic desensitization and flooding makes sense because all three are exposure therapies; all involve some degree of contact with the feared stimuli.",
+      "definition": "An exposure technique that pairs relaxation with gradually confronting items on a fear hierarchy.",
       "example": "In selecting and monitoring treatment, look for exposure therapies; all involve some degree of contact with the feared stimuli.",
       "page": 326,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.3",
       "cedTerms": [
         "systematic desensitization",
@@ -12012,15 +12370,16 @@ window.cedConcepts = {
         "systematic"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2870
     },
     {
       "concept": "Aversion therapies",
-      "definition": "Exposure therapies (such as systematic desensitization), aversion therapies, and token economies all employ principles of applied behavior analysis.",
+      "definition": "Behavioral treatments that pair an unwanted behavior or its cues with an unpleasant experience to reduce the behavior.",
       "example": "In selecting and monitoring treatment, identify Aversion therapies: Exposure therapies (such as systematic desensitization), aversion therapies,…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "reviewed",
       "cedCode": "5.5.D.3",
       "cedTerms": [
         "aversion therapies",
@@ -12032,11 +12391,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Token economies",
-      "definition": "Exposure therapies (such as systematic desensitization), aversion therapies, and token economies all employ principles of applied behavior analysis.",
+      "definition": "Structured reinforcement systems in which people earn tokens for specified behaviors and exchange them later for valued rewards or privileges.",
       "example": "In selecting and monitoring treatment, identify Token economies: Exposure therapies (such as systematic desensitization), aversion therapies,…",
       "page": 318,
       "exact": false,
-      "definitionSource": "ced",
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.3",
       "cedTerms": [
         "token economies",
@@ -12044,15 +12403,16 @@ window.cedConcepts = {
         "token"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2385
     },
     {
       "concept": "Biofeedback",
-      "definition": "Biofeedback is a type of therapy most commonly used in the treatment of anxiety and depression.",
+      "definition": "Sensors provide information about bodily activity, such as muscle tension, so a person can practice voluntarily changing that activity.",
       "example": "In selecting and monitoring treatment, look for a type of therapy most commonly used in the treatment of anxiety and depression.",
       "page": 330,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.5.D.3",
       "cedTerms": [
         "biofeedback"
@@ -12079,11 +12439,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Dialectical behavior therapy",
-      "definition": "Another type of CBT is dialectical behavior therapy (DBT).",
+      "definition": "A form of cognitive-behavioral therapy that combines acceptance and change and teaches skills for mindfulness, distress tolerance, emotion regulation, and relationships.",
       "example": "In selecting and monitoring treatment, look for dialectical behavior therapy (DBT).",
       "page": 328,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.4",
       "cedTerms": [
         "dialectical behavior therapy",
@@ -12092,15 +12452,16 @@ window.cedConcepts = {
         "therapy"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2385
     },
     {
       "concept": "Rational-emotive behavior therapy",
-      "definition": "An example of a specific type of CBT is rational emotive behavior therapy (also known as REBT and sometimes referred to as RET).",
+      "definition": "Albert Ellis’s therapy helps people identify rigid or unrealistic beliefs, dispute them, and replace them with more flexible beliefs.",
       "example": "In selecting and monitoring treatment, look for rational emotive behavior therapy (also known as REBT and sometimes referred to as RET).",
       "page": 327,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.4",
       "cedTerms": [
         "rational emotive behavior therapy",
@@ -12110,30 +12471,32 @@ window.cedConcepts = {
         "therapy"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2857
     },
     {
       "concept": "Humanistic therapy",
-      "definition": "Another type of humanistic therapy is Gestalt therapy, developed by Fritz Perls.",
+      "definition": "An approach emphasizing awareness, choice, and growth, often through an empathic and accepting therapeutic relationship.",
       "example": "In selecting and monitoring treatment, look for gestalt therapy, developed by Fritz Perls.",
       "page": 323,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.5",
       "cedTerms": [
         "humanistic",
         "therapy"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2364
     },
     {
       "concept": "Person-centered therapy",
-      "definition": "Therapy from the humanistic perspective, commonly referred to as person-centered therapy, employs active listening and unconditional positive regard.",
+      "definition": "Carl Rogers’s nondirective approach emphasizes empathy, genuineness, and unconditional positive regard to support clients in understanding their experiences.",
       "example": "In selecting and monitoring treatment, identify Person-centered therapy: Therapy from the humanistic perspective, commonly referred to as person-centered therapy,…",
       "page": 322,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.5",
       "cedTerms": [
         "person centered therapy",
@@ -12142,15 +12505,16 @@ window.cedConcepts = {
         "person"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2851
     },
     {
       "concept": "Active listening",
-      "definition": "(“So, what I’m hearing you say is. . . .”) This technique is known as active listening.",
+      "definition": "Listening attentively and checking understanding through reflection, clarification, and paraphrasing. It is central to Rogers’s person-centered approach.",
       "example": "In selecting and monitoring treatment, look for known as active listening.",
       "page": 323,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.5",
       "cedTerms": [
         "active listening",
@@ -12158,15 +12522,16 @@ window.cedConcepts = {
         "active"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2806
     },
     {
       "concept": "Unconditional positive regard",
-      "definition": "Unconditional positive regard is blanket acceptance and support of a person regardless of what the person says or does.",
+      "definition": "Valuing and accepting a person without making that acceptance depend on meeting conditions. Acceptance of the person can coexist with disagreement about behavior.",
       "example": "In selecting and monitoring treatment, look for blanket acceptance and support of a person regardless of what the person says or does.",
       "page": 322,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.D.5",
       "cedTerms": [
         "unconditional positive regard",
@@ -12175,29 +12540,31 @@ window.cedConcepts = {
         "regard"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2873
     },
     {
       "concept": "Hypnosis",
-      "definition": "Hypnosis has shown effectiveness in treating pain and anxiety.",
+      "definition": "A social interaction in which a person responds to suggestions that can alter perception, memory, or behavior, with responsiveness varying among people.",
       "example": "In selecting and monitoring treatment, identify Hypnosis: Hypnosis has shown effectiveness in treating pain and anxiety.",
       "page": 320,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.F.1",
       "cedTerms": [
         "hypnosis"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2836
     },
     {
       "concept": "Psychoactive medications",
-      "definition": "Psychoactive medications, such as antidepressants, antianxiety drugs, lithium, or antipsychotic medications, interact with specific neurotransmitters in the central nervous system to address possible biochemical causes of mental disorders.",
+      "definition": "Medications that act on the nervous system to change symptoms or mental functioning. They include antidepressants, antianxiety medications, mood stabilizers, and antipsychotics.",
       "example": "In selecting and monitoring treatment, identify Psychoactive medications: Psychoactive medications, such as antidepressants, antianxiety drugs, lithium,…",
       "page": 329,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "reviewed",
       "cedCode": "5.5.G.1",
       "cedTerms": [
         "psychoactive medications",
@@ -12209,17 +12576,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Antidepressants",
-      "definition": "The three most common kinds of drugs used to treat unipolar depression are tricyclic antidepressants, monoamine oxidase (MAO) inhibitors, and serotonin selective reuptake inhibitor drugs or SSRIs (most notably Prozac).",
+      "definition": "Medications used to treat depression and some other disorders, including several classes that affect neurotransmitter systems in different ways.",
       "example": "In selecting and monitoring treatment, look for tricyclic antidepressants, monoamine oxidase (MAO) inhibitors,…",
       "page": 330,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.G.1",
       "cedTerms": [
         "antidepressants"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2364
     },
     {
       "concept": "Antianxiety drugs",
@@ -12253,11 +12621,11 @@ window.cedConcepts = {
     },
     {
       "concept": "Antipsychotic medications",
-      "definition": "Their effectiveness therefore provides support for the dopamine hypothesis described in Chapter 17 “Psychological Disorders.” An unfortunate side effect of antipsychotic medication is tardive dyskinesia—Parkinsonian-like, chronic muscle tremors.",
+      "definition": "Drugs used to reduce psychotic symptoms such as delusions and hallucinations. Many influence dopamine signaling, and their effects and risks differ.",
       "example": "In selecting and monitoring treatment, look for support for the dopamine hypothesis described in Chapter 17 “Psychological Disorders.” An unfortunate side effect of antipsychotic…",
       "page": 330,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.G.1",
       "cedTerms": [
         "antipsychotic medications",
@@ -12265,15 +12633,16 @@ window.cedConcepts = {
         "medications"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2459
     },
     {
       "concept": "Tardive dyskinesia",
-      "definition": "Parkinson’s disease, characterized by muscle stiffness and tremors not unlike tardive dyskinesia, is treated with a drug called L-Dopa that acts to increase dopamine levels.",
+      "definition": "A movement disorder that can occur after prolonged exposure to some antipsychotic medications. It often involves repetitive involuntary movements of the mouth, face, or limbs.",
       "example": "In selecting and monitoring treatment, look for treated with a drug called L-Dopa that acts to increase dopamine levels.",
       "page": 312,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.G.1",
       "cedTerms": [
         "tardive dyskinesia",
@@ -12281,7 +12650,8 @@ window.cedConcepts = {
         "tardive"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2463
     },
     {
       "concept": "Psychosurgery",
@@ -12299,17 +12669,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Lesioning",
-      "definition": "Lesions Lesioning is the removal or destruction of part of the brain.",
+      "definition": "In psychosurgery, deliberately destroying small, targeted areas of brain tissue. Modern uses for psychiatric symptoms are rare and reserved for selected severe cases.",
       "example": "In selecting and monitoring treatment, look for the removal or destruction of part of the brain.",
       "page": 76,
-      "exact": true,
-      "definitionSource": "barron",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.G.2",
       "cedTerms": [
         "lesioning"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2494
     },
     {
       "concept": "Transcranial magnetic stimulation (TMS)",
@@ -12347,17 +12718,18 @@ window.cedConcepts = {
     },
     {
       "concept": "Lobotomy",
-      "definition": "The lobotomy is a form of psychosurgery that was popular in the mid-20th century but is rarely, if ever, performed today.",
+      "definition": "A historical form of psychosurgery that severed connections in the frontal lobes, often causing serious lasting side effects.",
       "example": "In selecting and monitoring treatment, look for a form of psychosurgery that was popular in the mid-20th century but is rarely, if ever, performed today.",
       "page": 331,
-      "exact": true,
-      "definitionSource": "ced",
+      "exact": false,
+      "definitionSource": "myers-aligned",
       "cedCode": "5.5.G.2",
       "cedTerms": [
         "lobotomy"
       ],
       "cedSourceKind": "essential-knowledge",
-      "cedPage": 132
+      "cedPage": 132,
+      "myersPage": 2841
     }
   ]
 };
@@ -12368,11 +12740,12 @@ window.barronExtraConcepts = {
   "1.4": [
     {
       "concept": "Pons",
-      "definition": "The pons is a brainstem structure just above the medulla that connects the hindbrain with the midbrain and forebrain. It helps coordinate communication across these regions and contributes to facial expression, sleep, and breathing regulation.",
+      "definition": "The part of the brainstem immediately above the medulla that helps coordinate movement and regulate sleep.",
       "example": "After an injury just above the medulla, Lena has disrupted sleep and difficulty coordinating facial expressions even though her higher reasoning remains intact.",
       "page": 79,
       "exact": false,
-      "definitionSource": "ced-aligned"
+      "definitionSource": "myers-aligned",
+      "myersPage": 387
     }
   ],
   "1.5": [],
